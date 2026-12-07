@@ -36,7 +36,7 @@ function story(p, { img = true, dek = false, cls = '', tag = false, kicker = tru
       ${kicker ? `<a class="kicker" href="${sectionHref(p.cat)}">${esc(p.cat)}</a>` : ''}
       <${h} class="hl"><a href="${postHref(p)}">${esc(p.t)}</a></${h}>
       ${dek ? `<p class="dek">${esc(p.x)}</p>` : ''}
-      <div class="byline"><b>UltiMag</b> · ${p.d} · ${p.m} min</div>
+      <div class="byline"><b>${esc(p.author || 'UltiMag')}</b> · ${p.d} · ${p.m} min</div>
     </div>
   </article>`;
 }

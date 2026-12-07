@@ -10,7 +10,8 @@ const POSTS = [
   "c": 2,
   "x": "La jeunesse haïtienne et la technologie, un mariage qui n’apporte pas les résultats escomptés. En effet, plus d’un s’interroge sur…",
   "file": "lancement-officiel-du-magazine-ultimag",
-  "img": "images/b541c7_a0a59a778d954149bc63e1989524a1db.jpg"
+  "img": "images/b541c7_a0a59a778d954149bc63e1989524a1db.jpg",
+  "author": null
  },
  {
   "t": "Le “dechoukay” ou l’expression singulière de la violence populaire en Haïti",
@@ -22,7 +23,8 @@ const POSTS = [
   "c": 0,
   "x": "Depuis la chute du régime dictatorial des Duvalier en 1986, les Haïtiens aspirent à une démocratisation de l’appareil étatique. Cet idéal…",
   "file": "le-dechoukay-ou-l-expression-singuliere-de-la-violence-populaire-en-haiti",
-  "img": "images/b541c7_7006bb3e67864fb8838d9bc93f1478fb.jpg"
+  "img": "images/b541c7_7006bb3e67864fb8838d9bc93f1478fb.jpg",
+  "author": "Obanex François"
  },
  {
   "t": "L’inarrêtable Benzema qui engendre la peur et l’Espagne qui fait la différence.",
@@ -34,7 +36,8 @@ const POSTS = [
   "c": 0,
   "x": "Auteur d’un triplé lors de la victoire (1-3) du Real Madrid, le français d’origine algérienne créé la panique chez ses adversaires en…",
   "file": "l-inarretable-benzema-qui-engendre-la-peur-et-l-espagne-qui-fait-la-difference",
-  "img": null
+  "img": null,
+  "author": "Joseph Denley"
  },
  {
   "t": "Un oscar pour Will Smith, une gifle pour Chris Rock",
@@ -46,7 +49,8 @@ const POSTS = [
   "c": 0,
   "x": "Chris Rock et Will Smith ont eu une altercation lors de la télédiffusion des Oscars 2022. Rock est apparu sur scène pour présenter…",
   "file": "un-oscar-pour-will-smith-une-gifle-pour-chris-rock",
-  "img": "images/b541c7_871c519507484b8f92126287b1f3bcc7.jpeg"
+  "img": "images/b541c7_871c519507484b8f92126287b1f3bcc7.jpeg",
+  "author": null
  },
  {
   "t": "Le kidnapping est à son paroxysme en Haïti",
@@ -58,7 +62,8 @@ const POSTS = [
   "c": 0,
   "x": "Depuis plusieurs mois Haïti est en proie à une crise d’insécurité sans précédent. Les enlèvements et les assassinats se multiplient…",
   "file": "le-kidnapping-est-a-son-paroxysme-en-haiti",
-  "img": "images/b541c7_0e98bd781a1d4e4297ca0082581a9970.jpg"
+  "img": "images/b541c7_0e98bd781a1d4e4297ca0082581a9970.jpg",
+  "author": "Obanex François"
  },
  {
   "t": "Les lions de la Teranga rugissent",
@@ -70,7 +75,8 @@ const POSTS = [
   "c": 0,
   "x": "Le Sénégal a l’une des meilleures équipes du continent africain, avec beaucoup d’excellents joueurs dans son effectif. Ils ont des…",
   "file": "les-lions-de-la-teranga-rugissent",
-  "img": "images/b541c7_f332ea882e25488fa90fa63fef42e1c3.jpg"
+  "img": "images/b541c7_f332ea882e25488fa90fa63fef42e1c3.jpg",
+  "author": "Abson François"
  },
  {
   "t": "Que signifie le « S » des Samsung Galaxy?",
@@ -82,7 +88,8 @@ const POSTS = [
   "c": 1,
   "x": "Les téléphones Samsung Galaxy sont devenus omniprésents, et ce \"S\" est assez omniprésent aussi. Beaucoup d’appareils Galaxy de Samsung…",
   "file": "que-signifie-le-s-des-samsung-galaxy",
-  "img": "images/b541c7_568dc580dc8645f481c125e2751e1fca.jpg"
+  "img": "images/b541c7_568dc580dc8645f481c125e2751e1fca.jpg",
+  "author": null
  },
  {
   "t": "MhatriX NG transcende à travers QPS",
@@ -94,7 +101,8 @@ const POSTS = [
   "c": 0,
   "x": "MhatriX (Marge Haïtienne Tribune de l’Intelligentsia X), un groupe de jeunes intellectuels pour la plupart ouanaminthais s’émerge et…",
   "file": "mhatrix-ng-transcende-a-travers-qps",
-  "img": "images/b541c7_f27ea0c2f081491fb7ecd5b26541863e.jpg"
+  "img": "images/b541c7_f27ea0c2f081491fb7ecd5b26541863e.jpg",
+  "author": "Obanex François & Wislin Altaïr Prévil"
  },
  {
   "t": "Un décembre sans Noël en Haïti",
@@ -104,9 +112,10 @@ const POSTS = [
   "likes": 10,
   "views": 67,
   "c": 0,
-  "x": "Par Obanex FRANÇOIS — Le bon vieux temps s’en va. Il ne reviendra pas sûrement. Le mois de décembre qui jadis inspirait les gens à se…",
+  "x": "Le bon vieux temps s’en va. Il ne reviendra pas sûrement. Le mois de décembre qui jadis inspirait les gens à se…",
   "file": "un-decembre-sans-noel-en-haiti",
-  "img": "images/b541c7_7f8579cd32fd420bbc27b901c721a72e.jpg"
+  "img": "images/b541c7_7f8579cd32fd420bbc27b901c721a72e.jpg",
+  "author": "Obanex François"
  },
  {
   "t": "Un 7ème ballon d’or pour Messi",
@@ -118,7 +127,8 @@ const POSTS = [
   "c": 0,
   "x": "L’année 2021 a été une année de gloire pour l’attaquant du PSG Leo Messi, qui a remporté son premier trophée majeur avec son équipe…",
   "file": "un-7eme-ballon-d-or-pour-messi",
-  "img": "images/b541c7_87c757dd4722400081eadd773e837830.jpg"
+  "img": "images/b541c7_87c757dd4722400081eadd773e837830.jpg",
+  "author": "Abson François"
  },
  {
   "t": "Le maestro Arly Lariviere aurait licencié deux de ses musiciens",
@@ -130,7 +140,8 @@ const POSTS = [
   "c": 0,
   "x": "Selon plusieurs sources médiatiques, le maestro du groupe Nu-look a pris une décision drastique au sein du groupe. Arly aurait congédié…",
   "file": "le-maestro-arly-lariviere-aurait-licencie-deux-de-ses-musiciens",
-  "img": null
+  "img": null,
+  "author": "Abson François"
  },
  {
   "t": "La génération 2000",
@@ -142,7 +153,8 @@ const POSTS = [
   "c": 0,
   "x": "De même que les Dinosaures n’ont pas choisi de s’auto-exterminer, nous n’avons pas non plus choisi notre ère de naissance. Cela étant,…",
   "file": "la-generation-2000",
-  "img": "images/b541c7_b259f0ef04b1413788e1f2e63acd6c9f.jpg"
+  "img": "images/b541c7_b259f0ef04b1413788e1f2e63acd6c9f.jpg",
+  "author": "Géniald Dorvil"
  },
  {
   "t": "Squid Game, la série coréenne qui fait le buzz sur Netflix",
@@ -154,7 +166,8 @@ const POSTS = [
   "c": 0,
   "x": "Squid Game qui signifie littéralement “jeu du calamar” est une série coréenne réalisée par Hwang Dong-hyuk, sortie le 17 septembre…",
   "file": "squid-game-la-serie-coreenne-qui-fait-le-buzz-sur-netflix",
-  "img": null
+  "img": null,
+  "author": null
  },
  {
   "t": "Wislin Prévil part à la conquête du Prix des Jeunes Écritures",
@@ -166,7 +179,8 @@ const POSTS = [
   "c": 1,
   "x": "L’Association Universitaire de la Francophonie, RFI et Short Édition lancent la troisième édition du concours de création littéraire…",
   "file": "wislin-previl-part-a-la-conquete-du-prix-des-jeunes-ecritures",
-  "img": "images/b541c7_4c0d5cb9882c495c9c82709f1e4d29c2.jpg"
+  "img": "images/b541c7_4c0d5cb9882c495c9c82709f1e4d29c2.jpg",
+  "author": null
  },
  {
   "t": "Mais qui est ce Valentin que les amoureux célèbrent chaque année le 14 février ?",
@@ -178,7 +192,8 @@ const POSTS = [
   "c": 0,
   "x": "On raconte que la St-Valentin tire son origine dans le rituel des Lupercales de l’antiquité Romaine. Les lupercales étaient les…",
   "file": "mais-qui-est-ce-valentin-que-les-amoureux-celebrent-chaque-annee-le-14-fevrier",
-  "img": "images/b541c7_d7be58b36958485883a16f24bdbfad39.jpg"
+  "img": "images/b541c7_d7be58b36958485883a16f24bdbfad39.jpg",
+  "author": "Obanex François"
  },
  {
   "t": "LE TEMPS D’APRÈS COVID-19 EN HAÏTI",
@@ -190,7 +205,8 @@ const POSTS = [
   "c": 0,
   "x": "Plus de 20 millions d’infectés, plus de 737 mille morts… il y aura quand même un après COVID-19 dans le monde. Impossible de ne pas être…",
   "file": "le-temps-d-apres-covid-19-en-haiti",
-  "img": null
+  "img": null,
+  "author": "Carlyns Jean François"
  },
  {
   "t": "Citations inspirantes de Robert Kiyosaki",
@@ -202,7 +218,8 @@ const POSTS = [
   "c": 0,
   "x": "Auteur du Best-seller « Père riche, père pauvre », Robert Kiyosaki est très connu pour ses conseils pratiques sur l’obtention de la…",
   "file": "citations-inspirantes-de-robert-kiyosaki",
-  "img": "images/b541c7_263b7a2ed90c4888971b51e571bb89ca.jpg"
+  "img": "images/b541c7_263b7a2ed90c4888971b51e571bb89ca.jpg",
+  "author": null
  },
  {
   "t": "Que feront-ils?",
@@ -214,7 +231,8 @@ const POSTS = [
   "c": 0,
   "x": "Insouciants, les Haïtiens se laissent aller par la négligence croyant qu’ils sont protégés contre le COVID-19 par les loas pour les…",
   "file": "que-feront-ils",
-  "img": "images/a27d24_0074c8d14ee14036a27ee9de48b5d04d.jpg"
+  "img": "images/a27d24_0074c8d14ee14036a27ee9de48b5d04d.jpg",
+  "author": "Géniald Dorvil"
  },
  {
   "t": "La Casa de Papel saison 5 : un indice caché dans le générique de fin de la saison 4 ?",
@@ -226,7 +244,8 @@ const POSTS = [
   "c": 0,
   "x": "Et si un indice sur la saison 5 à venir de \"La Casa de Papel\" se cachait dans le générique de fin du dernier épisode de la saison 4 ?…",
   "file": "la-casa-de-papel-saison-5-un-indice-cache-dans-le-generique-de-fin-de-la-saison-4",
-  "img": null
+  "img": null,
+  "author": null
  },
  {
   "t": "Insécurité | Le Carnaval national n’annonce pas la couleur.",
@@ -238,6 +257,7 @@ const POSTS = [
   "c": 0,
   "x": "La plus grande manifestation culturelle du pays, Le Carnaval dans le temps était un moment de plaisir, de détente et de défoulement…",
   "file": "insecurite-le-carnaval-national-n-annonce-pas-la-couleur",
-  "img": "images/b541c7_acdbfdfa2fa24a2383fd9b8a792a943b.jpg"
+  "img": "images/b541c7_acdbfdfa2fa24a2383fd9b8a792a943b.jpg",
+  "author": "Wath-Dielmy François"
  }
 ];

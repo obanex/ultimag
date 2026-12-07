@@ -204,6 +204,9 @@ footer .legal { display: flex; justify-content: space-between; gap: 16px; paddin
 .article-head .hl { font-size: clamp(36px, 5.4vw, 68px); font-weight: 800; letter-spacing: -.04em; line-height: 1.02; margin: 20px 0 28px; }
 .article-head .byline { display: flex; align-items: center; gap: 12px; }
 .article-head .byline img { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: #fff; }
+.article-head .byline .avatar { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #5c86ff, var(--blue)); color: #fff; font: 700 15px/1 var(--display); letter-spacing: .02em; }
+.article-head .byline b { color: var(--ink); font-size: 15px; }
+.article-head .byline .bio { display: inline-block; margin: 2px 0; color: var(--ink-2); max-width: 60ch; }
 .article-cover { margin-bottom: 64px; }
 .article-cover img { width: 100%; max-height: 680px; object-fit: cover; border-radius: var(--radius-lg); }
 .article-body { max-width: 690px; margin: 0 auto; font-family: var(--serif); font-size: 20px; line-height: 1.75; color: #1b2030; }
