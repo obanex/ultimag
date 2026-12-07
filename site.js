@@ -24,7 +24,10 @@ const news = () => byDate().filter((p) => p.cat !== 'Annonce');
 
 function frame(p, { tag = false } = {}) {
   const t = tag ? `<span class="tag">${esc(p.cat)}</span>` : '';
-  if (p.img) return `<a class="frame" href="${postHref(p)}" tabindex="-1" aria-hidden="true"><img src="${root()}${p.img}" alt="" loading="lazy">${t}</a>`;
+  if (p.img) {
+    const brand = p.img.endsWith('logo.png') ? ' brand' : '';
+    return `<a class="frame${brand}" href="${postHref(p)}" tabindex="-1" aria-hidden="true"><img src="${root()}${p.img}" alt="" loading="lazy">${t}</a>`;
+  }
   return `<a class="frame placeholder" href="${postHref(p)}" tabindex="-1" aria-hidden="true"><span>${esc(p.t)}</span>${t}</a>`;
 }
 

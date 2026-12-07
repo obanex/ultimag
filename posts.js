@@ -10,7 +10,7 @@ const POSTS = [
   "c": 2,
   "x": "La jeunesse haïtienne et la technologie, un mariage qui n’apporte pas les résultats escomptés. En effet, plus d’un s’interroge sur…",
   "file": "lancement-officiel-du-magazine-ultimag",
-  "img": "images/b541c7_a0a59a778d954149bc63e1989524a1db.jpg",
+  "img": "images/logo.png",
   "author": null
  },
  {
