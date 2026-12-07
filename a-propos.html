@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos | UltiMag</title>
+  <meta name="description" content="Qui sommes-nous ? UltiMag, d'Ultime et Magazine : le magazine en ligne de la jeunesse haïtienne.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="posts.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="about">
+  <header></header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <span class="kicker">À propos</span>
+      <h1>Ultime. Magazine.</h1>
+      <p>Le magazine en ligne qui fait de la jeunesse haïtienne le dernier rempart — et l’espoir — d’une société au bord du gouffre.</p>
+    </div>
+
+    <div class="facts" id="facts">
+      <div class="fact"><b>2019</b><span>Lancement officiel, le 22 octobre</span></div>
+      <div class="fact"><b id="f-posts">20</b><span>Articles publiés</span></div>
+      <div class="fact"><b id="f-views">2 000+</b><span>Lectures cumulées</span></div>
+      <div class="fact"><b>6</b><span>Rubriques, de la société à la tech</span></div>
+    </div>
+
+    <section class="about-hero">
+      <div class="badge"><img src="images/logo.png" alt="Logo UltiMag"></div>
+      <div class="prose">
+        <span class="kicker">Notre parcours</span>
+        <p>La jeunesse haïtienne et la technologie : un mariage qui n’apporte pas toujours les résultats escomptés. Face à l’utilisation peu intelligente des réseaux sociaux, une question s’impose — <em>quel est le rôle de la jeunesse intellectuelle ?</em></p>
+        <p>D’où la création d’UltiMag : un média en ligne qui engage une réflexion constructive pour découvrir le bon côté de la technologie, et contribuer à construire un meilleur avenir pour une jeunesse agrippée au bord du précipice.</p>
+        <p>Nous ne prétendons pas apporter de solution toute faite. Nous voulons apporter notre quote-part : un espace ouvert, la porte-voix fidèle des jeunes, dans une société où le mutisme s’érige trop souvent en principe.</p>
+        <a class="btn solid" href="posts/lancement-officiel-du-magazine-ultimag.html">Lire le manifeste complet</a>
+      </div>
+    </section>
+
+    <section class="row">
+      <div class="section-head"><h2>Nos rubriques spéciales</h2></div>
+      <div class="rubriques">
+        <a class="rubrique" href="blog.html?rubrique=%C3%80%20la%20d%C3%A9couverte"><span class="num">01</span><h3>À la découverte</h3><p>Origines, curiosités et histoires derrière ce que l’on croit connaître.</p></a>
+        <div class="rubrique"><span class="num">02</span><h3>Les oubliés du passé</h3><p>Figures et événements que l’histoire a laissés dans l’ombre.</p></div>
+        <div class="rubrique"><span class="num">03</span><h3>Sérum de vérité</h3><p>Des questions franches sur notre société, sans détour.</p></div>
+        <div class="rubrique"><span class="num">04</span><h3>Les chroniques d’Altaïr</h3><p>Le regard d’un chroniqueur sur notre époque.</p></div>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <img src="images/logo.png" alt="">
+      <div>
+        <span class="kicker">Participez</span>
+        <blockquote>Promouvez, likez, commentez, partagez — et n’hésitez pas à critiquer.</blockquote>
+        <p>Jeunes, adultes, élèves, étudiants, parents, professeurs : UltiMag est aussi le vôtre. Écrivez-nous pour proposer un sujet, réagir à un article ou rejoindre l’équipe.</p>
+        <a class="btn ghost" href="mailto:ultimag@gmail.com">ultimag@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer></footer>
+
+  <script>
+    document.addEventListener('ultimag:ready', () => {
+      const views = POSTS.reduce((s, p) => s + p.views, 0);
+      document.getElementById('f-posts').textContent = POSTS.length;
+      document.getElementById('f-views').textContent = views.toLocaleString('fr-FR');
+    });
+  </script>
+</body>
+</html>

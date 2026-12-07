@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UltiMag — Le magazine en ligne de la jeunesse haïtienne</title>
+  <meta name="description" content="UltiMag, le magazine en ligne de la jeunesse haïtienne : société, sport, culture, éducation, tech. Lisez UltiMag, construisons l'avenir !">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="posts.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="home">
+  <header></header>
+
+
+  <main>
+    <section class="wrap front" aria-label="À la une">
+      <div class="lead" id="lead"></div>
+      <div class="side" id="side"></div>
+    </section>
+
+    <section class="wrap row">
+      <div class="section-head"><h2>Dernières publications</h2><a href="blog.html">Toutes les archives →</a></div>
+      <div class="grid4" id="latest"></div>
+    </section>
+
+    <section class="wrap band" aria-label="Les plus lus">
+      <div class="inner">
+        <div class="section-head"><h2>Les plus lus</h2><a href="blog.html">Voir tout →</a></div>
+        <div class="ranked" id="ranked"></div>
+      </div>
+    </section>
+
+    <section class="wrap row" id="sec-a"></section>
+    <section class="wrap row" id="sec-b"></section>
+
+    <section class="wrap">
+      <div class="manifesto">
+        <img src="images/logo.png" alt="Logo UltiMag">
+        <div>
+          <span class="kicker">Notre manifeste</span>
+          <blockquote>La jeunesse est le dernier rempart, l’espoir final d’une société qui agonise.</blockquote>
+          <p>UltiMag vient des mots <em>Ultime</em> et <em>Magazine</em>. Depuis 2019, nous voulons réconcilier la jeunesse haïtienne avec le bon côté de la technologie — et lui offrir un espace ouvert, une porte-voix fidèle.</p>
+          <a class="btn ghost" href="posts/lancement-officiel-du-magazine-ultimag.html">Lire le manifeste</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap row">
+      <div class="section-head"><h2>Nos rubriques</h2><a href="a-propos.html">En savoir plus →</a></div>
+      <div class="rubriques">
+        <a class="rubrique" href="blog.html?rubrique=%C3%80%20la%20d%C3%A9couverte">
+          <span class="num">01</span><h3>À la découverte</h3><p>Origines, curiosités et histoires derrière ce que l’on croit connaître.</p>
+        </a>
+        <div class="rubrique"><span class="num">02</span><h3>Les oubliés du passé</h3><p>Figures et événements que l’histoire a laissés dans l’ombre.</p></div>
+        <div class="rubrique"><span class="num">03</span><h3>Sérum de vérité</h3><p>Des questions franches sur notre société, sans détour.</p></div>
+        <div class="rubrique"><span class="num">04</span><h3>Les chroniques d’Altaïr</h3><p>Le regard d’un chroniqueur sur notre époque.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer></footer>
+
+  <script>
+    document.addEventListener('ultimag:ready', () => {
+      const all = news();
+      const used = new Set();
+      const take = (list, n) => list.filter((p) => !used.has(p)).slice(0, n).map((p) => (used.add(p), p));
+      const $ = (id) => document.getElementById(id);
+
+
+      // Lead + side column
+      const [lead] = take(all, 1);
+      $('lead').innerHTML = story(lead, { dek: true, h: 'h2' });
+      // Side column: three stories, the first one with a photo shown large
+      const side = take(all, 3).sort((a, b) => !!b.img - !!a.img);
+      $('side').innerHTML = side.map((p, i) => story(p, { img: i === 0 })).join('');
+      $('lead').querySelector('img')?.setAttribute('loading', 'eager');
+
+      // Latest
+      $('latest').innerHTML = take(all, 4).map((p) => story(p, { cls: 'card', dek: true })).join('');
+
+      // Most read (a ranking, so it may repeat stories shown above)
+      $('ranked').innerHTML = [...all].sort((a, b) => b.views - a.views).slice(0, 5)
+        .map((p) => story(p, { img: false })).join('');
+
+      // Section blocks: one featured story + a list
+      const section = (el, name) => {
+        const list = take(all.filter((p) => p.cat === name), 4);
+        if (!list.length) return el.remove();
+        const [f, ...rest] = list;
+        el.innerHTML = `<div class="section-head"><h2>${name}</h2><a href="${sectionHref(name)}">Toute la rubrique →</a></div>
+          <div class="duo">
+            ${story(f, { cls: 'feature', dek: true, kicker: false })}
+            <div class="list">${rest.map((p) => story(p, { kicker: false })).join('')}</div>
+          </div>`;
+        // In list rows the image sits on the right
+        el.querySelectorAll('.list .story').forEach((s) => s.append(s.querySelector('.frame')));
+      };
+      section($('sec-a'), 'Société');
+      section($('sec-b'), 'Culture');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archives | UltiMag</title>
+  <meta name="description" content="Tous les articles d'UltiMag, par rubrique.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="posts.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="blog">
+  <header></header>
+
+  <main class="wrap archive">
+    <div class="page-head">
+      <span class="kicker" id="eyebrow">Archives</span>
+      <h1 id="title">Tous les articles</h1>
+      <p id="intro">Société, sport, culture, éducation, tech et découvertes : tout ce qu’UltiMag a publié depuis 2019.</p>
+    </div>
+
+    <div class="filters" id="filters" role="toolbar" aria-label="Filtrer par rubrique">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input type="search" id="q" placeholder="Rechercher un article…" aria-label="Rechercher un article">
+      </label>
+    </div>
+
+    <div class="grid3" id="posts" aria-live="polite"></div>
+  </main>
+
+  <footer></footer>
+
+  <script>
+    document.addEventListener('ultimag:ready', () => {
+      const posts = byDate();
+      const params = new URLSearchParams(location.search);
+      let current = params.get('rubrique') || 'Tout';
+      const q = document.getElementById('q');
+      const filters = document.getElementById('filters');
+      const cats = ['Tout', ...SECTIONS, 'Annonce'];
+      const count = (c) => c === 'Tout' ? posts.length : posts.filter((p) => p.cat === c).length;
+
+      filters.insertAdjacentHTML('afterbegin', cats.filter((c) => count(c)).map((c) =>
+        `<button type="button" class="chip" data-cat="${c}">${c}<span class="n">${count(c)}</span></button>`).join(''));
+
+      const render = () => {
+        filters.querySelectorAll('.chip').forEach((b) => b.classList.toggle('active', b.dataset.cat === current));
+        document.querySelectorAll('.nav a.item').forEach((a) => {
+          const on = current === 'Tout' ? a.textContent === 'Archives' : a.textContent === current;
+          on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+        });
+        const isAll = current === 'Tout';
+        document.getElementById('eyebrow').textContent = isAll ? 'Archives' : 'Rubrique';
+        document.getElementById('title').textContent = isAll ? 'Tous les articles' : current;
+        document.title = (isAll ? 'Archives' : current) + ' | UltiMag';
+        document.getElementById('intro').textContent = isAll
+          ? 'Société, sport, culture, éducation, tech et découvertes : tout ce qu’UltiMag a publié depuis 2019.'
+          : `${count(current)} article${count(current) > 1 ? 's' : ''} dans la rubrique ${current}.`;
+
+        const term = q.value.trim().toLowerCase();
+        const list = posts.filter((p) => (isAll || p.cat === current) &&
+          (!term || (p.t + ' ' + p.x).toLowerCase().includes(term)));
+        document.getElementById('posts').innerHTML = list.length
+          ? list.map((p) => story(p, { cls: 'card', dek: true, tag: isAll, kicker: false })).join('')
+          : '<p class="empty">Aucun article ne correspond à votre recherche.</p>';
+      };
+
+      filters.addEventListener('click', (e) => {
+        const b = e.target.closest('.chip');
+        if (!b) return;
+        current = b.dataset.cat;
+        const url = new URL(location.href);
+        current === 'Tout' ? url.searchParams.delete('rubrique') : url.searchParams.set('rubrique', current);
+        history.replaceState(null, '', url);
+        render();
+      });
+      q.addEventListener('input', render);
+      if (location.hash === '#q') q.focus();
+      render();
+    });
+  </script>
+</body>
+</html>
