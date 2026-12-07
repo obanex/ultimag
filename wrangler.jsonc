@@ -1,0 +1,15 @@
+// Cloudflare Workers deployment for ultimag.franexsolutions.com (static assets only).
+// Deploy: npx wrangler deploy
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "ultimag",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  },
+  // franexsolutions.com is on Cloudflare, so the DNS record and certificate are created on deploy.
+  "routes": [{ "pattern": "ultimag.franexsolutions.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

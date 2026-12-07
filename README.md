@@ -13,6 +13,15 @@ Static site (HTML, CSS, vanilla JS), no build step.
 - `styles.css` — design system
 - `images/` — logo and article photos
 
+## Hosting
+
+Live at https://ultimag.franexsolutions.com — a Cloudflare Worker serving the files as static assets
+(`wrangler.jsonc`; `.assetsignore` keeps repo files out of the upload). Publish changes with:
+
+```bash
+npx wrangler deploy
+```
+
 ## Run locally
 
 ```bash
