@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Natcom et Viettel : pourquoi l’arrivée de l’opérateur en République dominicaine intéresse les Haïtiens",
+  "d": "8 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le groupe vietnamien Viettel, actionnaire majoritaire de Natcom en Haïti, a obtenu du spectre mobile en République dominicaine. Ce que l’on sait, ce que l’on ignore encore, et ce que cela pourrait changer sur l’île.",
+  "file": "natcom-et-viettel-pourquoi-larrivee-de-loperateur-en-republique-dominicaine-inte",
+  "img": "images/natcom-et-viettel-pourquoi-larrivee-de-loperateur-en-republique-dominicaine-inte.jpg",
+  "bg": "images/natcom-et-viettel-pourquoi-larrivee-de-loperateur-en-republique-dominicaine-inte-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Réviser pour le bac et l’université : les méthodes qui marchent vraiment, selon la recherche",
   "d": "8 déc. 2026",
   "m": 3,
