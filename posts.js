@@ -1,6 +1,19 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Élections du 13 décembre en Haïti : pourquoi le scrutin n’a pas lieu et ce que cela change pour les jeunes",
+  "d": "8 déc. 2026",
+  "m": 3,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le vote prévu le 13 décembre 2026 a été repoussé par le Conseil électoral provisoire. Retour sur les raisons annoncées, sur ce que l’on sait et sur ce que cela signifie pour une jeunesse qui n’a, pour beaucoup, jamais voté.",
+  "file": "elections-du-13-decembre-en-haiti-pourquoi-le-scrutin-na-pas-lieu-et-ce-que-cela",
+  "img": null,
+  "author": null
+ },
+ {
   "t": "Lancement officiel du magazine UltiMag",
   "d": "22 oct. 2019",
   "m": 3,
