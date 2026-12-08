@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Gessica Généus, la cinéaste haïtienne qui porte « Marie Madeleine » de Cannes aux salles françaises",
+  "d": "8 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Après Freda, la réalisatrice haïtienne Gessica Généus revient avec Marie Madeleine, tourné à Jacmel, primé à Cabourg et sorti en France le 21 octobre 2026.",
+  "file": "gessica-geneus-la-cineaste-haitienne-qui-porte-marie-madeleine-de-cannes-aux-sal",
+  "img": "images/gessica-geneus-la-cineaste-haitienne-qui-porte-marie-madeleine-de-cannes-aux-sal.jpg",
+  "bg": "images/gessica-geneus-la-cineaste-haitienne-qui-porte-marie-madeleine-de-cannes-aux-sal-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Les Grenadières battues par le Mexique, puis qualifiées pour le barrage mondial : retour sur une semaine intense",
   "d": "8 déc. 2026",
   "m": 4,
