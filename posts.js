@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Les Grenadières battues par le Mexique, puis qualifiées pour le barrage mondial : retour sur une semaine intense",
+  "d": "8 déc. 2026",
+  "m": 4,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Battue 4-2 par le Mexique en quarts de finale de la Concacaf W Championship, Haïti a rebondi en écrasant le Panama 6-0 et file vers le tournoi de barrage du Mondial féminin 2027, en février.",
+  "file": "les-grenadieres-battues-par-le-mexique-puis-qualifiees-pour-le-barrage-mondial-r",
+  "img": "images/les-grenadieres-battues-par-le-mexique-puis-qualifiees-pour-le-barrage-mondial-r.jpg",
+  "bg": "images/les-grenadieres-battues-par-le-mexique-puis-qualifiees-pour-le-barrage-mondial-r-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Élections du 13 décembre en Haïti : pourquoi le scrutin n’a pas lieu et ce que cela change pour les jeunes",
   "d": "8 déc. 2026",
   "m": 3,
