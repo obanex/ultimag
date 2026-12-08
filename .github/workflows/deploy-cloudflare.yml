@@ -1,0 +1,26 @@
+# Deploy the site to Cloudflare (ultimag.franexsolutions.com) on every push to main.
+# GitHub Pages deploys on its own. Needs the CLOUDFLARE_API_TOKEN repository secret
+# (a token with the "Edit Cloudflare Workers" permissions).
+name: Deploy to Cloudflare
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: b7f7d81f92aa1064d58612788f08394b
+          command: deploy

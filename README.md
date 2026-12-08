@@ -16,10 +16,22 @@ Static site (HTML, CSS, vanilla JS), no build step.
 ## Hosting
 
 Live at https://ultimag.franexsolutions.com — a Cloudflare Worker serving the files as static assets
-(`wrangler.jsonc`; `.assetsignore` keeps repo files out of the upload). Publish changes with:
+(`wrangler.jsonc`; `.assetsignore` keeps repo files out of the upload) — and at
+https://obanex.github.io/ultimag/. Every push to `main` publishes to both: GitHub Pages on its own,
+Cloudflare through `.github/workflows/deploy-cloudflare.yml` (needs the `CLOUDFLARE_API_TOKEN`
+repository secret). To deploy Cloudflare by hand: `npx wrangler deploy`.
+
+## Daily articles
+
+A scheduled Claude Code task writes one article a day by following `tools/DAILY_ARTICLE.md`:
+sections rotate (Société → Sport → Culture → Éducation → Tech → À la découverte), news is checked
+against at least two sources, and each article lists its sources and says it was prepared with AI.
+It adds the article with `tools/new_article.py` and pushes to `main`.
+
+To add an article by hand, write a JSON file (see the top of `tools/new_article.py`) and run:
 
 ```bash
-npx wrangler deploy
+python3 tools/new_article.py article.json
 ```
 
 ## Run locally

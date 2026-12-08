@@ -106,9 +106,10 @@ function footer() {
 
 // Article pages: reading progress, share buttons, related stories.
 function articleExtras() {
-  const i = Number(document.body.dataset.post);
-  if (Number.isNaN(i)) return;
-  const p = POSTS[i];
+  // data-post holds the article's file name.
+  const key = document.body.dataset.post;
+  const p = key && POSTS.find((x) => x.file === key);
+  if (!p) return;
 
   const bar = document.createElement('div');
   bar.className = 'progress';

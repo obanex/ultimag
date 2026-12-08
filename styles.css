@@ -303,3 +303,7 @@ footer .legal { display: flex; justify-content: space-between; gap: 16px; paddin
 .article-body .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 2em 0; }
 .article-body .gallery figure { margin: 0; }
 .article-body .gallery img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+
+/* Photo credit under a cover, and the note on AI-assisted articles */
+.article-cover figcaption { margin-top: 10px; font: 500 13px/1.4 var(--sans); color: var(--muted); }
+.article-body .ai-note { margin-top: 2.4em; padding-top: 1.2em; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 14px; line-height: 1.6; color: var(--muted); }

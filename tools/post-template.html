@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}} | UltiMag</title>
+  <meta name="description" content="{{DESC}}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESC}}">
+  <link rel="icon" href="../images/logo.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../posts.js" defer></script>
+  <script src="../site.js" defer></script>
+</head>
+<body data-page="sec:{{CAT}}" data-root="../" data-post="{{FILE}}">
+  <header></header>
+
+  <main>
+    <article>
+      <div class="wrap article-head">
+        <a class="kicker" href="../blog.html?rubrique={{CATURL}}">{{CAT}}</a>
+        <h1 class="hl">{{TITLE}}</h1>
+        <div class="byline">{{BYLINE}}</div>
+      </div>
+      {{COVER}}
+      <div class="wrap">
+        <div class="article-body">
+{{BODY}}
+        </div>
+        <div class="article-end">
+          <a class="kicker" href="../blog.html">← Toutes les archives</a>
+          <div class="share"></div>
+        </div>
+      </div>
+    </article>
+
+    <section class="wrap related">
+      <div class="section-head"><h2>À lire aussi</h2><a href="../blog.html?rubrique={{CATURL}}">{{CAT}} →</a></div>
+      <div class="grid4"></div>
+    </section>
+  </main>
+
+  <footer></footer>
+</body>
+</html>
