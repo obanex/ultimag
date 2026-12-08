@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Réviser pour le bac et l’université : les méthodes qui marchent vraiment, selon la recherche",
+  "d": "8 déc. 2026",
+  "m": 3,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Relire et surligner ne suffisent pas. Une grande synthèse scientifique de 2013 montre que se tester soi-même et étaler ses révisions donnent de bien meilleurs résultats.",
+  "file": "reviser-pour-le-bac-et-luniversite-les-methodes-qui-marchent-vraiment-selon-la-r",
+  "img": "images/reviser-pour-le-bac-et-luniversite-les-methodes-qui-marchent-vraiment-selon-la-r.jpg",
+  "bg": "images/reviser-pour-le-bac-et-luniversite-les-methodes-qui-marchent-vraiment-selon-la-r-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Gessica Généus, la cinéaste haïtienne qui porte « Marie Madeleine » de Cannes aux salles françaises",
   "d": "8 déc. 2026",
   "m": 3,
