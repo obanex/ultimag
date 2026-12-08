@@ -140,7 +140,7 @@ const POSTS = [
   "c": 0,
   "x": "Selon plusieurs sources médiatiques, le maestro du groupe Nu-look a pris une décision drastique au sein du groupe. Arly aurait congédié…",
   "file": "le-maestro-arly-lariviere-aurait-licencie-deux-de-ses-musiciens",
-  "img": null,
+  "img": "images/b541c7_004aea6534bf4c629fcc21423b7339c9.jpg",
   "author": "Abson François"
  },
  {
@@ -166,7 +166,7 @@ const POSTS = [
   "c": 0,
   "x": "Squid Game qui signifie littéralement “jeu du calamar” est une série coréenne réalisée par Hwang Dong-hyuk, sortie le 17 septembre…",
   "file": "squid-game-la-serie-coreenne-qui-fait-le-buzz-sur-netflix",
-  "img": null,
+  "img": "images/b541c7_421ebef9be0f4773a62289d8545e4e25.jpg",
   "author": null
  },
  {
@@ -205,7 +205,7 @@ const POSTS = [
   "c": 0,
   "x": "Plus de 20 millions d’infectés, plus de 737 mille morts… il y aura quand même un après COVID-19 dans le monde. Impossible de ne pas être…",
   "file": "le-temps-d-apres-covid-19-en-haiti",
-  "img": null,
+  "img": "images/b541c7_38e02086b97c4f0e882a52219bd27911.jpg",
   "author": "Carlyns Jean François"
  },
  {
@@ -231,7 +231,7 @@ const POSTS = [
   "c": 0,
   "x": "Insouciants, les Haïtiens se laissent aller par la négligence croyant qu’ils sont protégés contre le COVID-19 par les loas pour les…",
   "file": "que-feront-ils",
-  "img": "images/a27d24_0074c8d14ee14036a27ee9de48b5d04d.jpg",
+  "img": "images/poster-covid-que-feront-ils.jpg",
   "author": "Géniald Dorvil"
  },
  {

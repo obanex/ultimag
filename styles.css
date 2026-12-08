@@ -298,3 +298,8 @@ footer .legal { display: flex; justify-content: space-between; gap: 16px; paddin
   .brand-cover > div { aspect-ratio: 4 / 3; border-radius: var(--radius); }
   .page-head p { font-size: 17px; }
 }
+
+/* Photo galleries inside articles */
+.article-body .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 2em 0; }
+.article-body .gallery figure { margin: 0; }
+.article-body .gallery img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
