@@ -23,7 +23,8 @@ repository secret). To deploy Cloudflare by hand: `npx wrangler deploy`.
 
 ## Daily articles
 
-A scheduled Claude Code task writes one article a day by following `tools/DAILY_ARTICLE.md`:
+A scheduled Claude Code task writes three articles a day (7:00, 12:00 and 17:00, Haiti time) by following
+`tools/DAILY_ARTICLE.md`:
 sections rotate (Société → Sport → Culture → Éducation → Tech → À la découverte), news is checked
 against at least two sources, and each article lists its sources and says it was prepared with AI.
 It adds the article with `tools/new_article.py` and pushes to `main`.

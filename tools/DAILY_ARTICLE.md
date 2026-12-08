@@ -6,7 +6,7 @@ article to it. Pushing to `main` publishes it.
 
 ## 1. Pick the section
 
-The sections rotate one per day, in this order:
+The sections rotate, one per article (the site publishes three articles a day), in this order:
 
 Société → Sport → Culture → Éducation → Tech → À la découverte → (back to Société)
 
@@ -23,7 +23,7 @@ section of the most recent article that has an `ai-note` in its page
 - **À la découverte**: an evergreen profile or discovery, like the archive's series: an inspiring
   person (Haitian figures first), a place, a scientific phenomenon, a historical event.
 
-Avoid repeating a subject already covered: check the titles in `posts.js`.
+Avoid repeating a subject already covered: check the titles in `posts.js`, especially today's other articles.
 
 ## 3. Research: rules that must not be broken
 
