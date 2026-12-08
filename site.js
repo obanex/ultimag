@@ -22,19 +22,22 @@ const dateValue = (d) => { const [day, m, y] = d.split(' '); return new Date(+y,
 const byDate = () => [...POSTS].sort((a, b) => dateValue(b.d) - dateValue(a.d));
 const news = () => byDate().filter((p) => p.cat !== 'Annonce');
 
-function frame(p, { tag = false } = {}) {
+// bg: use the poster without text (p.bg) when there is one, for cards that overlay the headline.
+function frame(p, { tag = false, bg = false } = {}) {
   const t = tag ? `<span class="tag">${esc(p.cat)}</span>` : '';
-  if (p.img) {
-    const brand = p.img.endsWith('logo.png') ? ' brand' : '';
-    return `<a class="frame${brand}" href="${postHref(p)}" tabindex="-1" aria-hidden="true"><img src="${root()}${p.img}" alt="" loading="lazy">${t}</a>`;
+  const src = (bg && p.bg) || p.img;
+  if (src) {
+    const brand = src.endsWith('logo.png') ? ' brand' : '';
+    return `<a class="frame${brand}" href="${postHref(p)}" tabindex="-1" aria-hidden="true"><img src="${root()}${src}" alt="" loading="lazy">${t}</a>`;
   }
   return `<a class="frame placeholder" href="${postHref(p)}" tabindex="-1" aria-hidden="true"><span>${esc(p.t)}</span>${t}</a>`;
 }
 
-// One story block. opts: img, dek, cls (extra class), tag (label on image), kicker, h (heading tag)
-function story(p, { img = true, dek = false, cls = '', tag = false, kicker = true, h = 'h3' } = {}) {
+// One story block. opts: img, dek, cls (extra class), tag (label on image), kicker, h (heading tag),
+// bg (image without text, see frame)
+function story(p, { img = true, dek = false, cls = '', tag = false, kicker = true, h = 'h3', bg = false } = {}) {
   return `<article class="story ${cls}">
-    ${img ? frame(p, { tag }) : ''}
+    ${img ? frame(p, { tag, bg }) : ''}
     <div class="text">
       ${kicker ? `<a class="kicker" href="${sectionHref(p.cat)}">${esc(p.cat)}</a>` : ''}
       <${h} class="hl"><a href="${postHref(p)}">${esc(p.t)}</a></${h}>

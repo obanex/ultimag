@@ -72,7 +72,7 @@
 
       // Lead + side column
       const [lead] = take(all, 1);
-      $('lead').innerHTML = story(lead, { dek: true, h: 'h2' });
+      $('lead').innerHTML = story(lead, { dek: true, h: 'h2', bg: true });
       // Side column: three stories, the first one with a photo shown large
       const side = take(all, 3).sort((a, b) => !!b.img - !!a.img);
       $('side').innerHTML = side.map((p, i) => story(p, { img: i === 0 })).join('');

@@ -12,17 +12,35 @@ The JSON file holds:
                   [text](https://link). No HTML.
   sources  (list) at least one {"title": str, "url": "https://..."}
   author   (str, optional)  a real person's name; omit for "la rédaction d'UltiMag"
-  image    (obj, optional)  {"url": "https://upload.wikimedia.org/...", "credit": "Auteur, licence"}
+  image    (obj, optional)  the main photo: {"url": "https://upload.wikimedia.org/...",
+                  "caption": "Ce que montre la photo", "credit": "Auteur, licence"}. It goes in the
+                  cover poster and, in full colour, after the first paragraph.
+  images   (list, optional) more photos, same fields. Place each one in the body on its own line
+                  as [[image 1]], [[image 2]], ... (numbered in list order).
+
+Every article gets a cover poster in the UltiMag style (tools/poster.py), with the main photo in it
+when there is one. Photos must come from Wikimedia Commons (upload.wikimedia.org or thumb.wikimedia.org) under a free licence.
 
 It writes posts/<slug>.html, adds the article at the top of posts.js and prints the new file name.
 Nothing is written if a check fails.
 """
-import html, json, math, re, sys, unicodedata, urllib.request
+import html, io, json, math, re, subprocess, sys, unicodedata, urllib.request
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 SITE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(SITE / 'tools'))
+
+try:
+    from PIL import Image
+except ImportError:  # the cloud sandbox may not have Pillow yet
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '--quiet', '--user', 'pillow'], check=True)
+    import site
+    sys.path.insert(0, site.getusersitepackages())
+    from PIL import Image
+import poster
+
 SECTIONS = ['Société', 'Sport', 'Culture', 'Éducation', 'Tech', 'À la découverte']
 MONTHS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
 AI_NOTE = ('Cet article a été préparé par la rédaction d’UltiMag avec l’aide d’une intelligence artificielle, '
@@ -66,6 +84,49 @@ def markdown(md):
         else:
             out.append(f'<p>{inline(" ".join(l.strip() for l in lines))}</p>')
     return ''.join(out)
+
+
+def check_photo(ph, what):
+    if not isinstance(ph, dict):
+        fail(f'{what} must be an object with url, caption and credit')
+    url = str(ph.get('url', ''))
+    if not url.startswith(('https://upload.wikimedia.org/', 'https://thumb.wikimedia.org/')):
+        fail(f'{what}: only Wikimedia Commons files (https://upload.wikimedia.org/ or '
+             f'https://thumb.wikimedia.org/) are allowed')
+    if not ' '.join(str(ph.get('credit', '')).split()):
+        fail(f'{what}: give the credit (author and licence)')
+    if not ' '.join(str(ph.get('caption', '')).split()):
+        fail(f'{what}: give a short caption')
+
+
+def fetch_photo(url, dest):
+    """Download a photo, shrink it to at most 1600 px and save it as JPEG."""
+    agent = 'UltiMag-site/1.0 (static site build)'
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': agent})
+        data = urllib.request.urlopen(req, timeout=60).read()
+    except Exception:  # e.g. a Python without CA certificates: try curl
+        r = subprocess.run(['curl', '-sfL', '--max-time', '60', '-A', agent, url], capture_output=True)
+        if r.returncode or not r.stdout:
+            fail(f'could not download {url}: pick another photo or leave it out')
+        data = r.stdout
+    try:
+        im = Image.open(io.BytesIO(data))
+        im.load()
+    except Exception:
+        fail(f'{url} is not an image')
+    if min(im.size) < 300:
+        fail(f'{url} is too small ({im.width}x{im.height})')
+    im = im.convert('RGB')
+    im.thumbnail((1600, 1600), Image.LANCZOS)
+    im.save(dest, 'JPEG', quality=85, optimize=True, progressive=True)
+
+
+def figure(src, ph):
+    cap = html.escape(' '.join(str(ph['caption']).split()), quote=False)
+    credit = html.escape(' '.join(str(ph['credit']).split()), quote=False)
+    return (f'<figure><img src="../{src}" alt="{html.escape(cap)}" loading="lazy">'
+            f'<figcaption>{cap} · Photo : {credit}</figcaption></figure>')
 
 
 def initials(name):
@@ -140,26 +201,40 @@ def main():
     date = f'{now.day} {MONTHS[now.month - 1]} {now.year}'
     minutes = max(1, math.ceil(words / 200))
 
-    # Optional photo: only freely licensed images from Wikimedia Commons, with a credit line.
-    img, cover = None, ''
+    # Photos: the main one (in the cover poster and after the first paragraph) and extra ones
+    # placed with [[image N]] markers.
+    extra = a.get('images') or []
+    if not isinstance(extra, list):
+        fail('images must be a list')
     if image:
-        url, credit = str(image.get('url', '')), ' '.join(str(image.get('credit', '')).split())
-        if not url.startswith('https://upload.wikimedia.org/') or not credit:
-            fail('image must be an https://upload.wikimedia.org/ file with a credit line')
-        ext = Path(url.split('?')[0]).suffix.lower()
-        if ext not in ('.jpg', '.jpeg', '.png', '.webp'):
-            fail('image must be a .jpg, .png or .webp file')
-        img = f'images/{slug}{ext}'
-        if not dry:
-            req = urllib.request.Request(url, headers={'User-Agent': 'UltiMag-site/1.0 (static site build)'})
-            data = urllib.request.urlopen(req, timeout=60).read()
-            if len(data) < 5000:
-                fail('image download looks wrong (too small)')
-            (SITE / img).write_bytes(data)
-        cover = (f'<figure class="wrap article-cover"><img src="../{img}" alt="">'
-                 f'<figcaption>Photo : {html.escape(credit, quote=False)}</figcaption></figure>')
+        check_photo(image, 'image')
+    for i, ph in enumerate(extra, 1):
+        check_photo(ph, f'images[{i - 1}]')
+        if f'[[image {i}]]' not in body_md:
+            fail(f'place images[{i - 1}] in the body with a line [[image {i}]]')
+    if any(int(k) > len(extra) for k in re.findall(r'\[\[image (\d+)\]\]', body_md)):
+        fail('the body has an [[image N]] marker without a matching entry in images')
+
+    img = f'images/{slug}.jpg'
+    bg = f'images/{slug}-bg.jpg'  # the poster without text, for the front-page card
+    if not dry:
+        main_photo = None
+        if image:
+            main_photo = SITE / f'images/{slug}-photo.jpg'
+            fetch_photo(image['url'], main_photo)
+        for i, ph in enumerate(extra, 1):
+            fetch_photo(ph['url'], SITE / f'images/{slug}-{i}.jpg')
+        poster.make(SITE / img, title, section, author, main_photo, SITE / bg)
+    cover = f'<figure class="wrap article-cover"><img src="../{img}" alt=""></figure>'
 
     body = markdown(body_md)
+    for i, ph in enumerate(extra, 1):
+        body = body.replace(f'<p>[[image {i}]]</p>', figure(f'images/{slug}-{i}.jpg', ph))
+    if '[[image' in body:
+        fail('put each [[image N]] marker on its own line, with a blank line before and after')
+    if image:
+        main_fig = figure(f'images/{slug}-photo.jpg', image)
+        body = body.replace('</p>', '</p>' + main_fig, 1) if '</p>' in body else main_fig + body
     body += '<h2>Sources</h2><ul>' + ''.join(
         f'<li><a href="{html.escape(s["url"])}" target="_blank" rel="noopener">{html.escape(s["title"], quote=False)}</a></li>'
         for s in sources) + '</ul>'
@@ -178,7 +253,7 @@ def main():
             .replace('{{CAT}}', section))
 
     entry = {'t': title, 'd': date, 'm': minutes, 'cat': section, 'likes': 0, 'views': 0, 'c': 0,
-             'x': excerpt, 'file': slug, 'img': img, 'author': author}
+             'x': excerpt, 'file': slug, 'img': img, 'bg': bg, 'author': author}
     if dry:
         print(json.dumps(entry, ensure_ascii=False, indent=1))
         return

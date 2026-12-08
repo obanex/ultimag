@@ -10,7 +10,8 @@ const POSTS = [
   "c": 0,
   "x": "Le vote prévu le 13 décembre 2026 a été repoussé par le Conseil électoral provisoire. Retour sur les raisons annoncées, sur ce que l’on sait et sur ce que cela signifie pour une jeunesse qui n’a, pour beaucoup, jamais voté.",
   "file": "elections-du-13-decembre-en-haiti-pourquoi-le-scrutin-na-pas-lieu-et-ce-que-cela",
-  "img": null,
+  "img": "images/elections-du-13-decembre-en-haiti-pourquoi-le-scrutin-na-pas-lieu-et-ce-que-cela.jpg",
+  "bg": "images/elections-du-13-decembre-en-haiti-pourquoi-le-scrutin-na-pas-lieu-et-ce-que-cela-bg.jpg",
   "author": null
  },
  {

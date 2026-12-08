@@ -43,7 +43,7 @@ Avoid repeating a subject already covered: check the titles in `posts.js`, espec
 - A strong, factual title (no clickbait, no all-caps). A 1-2 sentence excerpt.
 - Structure: a short intro paragraph, 2-4 `## ` subheadings, and a short conclusion.
   Explain context a young reader may not know.
-- No byline name: the site shows "Par la rédaction d’UltiMag". Do not add phone numbers or
+- No byline name: leave `author` out; the site shows "Par la rédaction d’UltiMag". Do not add phone numbers or
   links to the old Wix site.
 
 ## 5. Create the article
@@ -55,15 +55,37 @@ Write `/tmp/article.json`:
   "title": "…",
   "section": "Société",
   "excerpt": "…",
-  "body": "Paragraphe d'introduction…\n\n## Sous-titre\n\nParagraphe…",
+  "body": "Paragraphe d'introduction…\n\n## Sous-titre\n\nParagraphe…\n\n[[image 1]]\n\nParagraphe…",
   "sources": [{"title": "Nom du média — titre de l'article", "url": "https://…"}],
-  "image": {"url": "https://upload.wikimedia.org/…", "credit": "Auteur, licence (Wikimedia Commons)"}
+  "image": {"url": "https://upload.wikimedia.org/…", "caption": "Ce que montre la photo",
+            "credit": "Auteur, CC BY-SA 4.0, via Wikimedia Commons"},
+  "images": [{"url": "https://upload.wikimedia.org/…", "caption": "…", "credit": "…"}]
 }
 ```
 
-`image` is optional. Only use a photo from Wikimedia Commons whose page shows a free licence
-(CC BY, CC BY-SA, CC0 or public domain), and copy the author and licence into `credit`. If you are
-not sure, leave `image` out: the site shows a branded card instead.
+### Photos (always try)
+
+Articles must not be plain text. The script always makes a cover poster in the UltiMag style, and
+you should add real photos too:
+
+- Find **1 to 3 photos** on Wikimedia Commons (`commons.wikimedia.org`) that show the subject:
+  the person, the place, the team, the object, the event. Search Commons for the subject's name,
+  or open the subject's Wikipedia page and use the photos it shows.
+- Open each file's Commons page (`File:…`) and check the licence: only **CC BY, CC BY-SA, CC0 or
+  public domain**. No "fair use", no non-free logos, no photos of private individuals or minors.
+- Use the direct file link that starts with `https://upload.wikimedia.org/` or
+  `https://thumb.wikimedia.org/` (the "Original file" link, or a 1280px version of it). The
+  Commons API gives both: `commons.wikimedia.org/w/api.php?action=query&titles=File:…&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1280&format=json`
+  (`thumburl`, and the licence and author in `extmetadata`). At least 300 px on the short side.
+- `credit`: the author and the licence exactly as the Commons page shows them, ending with
+  "via Wikimedia Commons". `caption`: one short French sentence saying what the photo shows,
+  only facts from the Commons page or your sources.
+- `image` is the main photo: it goes inside the cover poster and, in colour, after the first
+  paragraph. Extra photos go in `images`; place each one in `body` on its own line, with a blank
+  line before and after, as `[[image 1]]`, `[[image 2]]`, … in list order. Spread them through the
+  article, for example after a subheading's first paragraph.
+- If you find no suitable free photo, leave `image` and `images` out: the article still gets its
+  poster cover. Never use a photo from a news site, Google Images or social media.
 
 Then run:
 
@@ -72,7 +94,8 @@ python3 tools/new_article.py /tmp/article.json --dry-run
 python3 tools/new_article.py /tmp/article.json
 ```
 
-Fix whatever it reports and run it again. Never edit other articles.
+Fix whatever it reports and run it again. Never edit other articles. The script installs Pillow
+with pip if it is missing; if that fails, run `python3 -m pip install --user pillow` yourself.
 
 ## 6. Publish
 

@@ -307,3 +307,4 @@ footer .legal { display: flex; justify-content: space-between; gap: 16px; paddin
 /* Photo credit under a cover, and the note on AI-assisted articles */
 .article-cover figcaption { margin-top: 10px; font: 500 13px/1.4 var(--sans); color: var(--muted); }
 .article-body .ai-note { margin-top: 2.4em; padding-top: 1.2em; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 14px; line-height: 1.6; color: var(--muted); }
+.article-body figure figcaption { margin-top: 10px; font: 500 13px/1.5 var(--sans); color: var(--muted); }
