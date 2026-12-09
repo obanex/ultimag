@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Hôpital général de Port-au-Prince : pourquoi sa réouverture partielle compte pour les Haïtiens",
+  "d": "9 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Fermé depuis février 2024 après des attaques de gangs, l’hôpital de l’Université d’État d’Haïti a rouvert partiellement le 2 décembre 2026, sous forte protection policière. Ce que l’on sait, et ce qui reste à faire.",
+  "file": "hopital-general-de-port-au-prince-pourquoi-sa-reouverture-partielle-compte-pour",
+  "img": "images/hopital-general-de-port-au-prince-pourquoi-sa-reouverture-partielle-compte-pour.jpg",
+  "bg": "images/hopital-general-de-port-au-prince-pourquoi-sa-reouverture-partielle-compte-pour-bg.jpg",
+  "author": null
+ },
+ {
   "t": "La Citadelle Laferrière : la forteresse que Haïti a bâtie pour défendre sa liberté",
   "d": "9 déc. 2026",
   "m": 4,
