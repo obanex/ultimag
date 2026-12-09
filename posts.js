@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "La Citadelle Laferrière : la forteresse que Haïti a bâtie pour défendre sa liberté",
+  "d": "9 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Perchée au sommet d’une montagne près de Milot, la Citadelle est l’un des plus grands monuments de la Caraïbe. Pourquoi Henri Christophe l’a fait construire, et pourquoi elle compte encore aujourd’hui.",
+  "file": "la-citadelle-laferriere-la-forteresse-que-haiti-a-batie-pour-defendre-sa-liberte",
+  "img": "images/la-citadelle-laferriere-la-forteresse-que-haiti-a-batie-pour-defendre-sa-liberte.jpg",
+  "bg": "images/la-citadelle-laferriere-la-forteresse-que-haiti-a-batie-pour-defendre-sa-liberte-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Natcom et Viettel : pourquoi l’arrivée de l’opérateur en République dominicaine intéresse les Haïtiens",
   "d": "8 déc. 2026",
   "m": 4,
