@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Ligue des nations : Haïti éliminée par les États-Unis, mais Miami a fait vibrer la diaspora",
+  "d": "9 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Battue 6-0 à Miami puis 2-0 à Cincinnati en quarts de finale de la Ligue des nations de la Concacaf, Haïti quitte la compétition. Retour sur deux soirées lourdes en scores, mais marquées par un soutien populaire.",
+  "file": "ligue-des-nations-haiti-eliminee-par-les-etats-unis-mais-miami-a-fait-vibrer-la",
+  "img": "images/ligue-des-nations-haiti-eliminee-par-les-etats-unis-mais-miami-a-fait-vibrer-la.jpg",
+  "bg": "images/ligue-des-nations-haiti-eliminee-par-les-etats-unis-mais-miami-a-fait-vibrer-la-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Hôpital général de Port-au-Prince : pourquoi sa réouverture partielle compte pour les Haïtiens",
   "d": "9 déc. 2026",
   "m": 4,
