@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Artisanat en Fête : 20 ans de création haïtienne à l’honneur à Pétion-Ville",
+  "d": "10 déc. 2026",
+  "m": 4,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Les 5 et 6 décembre 2026, le Centre de convention El Rancho a accueilli la 20e édition d’Artisanat en Fête. Pourquoi ce rendez-vous compte pour les créateurs, et pour les jeunes qui rêvent d’en vivre.",
+  "file": "artisanat-en-fete-20-ans-de-creation-haitienne-a-lhonneur-a-petion-ville",
+  "img": "images/artisanat-en-fete-20-ans-de-creation-haitienne-a-lhonneur-a-petion-ville.jpg",
+  "bg": "images/artisanat-en-fete-20-ans-de-creation-haitienne-a-lhonneur-a-petion-ville-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Ligue des nations : Haïti éliminée par les États-Unis, mais Miami a fait vibrer la diaspora",
   "d": "9 déc. 2026",
   "m": 3,
