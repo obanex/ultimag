@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Microsoft corrige 1 329 failles en un mois : pourquoi les mises à jour comptent pour toi",
+  "d": "10 déc. 2026",
+  "m": 3,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 8 décembre 2026, Microsoft a publié un nombre record de correctifs de sécurité. Ce que cela veut dire, et les réflexes simples pour protéger ton ordinateur et tes comptes.",
+  "file": "microsoft-corrige-1-329-failles-en-un-mois-pourquoi-les-mises-a-jour-comptent-po",
+  "img": "images/microsoft-corrige-1-329-failles-en-un-mois-pourquoi-les-mises-a-jour-comptent-po.jpg",
+  "bg": "images/microsoft-corrige-1-329-failles-en-un-mois-pourquoi-les-mises-a-jour-comptent-po-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Dormir pour mieux réussir : les bons réflexes de sommeil quand les examens approchent",
   "d": "10 déc. 2026",
   "m": 4,
