@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Dormir pour mieux réussir : les bons réflexes de sommeil quand les examens approchent",
+  "d": "10 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Veiller tard pour réviser semble une bonne idée. Pourtant, les agences de santé rappellent que le sommeil protège l’attention et la mémoire. Des habitudes simples pour dormir mieux, même quand le programme est chargé.",
+  "file": "dormir-pour-mieux-reussir-les-bons-reflexes-de-sommeil-quand-les-examens-approch",
+  "img": "images/dormir-pour-mieux-reussir-les-bons-reflexes-de-sommeil-quand-les-examens-approch.jpg",
+  "bg": "images/dormir-pour-mieux-reussir-les-bons-reflexes-de-sommeil-quand-les-examens-approch-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Artisanat en Fête : 20 ans de création haïtienne à l’honneur à Pétion-Ville",
   "d": "10 déc. 2026",
   "m": 4,
