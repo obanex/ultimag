@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Anténor Firmin, le Haïtien qui a défendu l’égalité des races en 1885",
+  "d": "11 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Né au Cap-Haïtien en 1850, Anténor Firmin a répondu aux théories racistes de son époque avec un livre de science. Oublié pendant plus d’un siècle, il est aujourd’hui redécouvert dans le monde entier.",
+  "file": "antenor-firmin-le-haitien-qui-a-defendu-legalite-des-races-en-1885",
+  "img": "images/antenor-firmin-le-haitien-qui-a-defendu-legalite-des-races-en-1885.jpg",
+  "bg": "images/antenor-firmin-le-haitien-qui-a-defendu-legalite-des-races-en-1885-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Microsoft corrige 1 329 failles en un mois : pourquoi les mises à jour comptent pour toi",
   "d": "10 déc. 2026",
   "m": 3,
