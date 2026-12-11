@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Football féminin : les Grenadières atteignent leur meilleur classement FIFA de l’histoire",
+  "d": "11 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 7 décembre 2026, Haïti est devenue 45e du classement mondial féminin FIFA, une place record. Ce que cela signifie, et pourquoi la Caraïbe progresse.",
+  "file": "football-feminin-les-grenadieres-atteignent-leur-meilleur-classement-fifa-de-lhi",
+  "img": "images/football-feminin-les-grenadieres-atteignent-leur-meilleur-classement-fifa-de-lhi.jpg",
+  "bg": "images/football-feminin-les-grenadieres-atteignent-leur-meilleur-classement-fifa-de-lhi-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Carrefour : ce que l’on sait de l’opération contre les gangs menée avec des soldats salvadoriens",
   "d": "11 déc. 2026",
   "m": 3,
