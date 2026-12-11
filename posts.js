@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Carrefour : ce que l’on sait de l’opération contre les gangs menée avec des soldats salvadoriens",
+  "d": "11 déc. 2026",
+  "m": 3,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Les 2 et 3 décembre 2026, une opération conjointe a visé Carrefour, aux portes de Port-au-Prince. Ce qui est confirmé, ce qui vient surtout des autorités, et pourquoi cette commune compte.",
+  "file": "carrefour-ce-que-lon-sait-de-loperation-contre-les-gangs-menee-avec-des-soldats",
+  "img": "images/carrefour-ce-que-lon-sait-de-loperation-contre-les-gangs-menee-avec-des-soldats.jpg",
+  "bg": "images/carrefour-ce-que-lon-sait-de-loperation-contre-les-gangs-menee-avec-des-soldats-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Anténor Firmin, le Haïtien qui a défendu l’égalité des races en 1885",
   "d": "11 déc. 2026",
   "m": 4,
