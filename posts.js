@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Codes SMS : pourquoi la FIDO Alliance veut les remplacer, et comment protéger tes comptes",
+  "d": "12 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 3 décembre 2026, la FIDO Alliance a lancé un chantier pour remplacer les codes reçus par SMS, jugés trop faciles à détourner. En attendant, voici quelques réflexes pour sécuriser tes comptes.",
+  "file": "codes-sms-pourquoi-la-fido-alliance-veut-les-remplacer-et-comment-proteger-tes-c",
+  "img": "images/codes-sms-pourquoi-la-fido-alliance-veut-les-remplacer-et-comment-proteger-tes-c.jpg",
+  "bg": "images/codes-sms-pourquoi-la-fido-alliance-veut-les-remplacer-et-comment-proteger-tes-c-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Calendrier scolaire 2026-2027 : les dates à noter pour préparer ses examens",
   "d": "12 déc. 2026",
   "m": 4,
