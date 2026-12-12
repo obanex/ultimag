@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Calendrier scolaire 2026-2027 : les dates à noter pour préparer ses examens",
+  "d": "12 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "194 jours de classe, quatre périodes de contrôle et des examens officiels en juin et juillet 2027 : le calendrier du MENFP, lu pour vous, avec quelques conseils pour organiser votre année.",
+  "file": "calendrier-scolaire-2026-2027-les-dates-a-noter-pour-preparer-ses-examens",
+  "img": "images/calendrier-scolaire-2026-2027-les-dates-a-noter-pour-preparer-ses-examens.jpg",
+  "bg": "images/calendrier-scolaire-2026-2027-les-dates-a-noter-pour-preparer-ses-examens-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Le zellige à l’UNESCO : une mosaïque, deux pays et un débat sur l’origine du patrimoine",
   "d": "12 déc. 2026",
   "m": 3,
