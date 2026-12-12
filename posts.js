@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Le zellige à l’UNESCO : une mosaïque, deux pays et un débat sur l’origine du patrimoine",
+  "d": "12 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 3 décembre 2026, l’UNESCO a inscrit le zellige sur sa liste du patrimoine immatériel, sur dossier algérien, sans reconnaître de propriété exclusive. Haïti a demandé un report. Explications.",
+  "file": "le-zellige-a-lunesco-une-mosaique-deux-pays-et-un-debat-sur-lorigine-du-patrimoi",
+  "img": "images/le-zellige-a-lunesco-une-mosaique-deux-pays-et-un-debat-sur-lorigine-du-patrimoi.jpg",
+  "bg": "images/le-zellige-a-lunesco-une-mosaique-deux-pays-et-un-debat-sur-lorigine-du-patrimoi-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Football féminin : les Grenadières atteignent leur meilleur classement FIFA de l’histoire",
   "d": "11 déc. 2026",
   "m": 3,
