@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Élections en Haïti : pourquoi le vote du 13 décembre n’a pas lieu, et ce que prévoit le nouveau calendrier",
+  "d": "13 déc. 2026",
+  "m": 3,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le premier tour devait se tenir ce 13 décembre 2026. Il a été repoussé deux fois : le Conseil électoral vise désormais le 18 juillet 2027. Explications simples pour comprendre ce qui bloque.",
+  "file": "elections-en-haiti-pourquoi-le-vote-du-13-decembre-na-pas-lieu-et-ce-que-prevoit",
+  "img": "images/elections-en-haiti-pourquoi-le-vote-du-13-decembre-na-pas-lieu-et-ce-que-prevoit.jpg",
+  "bg": "images/elections-en-haiti-pourquoi-le-vote-du-13-decembre-na-pas-lieu-et-ce-que-prevoit-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Jean-Michel Basquiat, le peintre new-yorkais dont le père venait de Port-au-Prince",
   "d": "13 déc. 2026",
   "m": 4,
