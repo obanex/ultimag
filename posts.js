@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Jean-Michel Basquiat, le peintre new-yorkais dont le père venait de Port-au-Prince",
+  "d": "13 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Né à Brooklyn d’un père haïtien et d’une mère portoricaine, Basquiat est passé des murs de Manhattan aux plus grands musées du monde. Retour sur un parcours fulgurant, mort à 27 ans.",
+  "file": "jean-michel-basquiat-le-peintre-new-yorkais-dont-le-pere-venait-de-port-au-princ",
+  "img": "images/jean-michel-basquiat-le-peintre-new-yorkais-dont-le-pere-venait-de-port-au-princ.jpg",
+  "bg": "images/jean-michel-basquiat-le-peintre-new-yorkais-dont-le-pere-venait-de-port-au-princ-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Codes SMS : pourquoi la FIDO Alliance veut les remplacer, et comment protéger tes comptes",
   "d": "12 déc. 2026",
   "m": 4,
