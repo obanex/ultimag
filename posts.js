@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Mondial féminin 2027 : Haïti affrontera le Ghana pour un dernier billet pour le Brésil",
+  "d": "13 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le tirage au sort du 10 décembre a désigné l’adversaire des Grenadières dans le barrage intercontinental : le Ghana, en un seul match, entre le 23 février et le 6 mars 2027. Ce qu’il faut savoir.",
+  "file": "mondial-feminin-2027-haiti-affrontera-le-ghana-pour-un-dernier-billet-pour-le-br",
+  "img": "images/mondial-feminin-2027-haiti-affrontera-le-ghana-pour-un-dernier-billet-pour-le-br.jpg",
+  "bg": "images/mondial-feminin-2027-haiti-affrontera-le-ghana-pour-un-dernier-billet-pour-le-br-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Élections en Haïti : pourquoi le vote du 13 décembre n’a pas lieu, et ce que prévoit le nouveau calendrier",
   "d": "13 déc. 2026",
   "m": 3,
