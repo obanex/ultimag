@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Chiffrement post-quantique : pourquoi huit géants du numérique pressent le monde de changer ses codes secrets",
+  "d": "14 déc. 2026",
+  "m": 5,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 2 décembre, Amazon, Apple, Google, Microsoft et quatre autres entreprises ont appuyé un appel du gouvernement américain : passer plus vite à un chiffrement capable de résister aux futurs ordinateurs quantiques. Explications simples.",
+  "file": "chiffrement-post-quantique-pourquoi-huit-geants-du-numerique-pressent-le-monde-d",
+  "img": "images/chiffrement-post-quantique-pourquoi-huit-geants-du-numerique-pressent-le-monde-d.jpg",
+  "bg": "images/chiffrement-post-quantique-pourquoi-huit-geants-du-numerique-pressent-le-monde-d-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Bourses d’études à l’étranger : ce que disent Chevening et Eiffel, et comment préparer son dossier",
   "d": "14 déc. 2026",
   "m": 4,
