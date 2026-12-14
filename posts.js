@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Bourses d’études à l’étranger : ce que disent Chevening et Eiffel, et comment préparer son dossier",
+  "d": "14 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Chevening (Royaume-Uni) et Eiffel (France) fonctionnent très différemment : conditions, âge, qui dépose le dossier, dates. Voici ce que disent leurs pages officielles et comment t’y préparer.",
+  "file": "bourses-detudes-a-letranger-ce-que-disent-chevening-et-eiffel-et-comment-prepare",
+  "img": "images/bourses-detudes-a-letranger-ce-que-disent-chevening-et-eiffel-et-comment-prepare.jpg",
+  "bg": "images/bourses-detudes-a-letranger-ce-que-disent-chevening-et-eiffel-et-comment-prepare-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Centre d’Art : six tableaux haïtiens touchés par des balles restaurés et montrés à Paris",
   "d": "14 déc. 2026",
   "m": 4,
