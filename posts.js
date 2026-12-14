@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Centre d’Art : six tableaux haïtiens touchés par des balles restaurés et montrés à Paris",
+  "d": "14 déc. 2026",
+  "m": 4,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 8 décembre, six œuvres du Centre d’Art de Port-au-Prince, abîmées par des projectiles, ont été présentées à Paris après restauration. Plus de cent autres attendent.",
+  "file": "centre-dart-six-tableaux-haitiens-touches-par-des-balles-restaures-et-montres-a",
+  "img": "images/centre-dart-six-tableaux-haitiens-touches-par-des-balles-restaures-et-montres-a.jpg",
+  "bg": "images/centre-dart-six-tableaux-haitiens-touches-par-des-balles-restaures-et-montres-a-bg.jpg",
+  "author": null
+ },
+ {
   "t": "Mondial féminin 2027 : Haïti affrontera le Ghana pour un dernier billet pour le Brésil",
   "d": "13 déc. 2026",
   "m": 3,
