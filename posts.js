@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Serbie : l'explosion d'une usine de TNT fait au moins 13 morts et 1 700 blessés",
+  "d": "15 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Dans la nuit du 12 décembre, une série d'explosions a détruit l'usine Prva Iskra, près de Belgrade. Toute la ville de Baric a été évacuée, le gouvernement n'exclut pas un sabotage.",
+  "file": "serbie-l-explosion-d-une-usine-de-tnt-fait-au-moins-13-morts-et-1-700-blesses",
+  "img": "images/serbie-l-explosion-d-une-usine-de-tnt-fait-au-moins-13-morts-et-1-700-blesses.jpg",
+  "bg": "images/serbie-l-explosion-d-une-usine-de-tnt-fait-au-moins-13-morts-et-1-700-blesses.jpg",
+  "author": null
+ },
+ {
   "t": "La Visite, la forêt de pins d’Haïti qui culmine à 2 275 mètres d’altitude",
   "d": "15 déc. 2026",
   "m": 3,
