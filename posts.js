@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "NBA Cup : les Celtics dominent les Spurs et Wembanyama perd une troisième finale d'affilée",
+  "d": "14 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Vendredi soir à Indianapolis, les Celtics ont battu les Spurs 94-84 et remporté leur première NBA Cup. Jayson Tatum est élu MVP, Victor Wembanyama a réussi 30 points, mais cela n'a pas suffi.",
+  "file": "nba-cup-les-celtics-dominent-les-spurs-et-wembanyama-perd-une-troisieme-finale-d",
+  "img": "images/nba-cup-les-celtics-dominent-les-spurs-et-wembanyama-perd-une-troisieme-finale-d.jpg",
+  "bg": "images/nba-cup-les-celtics-dominent-les-spurs-et-wembanyama-perd-une-troisieme-finale-d.jpg",
+  "author": null
+ },
+ {
   "t": "El Niño bat tous les records : l'ONU parle du phénomène le plus fort depuis 1950",
   "d": "14 déc. 2026",
   "m": 4,
