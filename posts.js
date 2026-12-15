@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Ligue des champions : Mbappé et le Real Madrid humilient Arsenal chez lui, 4-2",
+  "d": "15 déc. 2026",
+  "m": 4,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Deux buts en quatre minutes, un Mbappé injouable et une place en huitièmes déjà acquise : le Real Madrid a mis fin à vingt matches sans défaite d'Arsenal en Ligue des champions.",
+  "file": "ligue-des-champions-mbappe-et-le-real-madrid-humilient-arsenal-chez-lui-4-2",
+  "img": "images/ligue-des-champions-mbappe-et-le-real-madrid-humilient-arsenal-chez-lui-4-2.jpg",
+  "bg": "images/ligue-des-champions-mbappe-et-le-real-madrid-humilient-arsenal-chez-lui-4-2.jpg",
+  "author": null
+ },
+ {
   "t": "Serbie : l'explosion d'une usine de TNT fait au moins 13 morts et 1 700 blessés",
   "d": "15 déc. 2026",
   "m": 4,
