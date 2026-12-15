@@ -115,8 +115,12 @@ image that does not show the subject.
 - `credit` says where the photo comes from: the photographer or agency and the site when the
   page shows them ("Reuters / France 24", "AFP via Le Monde", "Le Nouvelliste",
   "Site officiel de la FIFA"), otherwise the site's name.
-- `caption` is one short French sentence saying what the photo shows, with facts from the page
-  or your sources only. If you cannot tell what the photo shows, choose another one.
+- `caption` is one short French sentence that **describes what is visible in the photo** (who or
+  what, where, when if known), like a news agency caption: "Des policiers aident des habitants à
+  traverser une rue inondée à Piura, au Pérou, le 27 novembre 2026." It may add a short link to the
+  story after a colon, but never replace the description with a sentence about the story. Use
+  facts from the page or your sources only. If you cannot tell what the photo shows, choose
+  another one.
 - The cover photo must be big and sharp: **at least 1200 pixels wide** if you can find one, never
   under 1000 (the script refuses smaller covers). For a news page, the main photo is usually
   big enough; on Wikimedia Commons, use the original file or a 1600px version. Photos inside
@@ -154,7 +158,10 @@ python3 tools/new_article.py /tmp/article.json
 Fix whatever it reports and run it again. Never edit other articles. The script installs Pillow
 with pip if it is missing; if that fails, run `python3 -m pip install --user pillow` yourself.
 
-Before you publish, open `posts/<file>.html` and reread the article once as an editor: cut any
+Before you publish, look at each photo the script saved in `images/` (open the files with the
+Read tool) and check that each caption matches what you see; fix the JSON and run the script again
+if not (first remove the article it added: `git checkout posts.js && git clean -fd posts images`).
+Then open `posts/<file>.html` and reread the article once as an editor: cut any
 phrase from the list in section 4, any recap, any sentence that only says something is important.
 
 ## 7. Publish
