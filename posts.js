@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Émeline Michel aux Cayes : la chanteuse ouvre ses quarante ans de scène par un atelier et un concert",
+  "d": "14 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Du 15 au 18 décembre, la « reine de la chanson haïtienne » forme dix jeunes chanteuses du Sud, puis monte sur scène à La Cayenne. Retour sur le parcours d'une artiste née aux Gonaïves.",
+  "file": "emeline-michel-aux-cayes-la-chanteuse-ouvre-ses-quarante-ans-de-scene-par-un-ate",
+  "img": "images/emeline-michel-aux-cayes-la-chanteuse-ouvre-ses-quarante-ans-de-scene-par-un-ate.jpg",
+  "bg": "images/emeline-michel-aux-cayes-la-chanteuse-ouvre-ses-quarante-ans-de-scene-par-un-ate.jpg",
+  "author": null
+ },
+ {
   "t": "NBA Cup : les Celtics dominent les Spurs et Wembanyama perd une troisième finale d'affilée",
   "d": "14 déc. 2026",
   "m": 3,
