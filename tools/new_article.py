@@ -12,14 +12,15 @@ The JSON file holds:
                   [text](https://link). No HTML.
   sources  (list) at least one {"title": str, "url": "https://..."}
   author   (str, optional)  a real person's name; omit for "la rédaction d'UltiMag"
-  image    (obj, optional)  the main photo: {"url": "https://upload.wikimedia.org/...",
-                  "caption": "Ce que montre la photo", "credit": "Auteur, licence"}. It goes in the
-                  cover poster and, in full colour, after the first paragraph.
+  image    (obj, optional)  the cover photo: {"url": "...", "caption": "Ce que montre la photo",
+                  "credit": "where it comes from, e.g. Le Nouvelliste or AFP / Le Monde"}.
   images   (list, optional) more photos, same fields. Place each one in the body on its own line
                   as [[image 1]], [[image 2]], ... (numbered in list order).
 
-Every article gets a cover poster in the UltiMag style (tools/poster.py), with the main photo in it
-when there is one. Photos must come from Wikimedia Commons (upload.wikimedia.org or thumb.wikimedia.org) under a free licence.
+A photo url can be a direct image link or the link of a web page (a news article, for example):
+for a page, the script takes the page's main photo (its og:image). When there is a cover photo, it
+is the article's cover; when there is none, the cover is a poster in the UltiMag style
+(tools/poster.py).
 
 It writes posts/<slug>.html, adds the article at the top of posts.js and prints the new file name.
 Nothing is written if a check fails.
@@ -45,6 +46,11 @@ SECTIONS = ['Société', 'Sport', 'Culture', 'Éducation', 'Tech', 'À la décou
 MONTHS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
 AI_NOTE = ('Cet article a été préparé par la rédaction d’UltiMag avec l’aide d’une intelligence artificielle, '
            'à partir des sources citées ci-dessus.')
+# Recap or "why it matters to you" sections that make articles read like AI.
+STOCK_HEADING = re.compile(
+    r"retenir|en r[ée]sum[ée]|conclusion|pour (les )?jeunes|pour la jeunesse|pour toi|pour vous|"
+    r"t['’]apprendre|vous apprendre|te concerne|vous concerne|ce que cela (signifie|change)|"
+    r"pourquoi (c['’]est|cela|ça) (compte|important)", re.I)
 PHONE = re.compile(r'\+?\(?\d{3}\)?[\s.-]?\d{4}[\s.-]?\d{4}')
 
 
@@ -90,33 +96,55 @@ def check_photo(ph, what):
     if not isinstance(ph, dict):
         fail(f'{what} must be an object with url, caption and credit')
     url = str(ph.get('url', ''))
-    if not url.startswith(('https://upload.wikimedia.org/', 'https://thumb.wikimedia.org/')):
-        fail(f'{what}: only Wikimedia Commons files (https://upload.wikimedia.org/ or '
-             f'https://thumb.wikimedia.org/) are allowed')
+    if not url.startswith(('https://', 'http://')):
+        fail(f'{what}: url must be an http(s) link')
     if not ' '.join(str(ph.get('credit', '')).split()):
-        fail(f'{what}: give the credit (author and licence)')
+        fail(f'{what}: give the credit (where the photo comes from)')
     if not ' '.join(str(ph.get('caption', '')).split()):
         fail(f'{what}: give a short caption')
 
 
-def fetch_photo(url, dest):
-    """Download a photo, shrink it to at most 1600 px and save it as JPEG."""
-    agent = 'UltiMag-site/1.0 (static site build)'
+BROWSER = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
+           '(KHTML, like Gecko) Chrome/131.0 Safari/537.36')
+
+
+def download(url):
     try:
-        req = urllib.request.Request(url, headers={'User-Agent': agent})
-        data = urllib.request.urlopen(req, timeout=60).read()
+        req = urllib.request.Request(url, headers={'User-Agent': BROWSER, 'Accept': '*/*'})
+        return urllib.request.urlopen(req, timeout=60).read()
     except Exception:  # e.g. a Python without CA certificates: try curl
-        r = subprocess.run(['curl', '-sfL', '--max-time', '60', '-A', agent, url], capture_output=True)
+        r = subprocess.run(['curl', '-sfL', '--max-time', '60', '-A', BROWSER, url], capture_output=True)
         if r.returncode or not r.stdout:
             fail(f'could not download {url}: pick another photo or leave it out')
-        data = r.stdout
+        return r.stdout
+
+
+def page_photo(page_url, data):
+    """The main photo of a web page: its og:image or twitter:image."""
+    from urllib.parse import urljoin
+    text = data[:400000].decode('utf-8', 'ignore')
+    for prop in ('og:image:secure_url', 'og:image', 'twitter:image', 'twitter:image:src'):
+        for tag in re.findall(r'<meta\b[^>]*>', text, re.I):
+            if re.search(rf'(?:property|name)\s*=\s*["\']{re.escape(prop)}["\']', tag, re.I):
+                m = re.search(r'content\s*=\s*["\']([^"\']+)', tag, re.I)
+                if m:
+                    return urljoin(page_url, html.unescape(m.group(1).strip()))
+    fail(f'{page_url} is a page without a main photo: give a direct image link or another page')
+
+
+def fetch_photo(url, dest):
+    """Download a photo (or the main photo of a page), shrink it to at most 1600 px, save as JPEG."""
+    data = download(url)
+    if data.lstrip()[:15].lower().startswith((b'<!doctype', b'<html', b'<head', b'<meta')) or b'<html' in data[:2000].lower():
+        url = page_photo(url, data)
+        data = download(url)
     try:
         im = Image.open(io.BytesIO(data))
         im.load()
     except Exception:
         fail(f'{url} is not an image')
     if min(im.size) < 300:
-        fail(f'{url} is too small ({im.width}x{im.height})')
+        fail(f'{url} is too small ({im.width}x{im.height}): pick a bigger photo')
     im = im.convert('RGB')
     im.thumbnail((1600, 1600), Image.LANCZOS)
     im.save(dest, 'JPEG', quality=85, optimize=True, progressive=True)
@@ -187,6 +215,10 @@ def main():
         fail('remove phone numbers from the article')
     if 'wixsite' in everything:
         fail('remove links to the old Wix site')
+    for h in re.findall(r'^##\s+(.+)$', body_md, re.M):
+        if STOCK_HEADING.search(h):
+            fail(f'remove the stock section "{h.strip()}": end on a strong last paragraph instead '
+                 f'(see section 4 of tools/DAILY_ARTICLE.md)')
 
     posts = load_posts()
     norm = lambda s: re.sub(r'\W+', '', s.lower())
@@ -218,23 +250,28 @@ def main():
     img = f'images/{slug}.jpg'
     bg = f'images/{slug}-bg.jpg'  # the poster without text, for the front-page card
     if not dry:
-        main_photo = None
-        if image:
-            main_photo = SITE / f'images/{slug}-photo.jpg'
-            fetch_photo(image['url'], main_photo)
         for i, ph in enumerate(extra, 1):
             fetch_photo(ph['url'], SITE / f'images/{slug}-{i}.jpg')
-        poster.make(SITE / img, title, section, author, main_photo, SITE / bg)
-    cover = f'<figure class="wrap article-cover"><img src="../{img}" alt=""></figure>'
+        if image:
+            fetch_photo(image['url'], SITE / img)
+            bg = img
+        else:
+            poster.make(SITE / img, title, section, author, None, SITE / bg)
+    elif image:
+        bg = img
+    if image:
+        cap = html.escape(' '.join(str(image['caption']).split()), quote=False)
+        credit = html.escape(' '.join(str(image['credit']).split()), quote=False)
+        cover = (f'<figure class="wrap article-cover"><img src="../{img}" alt="{html.escape(cap)}">'
+                 f'<figcaption>{cap} · Photo : {credit}</figcaption></figure>')
+    else:
+        cover = f'<figure class="wrap article-cover"><img src="../{img}" alt=""></figure>'
 
     body = markdown(body_md)
     for i, ph in enumerate(extra, 1):
         body = body.replace(f'<p>[[image {i}]]</p>', figure(f'images/{slug}-{i}.jpg', ph))
     if '[[image' in body:
         fail('put each [[image N]] marker on its own line, with a blank line before and after')
-    if image:
-        main_fig = figure(f'images/{slug}-photo.jpg', image)
-        body = body.replace('</p>', '</p>' + main_fig, 1) if '</p>' in body else main_fig + body
     body += '<h2>Sources</h2><ul>' + ''.join(
         f'<li><a href="{html.escape(s["url"])}" target="_blank" rel="noopener">{html.escape(s["title"], quote=False)}</a></li>'
         for s in sources) + '</ul>'
