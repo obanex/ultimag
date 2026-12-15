@@ -151,6 +151,31 @@ def fetch_photo(url, dest, min_width=600):
     im.save(dest, 'JPEG', quality=85, optimize=True, progressive=True)
 
 
+def _structure(path, n=16):
+    from PIL import ImageOps
+    im = ImageOps.grayscale(Image.open(path)).resize((n + 1, n), Image.LANCZOS)
+    px = im.tobytes()
+    return [px[r * (n + 1) + c] > px[r * (n + 1) + c + 1] for r in range(n) for c in range(n)]
+
+
+def _colours(path):
+    data = Image.open(path).convert('RGB').resize((128, 128)).tobytes()
+    h = [0] * 512
+    for i in range(0, len(data), 3):
+        h[(data[i] >> 5) * 64 + (data[i + 1] >> 5) * 8 + (data[i + 2] >> 5)] += 1
+    total = sum(h)
+    return [x / total for x in h]
+
+
+def same_scene(a, b):
+    """True when two photos are the same shot or the same moment taken seconds apart.
+    Thresholds were set on the site's own photos: such pairs share most of their colours and much
+    of their structure; different photos of the same story do not share both."""
+    colours = sum(min(x, y) for x, y in zip(_colours(a), _colours(b)))
+    structure = sum(x != y for x, y in zip(_structure(a), _structure(b)))
+    return colours > 0.6 and structure <= 108
+
+
 def figure(src, ph):
     cap = html.escape(' '.join(str(ph['caption']).split()), quote=False)
     credit = html.escape(' '.join(str(ph['credit']).split()), quote=False)
@@ -241,6 +266,9 @@ def main():
         fail('images must be a list')
     if image:
         check_photo(image, 'image')
+    links = [str(ph.get('url', '')) for ph in ([image] if image else []) + list(extra) if isinstance(ph, dict)]
+    if len(set(links)) != len(links):
+        fail('the same photo link is used twice: every photo must be different')
     for i, ph in enumerate(extra, 1):
         check_photo(ph, f'images[{i - 1}]')
         if f'[[image {i}]]' not in body_md:
@@ -258,6 +286,15 @@ def main():
             bg = img
         else:
             poster.make(SITE / img, title, section, author, None, SITE / bg)
+        photos = ([('image', SITE / img)] if image else []) + \
+                 [(f'images[{i - 1}]', SITE / f'images/{slug}-{i}.jpg') for i in range(1, len(extra) + 1)]
+        for i in range(len(photos)):
+            for j in range(i + 1, len(photos)):
+                if same_scene(photos[i][1], photos[j][1]):
+                    for _, path in photos:
+                        path.unlink(missing_ok=True)
+                    fail(f'{photos[j][0]} shows the same scene as {photos[i][0]}: every photo must show '
+                         f'something different. Drop it or pick a different photo.')
     elif image:
         bg = img
     if image:

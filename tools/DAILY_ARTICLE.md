@@ -125,8 +125,14 @@ image that does not show the subject.
   under 1000 (the script refuses smaller covers). For a news page, the main photo is usually
   big enough; on Wikimedia Commons, use the original file or a 1600px version. Photos inside
   the article can be smaller, at least 600 pixels wide.
-- `image` is the cover photo, the best one. Add 1 or 2 more in `images` if they show something
-  different, and place each one in `body` on its own line, with a blank line before and after,
+- `image` is the cover photo, the best one. Add 1 or 2 more in `images` only if each one shows
+  **something different**: another person, another place, another moment of the story (the
+  match and the trophy, the singer and the poster of her show, the flood and the dry fields).
+  Never two shots of the same scene, even from another angle or a few seconds apart: on photo
+  sites, the photos next to each other are often from the same series, so do not take two from
+  one series. The script refuses photos that show the same scene. One good photo is better than
+  two similar ones.
+- Place each extra photo in `body` on its own line, with a blank line before and after,
   as `[[image 1]]`, `[[image 2]]`, … in list order, spread through the article.
 - Only if you find no photo of the subject at all, leave `image` out: the script then makes a
   branded poster as the cover.
@@ -159,7 +165,7 @@ Fix whatever it reports and run it again. Never edit other articles. The script 
 with pip if it is missing; if that fails, run `python3 -m pip install --user pillow` yourself.
 
 Before you publish, look at each photo the script saved in `images/` (open the files with the
-Read tool) and check that each caption matches what you see; fix the JSON and run the script again
+Read tool), check that each caption matches what you see and that no two photos look alike; fix the JSON and run the script again
 if not (first remove the article it added: `git checkout posts.js && git clean -fd posts images`).
 Then open `posts/<file>.html` and reread the article once as an editor: cut any
 phrase from the list in section 4, any recap, any sentence that only says something is important.
