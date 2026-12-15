@@ -132,7 +132,7 @@ def page_photo(page_url, data):
     fail(f'{page_url} is a page without a main photo: give a direct image link or another page')
 
 
-def fetch_photo(url, dest):
+def fetch_photo(url, dest, min_width=600):
     """Download a photo (or the main photo of a page), shrink it to at most 1600 px, save as JPEG."""
     data = download(url)
     if data.lstrip()[:15].lower().startswith((b'<!doctype', b'<html', b'<head', b'<meta')) or b'<html' in data[:2000].lower():
@@ -143,8 +143,9 @@ def fetch_photo(url, dest):
         im.load()
     except Exception:
         fail(f'{url} is not an image')
-    if min(im.size) < 300:
-        fail(f'{url} is too small ({im.width}x{im.height}): pick a bigger photo')
+    if im.width < min_width or min(im.size) < 300:
+        fail(f'{url} is too small ({im.width}x{im.height}, at least {min_width} px wide needed): '
+             f'find a bigger version or another photo')
     im = im.convert('RGB')
     im.thumbnail((1600, 1600), Image.LANCZOS)
     im.save(dest, 'JPEG', quality=85, optimize=True, progressive=True)
@@ -253,7 +254,7 @@ def main():
         for i, ph in enumerate(extra, 1):
             fetch_photo(ph['url'], SITE / f'images/{slug}-{i}.jpg')
         if image:
-            fetch_photo(image['url'], SITE / img)
+            fetch_photo(image['url'], SITE / img, min_width=1000)
             bg = img
         else:
             poster.make(SITE / img, title, section, author, None, SITE / bg)

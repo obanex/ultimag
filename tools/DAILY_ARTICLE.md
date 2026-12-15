@@ -91,6 +91,13 @@ No exclamation marks.
 question and not clickbait, 50-110 characters, no colon followed by "ce que…" or "pourquoi…"
 formulas. The excerpt is one or two sentences that make people want to read.
 
+**Write for readers in Haiti and the diaspora.** Many sources are French, American or Canadian:
+do not copy their local details. Give times in Haiti time (and New York time for the diaspora
+when useful), prices in gourdes or US dollars, and practical advice that works in Haiti. Leave out
+details that only matter in another country (a time in Paris or Toulouse, a French school
+calendar, a local shop). When a story is international, say what it means for Haiti or the
+diaspora only if the sources give a real link; do not invent one.
+
 Do not add a byline name, phone numbers or links to the old Wix site.
 
 ## 5. Photos: every article needs real ones
@@ -110,6 +117,10 @@ image that does not show the subject.
   "Site officiel de la FIFA"), otherwise the site's name.
 - `caption` is one short French sentence saying what the photo shows, with facts from the page
   or your sources only. If you cannot tell what the photo shows, choose another one.
+- The cover photo must be big and sharp: **at least 1200 pixels wide** if you can find one, never
+  under 1000 (the script refuses smaller covers). For a news page, the main photo is usually
+  big enough; on Wikimedia Commons, use the original file or a 1600px version. Photos inside
+  the article can be smaller, at least 600 pixels wide.
 - `image` is the cover photo, the best one. Add 1 or 2 more in `images` if they show something
   different, and place each one in `body` on its own line, with a blank line before and after,
   as `[[image 1]]`, `[[image 2]]`, … in list order, spread through the article.
