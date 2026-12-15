@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Microsoft corrige 1 329 failles en une journée, et deux étaient déjà attaquées",
+  "d": "15 déc. 2026",
+  "m": 3,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 8 décembre, Microsoft a publié ses derniers correctifs de l'année : 1 329 vulnérabilités, un volume qui n'a plus rien d'exceptionnel. Parmi elles, deux failles étaient déjà exploitées par des attaquants.",
+  "file": "microsoft-corrige-1-329-failles-en-une-journee-et-deux-etaient-deja-attaquees",
+  "img": "images/microsoft-corrige-1-329-failles-en-une-journee-et-deux-etaient-deja-attaquees.jpg",
+  "bg": "images/microsoft-corrige-1-329-failles-en-une-journee-et-deux-etaient-deja-attaquees.jpg",
+  "author": null
+ },
+ {
   "t": "Aux Cayes, les 23 premiers bacheliers agricoles d'Haïti ont passé l'examen dans un jardin",
   "d": "15 déc. 2026",
   "m": 4,
