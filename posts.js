@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Aux Cayes, les 23 premiers bacheliers agricoles d'Haïti ont passé l'examen dans un jardin",
+  "d": "15 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "En juillet, les élèves du Lycée technique agricole de Cance ont inauguré le baccalauréat technologique en agronomie. Pour l'épreuve pratique, la salle de classe était un jardin expérimental.",
+  "file": "aux-cayes-les-23-premiers-bacheliers-agricoles-d-haiti-ont-passe-l-examen-dans-u",
+  "img": "images/aux-cayes-les-23-premiers-bacheliers-agricoles-d-haiti-ont-passe-l-examen-dans-u.jpg",
+  "bg": "images/aux-cayes-les-23-premiers-bacheliers-agricoles-d-haiti-ont-passe-l-examen-dans-u.jpg",
+  "author": null
+ },
+ {
   "t": "Émeline Michel aux Cayes : la chanteuse ouvre ses quarante ans de scène par un atelier et un concert",
   "d": "14 déc. 2026",
   "m": 3,
