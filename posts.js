@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "El Niño bat tous les records : l'ONU parle du phénomène le plus fort depuis 1950",
+  "d": "14 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 3 décembre, l'Organisation météorologique mondiale a annoncé que le El Niño de 2026 est le plus puissant jamais mesuré. Inondations au Pérou, sécheresse en Amérique centrale, faim en vue : et les Caraïbes dans tout ça ?",
+  "file": "el-nino-bat-tous-les-records-l-onu-parle-du-phenomene-le-plus-fort-depuis-1950",
+  "img": "images/el-nino-bat-tous-les-records-l-onu-parle-du-phenomene-le-plus-fort-depuis-1950.jpg",
+  "bg": "images/el-nino-bat-tous-les-records-l-onu-parle-du-phenomene-le-plus-fort-depuis-1950.jpg",
+  "author": null
+ },
+ {
   "t": "Géminides : la pluie d'étoiles filantes de décembre vient d'un astéroïde, pas d'une comète",
   "d": "14 déc. 2026",
   "m": 3,
