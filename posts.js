@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Géminides : la pluie d'étoiles filantes de décembre vient d'un astéroïde, pas d'une comète",
+  "d": "14 déc. 2026",
+  "m": 3,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Chaque mois de décembre, la Terre traverse un nuage de poussières laissé par Phaéton, un astéroïde qui se comporte comme une comète éteinte. Le pic vient de passer, l'histoire commence en 1830.",
+  "file": "geminides-la-pluie-d-etoiles-filantes-de-decembre-vient-d-un-asteroide-pas-d-une",
+  "img": "images/geminides-la-pluie-d-etoiles-filantes-de-decembre-vient-d-un-asteroide-pas-d-une.jpg",
+  "bg": "images/geminides-la-pluie-d-etoiles-filantes-de-decembre-vient-d-un-asteroide-pas-d-une.jpg",
+  "author": null
+ },
+ {
   "t": "Chiffrement post-quantique : pourquoi huit géants du numérique pressent le monde de changer ses codes secrets",
   "d": "14 déc. 2026",
   "m": 5,
