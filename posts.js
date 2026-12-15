@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "La Visite, la forêt de pins d’Haïti qui culmine à 2 275 mètres d’altitude",
+  "d": "15 déc. 2026",
+  "m": 3,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Au sud de la capitale, un parc national protège des pins, des oiseaux qu'on ne voit nulle part ailleurs et la grotte la plus profonde de l'île.",
+  "file": "la-visite-la-foret-de-pins-dhaiti-qui-culmine-a-2-275-metres-daltitude",
+  "img": "images/la-visite-la-foret-de-pins-dhaiti-qui-culmine-a-2-275-metres-daltitude.jpg",
+  "bg": "images/la-visite-la-foret-de-pins-dhaiti-qui-culmine-a-2-275-metres-daltitude.jpg",
+  "author": null
+ },
+ {
   "t": "Microsoft corrige 1 329 failles en une journée, et deux étaient déjà attaquées",
   "d": "15 déc. 2026",
   "m": 3,
