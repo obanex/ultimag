@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Kitty Hawk, 17 décembre 1903 : douze secondes qui ont ouvert le ciel",
+  "d": "16 déc. 2026",
+  "m": 3,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Deux fabricants de vélos de Dayton, un vent de 27 miles à l'heure et un drap agité pour appeler des témoins : le premier vol motorisé de l'histoire a duré moins longtemps qu'un clip de TikTok.",
+  "file": "kitty-hawk-17-decembre-1903-douze-secondes-qui-ont-ouvert-le-ciel",
+  "img": "images/kitty-hawk-17-decembre-1903-douze-secondes-qui-ont-ouvert-le-ciel.jpg",
+  "bg": "images/kitty-hawk-17-decembre-1903-douze-secondes-qui-ont-ouvert-le-ciel.jpg",
+  "author": null
+ },
+ {
   "t": "L'appareil d'OpenAI et Jony Ive ne sera pas dévoilé en 2026, et Sam Altman demande qu'on évite les fuites",
   "d": "16 déc. 2026",
   "m": 4,
