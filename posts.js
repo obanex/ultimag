@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Carrefour : des milliers d'habitants fuient l'offensive contre les gangs, certains par la mer",
+  "d": "16 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Depuis le 2 décembre, policiers et soldats salvadoriens mènent une offensive dans cette commune d'environ 500 000 habitants, tenue par les gangs depuis près de trois ans. Les civils, sans eau ni argent, partent à pied, à moto ou en bateau.",
+  "file": "carrefour-des-milliers-d-habitants-fuient-l-offensive-contre-les-gangs-certains",
+  "img": "images/carrefour-des-milliers-d-habitants-fuient-l-offensive-contre-les-gangs-certains.jpg",
+  "bg": "images/carrefour-des-milliers-d-habitants-fuient-l-offensive-contre-les-gangs-certains.jpg",
+  "author": null
+ },
+ {
   "t": "Kitty Hawk, 17 décembre 1903 : douze secondes qui ont ouvert le ciel",
   "d": "16 déc. 2026",
   "m": 3,
