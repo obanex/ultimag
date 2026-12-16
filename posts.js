@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Golden Globes 2027 : « The Odyssey » de Christopher Nolan part en tête avec neuf nominations",
+  "d": "15 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Nolan en favori, Tom Cruise en surprise, Denis Villeneuve et Meryl Streep oubliés : les nominations des 84es Golden Globes lancent la saison des récompenses, avant la cérémonie du 10 janvier.",
+  "file": "golden-globes-2027-the-odyssey-de-christopher-nolan-part-en-tete-avec-neuf-nomin",
+  "img": "images/golden-globes-2027-the-odyssey-de-christopher-nolan-part-en-tete-avec-neuf-nomin.jpg",
+  "bg": "images/golden-globes-2027-the-odyssey-de-christopher-nolan-part-en-tete-avec-neuf-nomin.jpg",
+  "author": null
+ },
+ {
   "t": "Ligue des champions : Mbappé et le Real Madrid humilient Arsenal chez lui, 4-2",
   "d": "15 déc. 2026",
   "m": 4,
