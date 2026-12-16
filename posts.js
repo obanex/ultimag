@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "L'appareil d'OpenAI et Jony Ive ne sera pas dévoilé en 2026, et Sam Altman demande qu'on évite les fuites",
+  "d": "16 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le premier objet d'OpenAI, dessiné avec l'ancien designer d'Apple Jony Ive, attendra 2027. Entre un procès contre Apple, des fournisseurs réticents et un assistant très gourmand en calcul, le silence d'OpenAI laisse place aux hypothèses.",
+  "file": "l-appareil-d-openai-et-jony-ive-ne-sera-pas-devoile-en-2026-et-sam-altman-demand",
+  "img": "images/l-appareil-d-openai-et-jony-ive-ne-sera-pas-devoile-en-2026-et-sam-altman-demand.jpg",
+  "bg": "images/l-appareil-d-openai-et-jony-ive-ne-sera-pas-devoile-en-2026-et-sam-altman-demand.jpg",
+  "author": null
+ },
+ {
   "t": "Bac permanent : 44 553 candidats, 244 centres et des élèves de Carrefour déplacés pour composer",
   "d": "16 déc. 2026",
   "m": 3,
