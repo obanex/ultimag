@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Bac permanent : 44 553 candidats, 244 centres et des élèves de Carrefour déplacés pour composer",
+  "d": "16 déc. 2026",
+  "m": 3,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Du 14 au 17 décembre, la première session du baccalauréat permanent 2026-2027 mobilise tout le pays. Lundi, au lycée Anténor Firmin, 375 candidats ont composé avec un repas chaud à la clé.",
+  "file": "bac-permanent-44-553-candidats-244-centres-et-des-eleves-de-carrefour-deplaces-p",
+  "img": "images/bac-permanent-44-553-candidats-244-centres-et-des-eleves-de-carrefour-deplaces-p.jpg",
+  "bg": "images/bac-permanent-44-553-candidats-244-centres-et-des-eleves-de-carrefour-deplaces-p.jpg",
+  "author": null
+ },
+ {
   "t": "Golden Globes 2027 : « The Odyssey » de Christopher Nolan part en tête avec neuf nominations",
   "d": "15 déc. 2026",
   "m": 3,
