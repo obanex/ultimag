@@ -1,0 +1,58 @@
+name: Post to Facebook and Instagram
+
+# After each deploy, post the new articles (see tools/social_post.py). It does nothing until the
+# META_PAGE_TOKEN and FB_PAGE_ID secrets exist; IG_USER_ID adds Instagram.
+on:
+  workflow_run:
+    workflows: ["Deploy to Cloudflare"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Post this article (its file name, without .html), even if it was skipped"
+        required: false
+      dry_run:
+        description: "Only show what would be posted"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Post new articles
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          SLUG: ${{ inputs.slug }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=()
+          if [ -n "$SLUG" ]; then args+=(--slug "$SLUG"); fi
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          python3 tools/social_post.py "${args[@]}"
+      - name: Save what was posted
+        if: always()
+        run: |
+          if git diff --quiet -- tools/social-posted.json; then exit 0; fi
+          git config user.name "UltiMag bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/social-posted.json
+          git commit -m "Record social posts"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

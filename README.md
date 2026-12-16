@@ -42,3 +42,8 @@ python3 -m http.server 8766
 ```
 
 Then open http://localhost:8766.
+
+## Facebook and Instagram
+
+Each new article is posted automatically to the UltiMag Facebook page and Instagram account by
+`.github/workflows/social.yml`, once the one-time setup in `SOCIAL.md` is done.

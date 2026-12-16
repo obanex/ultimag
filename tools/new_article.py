@@ -41,7 +41,9 @@ except ImportError:  # the cloud sandbox may not have Pillow yet
     sys.path.insert(0, site.getusersitepackages())
     from PIL import Image
 import poster
+import social_card
 
+SITE_URL = 'https://ultimag.franexsolutions.com'
 SECTIONS = ['Société', 'Sport', 'Culture', 'Éducation', 'Tech', 'À la découverte']
 MONTHS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
 AI_NOTE = ('Cet article a été préparé par la rédaction d’UltiMag avec l’aide d’une intelligence artificielle, '
@@ -295,6 +297,8 @@ def main():
                         path.unlink(missing_ok=True)
                     fail(f'{photos[j][0]} shows the same scene as {photos[i][0]}: every photo must show '
                          f'something different. Drop it or pick a different photo.')
+        # Portrait card for Instagram and Facebook (tools/social_post.py posts it).
+        social_card.make(SITE / f'images/{slug}-social.jpg', title, section, SITE / img if image else None)
     elif image:
         bg = img
     if image:
@@ -324,6 +328,8 @@ def main():
             .replace('{{BODY}}', body)
             .replace('{{BYLINE}}', byline(author, meta))
             .replace('{{FILE}}', slug)
+            .replace('{{OGIMAGE}}', f'{SITE_URL}/{img}')
+            .replace('{{URL}}', f'{SITE_URL}/posts/{slug}')
             .replace('{{CATURL}}', quote(section))
             .replace('{{CAT}}', section))
 
