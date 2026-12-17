@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Piratage : une faille Microsoft ouvre les portes de la NASA et de dizaines d'agences américaines",
+  "d": "17 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Patchée le 8 décembre, la faille NemesIIS était déjà exploitée le lendemain. Deux pirates, aidés selon des chercheurs par un agent d'IA, ont visé environ 80 organismes publics américains avant d'exposer eux-mêmes leurs fichiers.",
+  "file": "piratage-une-faille-microsoft-ouvre-les-portes-de-la-nasa-et-de-dizaines-d-agenc",
+  "img": "images/piratage-une-faille-microsoft-ouvre-les-portes-de-la-nasa-et-de-dizaines-d-agenc.jpg",
+  "bg": "images/piratage-une-faille-microsoft-ouvre-les-portes-de-la-nasa-et-de-dizaines-d-agenc.jpg",
+  "author": null
+ },
+ {
   "t": "Canada : 403 000 permis d'études en 2027, et la baisse frappe les nouveaux étudiants",
   "d": "17 déc. 2026",
   "m": 4,
