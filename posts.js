@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Le PSG garde sa Coupe intercontinentale face à des Sundowns courageux mais impuissants",
+  "d": "16 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Ferran Torres juste avant la pause, Quentin Ndjantou à trois minutes de la fin : à Al Rayyan, Paris a battu Mamelodi Sundowns 2-0 et conservé son titre. Le champion d'Afrique, lui, a failli faire l'histoire.",
+  "file": "le-psg-garde-sa-coupe-intercontinentale-face-a-des-sundowns-courageux-mais-impui",
+  "img": "images/le-psg-garde-sa-coupe-intercontinentale-face-a-des-sundowns-courageux-mais-impui.jpg",
+  "bg": "images/le-psg-garde-sa-coupe-intercontinentale-face-a-des-sundowns-courageux-mais-impui.jpg",
+  "author": null
+ },
+ {
   "t": "Carrefour : des milliers d'habitants fuient l'offensive contre les gangs, certains par la mer",
   "d": "16 déc. 2026",
   "m": 4,
