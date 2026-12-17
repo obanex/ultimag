@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Louis-Philippe Dalembert, un écrivain haïtien élu à l'Académie Goncourt",
+  "d": "17 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Né à Port-au-Prince en 1962, le romancier et poète a été élu à l'unanimité par les jurés du plus célèbre prix littéraire de langue française. Il prend le fauteuil de Didier Decoin.",
+  "file": "louis-philippe-dalembert-un-ecrivain-haitien-elu-a-l-academie-goncourt",
+  "img": "images/louis-philippe-dalembert-un-ecrivain-haitien-elu-a-l-academie-goncourt.jpg",
+  "bg": "images/louis-philippe-dalembert-un-ecrivain-haitien-elu-a-l-academie-goncourt.jpg",
+  "author": null
+ },
+ {
   "t": "Le PSG garde sa Coupe intercontinentale face à des Sundowns courageux mais impuissants",
   "d": "16 déc. 2026",
   "m": 3,
