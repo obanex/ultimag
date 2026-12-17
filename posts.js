@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Canada : 403 000 permis d'études en 2027, et la baisse frappe les nouveaux étudiants",
+  "d": "17 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Ottawa réduit de 5 000 le nombre de nouveaux étudiants étrangers attendus en 2027, alors que six demandes sur dix sont déjà refusées. Ce que l'avis du 1er décembre change, et ce qu'il laisse dans le flou.",
+  "file": "canada-403-000-permis-d-etudes-en-2027-et-la-baisse-frappe-les-nouveaux-etudiant",
+  "img": "images/canada-403-000-permis-d-etudes-en-2027-et-la-baisse-frappe-les-nouveaux-etudiant.jpg",
+  "bg": "images/canada-403-000-permis-d-etudes-en-2027-et-la-baisse-frappe-les-nouveaux-etudiant.jpg",
+  "author": null
+ },
+ {
   "t": "Louis-Philippe Dalembert, un écrivain haïtien élu à l'Académie Goncourt",
   "d": "17 déc. 2026",
   "m": 3,
