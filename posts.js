@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Sans-Souci, le « Versailles des Caraïbes » du roi Christophe, en ruines à Milot",
+  "d": "17 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "À Milot, dans le Nord d'Haïti, des murs de briques et un double escalier tiennent encore debout. Ils sont tout ce qui reste du palais bâti entre 1810 et 1813 par le roi Henri Christophe.",
+  "file": "sans-souci-le-versailles-des-caraibes-du-roi-christophe-en-ruines-a-milot",
+  "img": "images/sans-souci-le-versailles-des-caraibes-du-roi-christophe-en-ruines-a-milot.jpg",
+  "bg": "images/sans-souci-le-versailles-des-caraibes-du-roi-christophe-en-ruines-a-milot.jpg",
+  "author": null
+ },
+ {
   "t": "Piratage : une faille Microsoft ouvre les portes de la NASA et de dizaines d'agences américaines",
   "d": "17 déc. 2026",
   "m": 4,
