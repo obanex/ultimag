@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Melchie Dumornay expulsée à Lyon, juste après son quatrième rang au Ballon d'Or",
+  "d": "18 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Exclue dès la 18e minute contre Häcken pour un coup de coude, l'internationale haïtienne a vu son équipe gagner à dix et finir première de la phase de ligue. Elle devrait manquer les quarts de finale.",
+  "file": "melchie-dumornay-expulsee-a-lyon-juste-apres-son-quatrieme-rang-au-ballon-d-or",
+  "img": "images/melchie-dumornay-expulsee-a-lyon-juste-apres-son-quatrieme-rang-au-ballon-d-or.jpg",
+  "bg": "images/melchie-dumornay-expulsee-a-lyon-juste-apres-son-quatrieme-rang-au-ballon-d-or.jpg",
+  "author": null
+ },
+ {
   "t": "Philippines : le Sénat condamne la vice-présidente Sara Duterte et la bannit de toute fonction publique",
   "d": "17 déc. 2026",
   "m": 4,
