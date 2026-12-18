@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Mistral dévoile Nano et Flash, deux IA ouvertes conçues avec Nvidia, dont une qui tient sur un seul GPU",
+  "d": "18 déc. 2026",
+  "m": 3,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "La start-up française publie les poids de deux modèles d'intelligence artificielle que n'importe qui peut télécharger. Le plus petit tourne sur une seule carte graphique, le plus grand rivalise avec les meilleurs modèles chinois.",
+  "file": "mistral-devoile-nano-et-flash-deux-ia-ouvertes-concues-avec-nvidia-dont-une-qui",
+  "img": "images/mistral-devoile-nano-et-flash-deux-ia-ouvertes-concues-avec-nvidia-dont-une-qui.jpg",
+  "bg": "images/mistral-devoile-nano-et-flash-deux-ia-ouvertes-concues-avec-nvidia-dont-une-qui.jpg",
+  "author": null
+ },
+ {
   "t": "Écoles haïtiennes : classes fermées le 21 décembre, retour le 4 janvier, examens en juin",
   "d": "18 déc. 2026",
   "m": 3,
