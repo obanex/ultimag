@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Philippines : le Sénat condamne la vice-présidente Sara Duterte et la bannit de toute fonction publique",
+  "d": "17 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Par 15 voix contre 4, le Sénat philippin a reconnu Sara Duterte coupable d'enrichissement inexpliqué. Elle perd son poste et la présidentielle de 2028, qu'elle abordait en tête des sondages.",
+  "file": "philippines-le-senat-condamne-la-vice-presidente-sara-duterte-et-la-bannit-de-to",
+  "img": "images/philippines-le-senat-condamne-la-vice-presidente-sara-duterte-et-la-bannit-de-to.jpg",
+  "bg": "images/philippines-le-senat-condamne-la-vice-presidente-sara-duterte-et-la-bannit-de-to.jpg",
+  "author": null
+ },
+ {
   "t": "Sans-Souci, le « Versailles des Caraïbes » du roi Christophe, en ruines à Milot",
   "d": "17 déc. 2026",
   "m": 4,
