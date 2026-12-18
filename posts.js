@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Écoles haïtiennes : classes fermées le 21 décembre, retour le 4 janvier, examens en juin",
+  "d": "18 déc. 2026",
+  "m": 3,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le calendrier 2026-2027 du ministère de l'Éducation compte 194 jours de classe. Du congé de Noël au bac de juillet, voici les dates qui rythment l'année des élèves haïtiens.",
+  "file": "ecoles-haitiennes-classes-fermees-le-21-decembre-retour-le-4-janvier-examens-en",
+  "img": "images/ecoles-haitiennes-classes-fermees-le-21-decembre-retour-le-4-janvier-examens-en.jpg",
+  "bg": "images/ecoles-haitiennes-classes-fermees-le-21-decembre-retour-le-4-janvier-examens-en.jpg",
+  "author": null
+ },
+ {
   "t": "« Dunesday » : Avengers et Dune 3 se partagent les écrans pour un week-end à plus d'un milliard",
   "d": "18 déc. 2026",
   "m": 4,
