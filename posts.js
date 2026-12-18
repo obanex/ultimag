@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "« Dunesday » : Avengers et Dune 3 se partagent les écrans pour un week-end à plus d'un milliard",
+  "d": "18 déc. 2026",
+  "m": 4,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Marvel et Warner Bros. sortent leurs deux géants le même week-end. Les professionnels s'attendent à un week-end record, mais les critiques sont loin d'être unanimes.",
+  "file": "dunesday-avengers-et-dune-3-se-partagent-les-ecrans-pour-un-week-end-a-plus-d-un",
+  "img": "images/dunesday-avengers-et-dune-3-se-partagent-les-ecrans-pour-un-week-end-a-plus-d-un.jpg",
+  "bg": "images/dunesday-avengers-et-dune-3-se-partagent-les-ecrans-pour-un-week-end-a-plus-d-un.jpg",
+  "author": null
+ },
+ {
   "t": "Melchie Dumornay expulsée à Lyon, juste après son quatrième rang au Ballon d'Or",
   "d": "18 déc. 2026",
   "m": 3,
