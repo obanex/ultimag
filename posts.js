@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Études au Canada : Ottawa abaisse encore le plafond des permis pour 2027",
+  "d": "19 déc. 2026",
+  "m": 3,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le Canada prévoit 403 000 permis d'études en 2027, soit 5 000 de moins qu'en 2026. Pour les étudiants haïtiens qui visent le Québec ou l'Ontario, la marge reste étroite, avec une porte ouverte pour les masters et doctorats.",
+  "file": "etudes-au-canada-ottawa-abaisse-encore-le-plafond-des-permis-pour-2027",
+  "img": "images/etudes-au-canada-ottawa-abaisse-encore-le-plafond-des-permis-pour-2027.jpg",
+  "bg": "images/etudes-au-canada-ottawa-abaisse-encore-le-plafond-des-permis-pour-2027.jpg",
+  "author": null
+ },
+ {
   "t": "Leicka Paul, la chanteuse haïtienne qui rapporte un trophée de Tanzanie",
   "d": "19 déc. 2026",
   "m": 3,
