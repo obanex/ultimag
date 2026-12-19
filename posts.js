@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Solstice d'hiver : lundi 21 décembre à 15 h 50, le Soleil s'arrête, puis remonte",
+  "d": "18 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Lundi, à 15 h 50 heure d'Haïti, la Terre atteindra le solstice de décembre. Pourquoi le jour le plus court de l'année existe, et comment le monde entier le célèbre.",
+  "file": "solstice-d-hiver-lundi-21-decembre-a-15-h-50-le-soleil-s-arrete-puis-remonte",
+  "img": "images/solstice-d-hiver-lundi-21-decembre-a-15-h-50-le-soleil-s-arrete-puis-remonte.jpg",
+  "bg": "images/solstice-d-hiver-lundi-21-decembre-a-15-h-50-le-soleil-s-arrete-puis-remonte.jpg",
+  "author": null
+ },
+ {
   "t": "Mistral dévoile Nano et Flash, deux IA ouvertes conçues avec Nvidia, dont une qui tient sur un seul GPU",
   "d": "18 déc. 2026",
   "m": 3,
