@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Heisman 2026 : Jeremiah Smith, receveur d'Ohio State, remporte le trophée avec un score record",
+  "d": "19 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Samedi soir à New York, le receveur d'Ohio State a décroché le prestigieux trophée du meilleur joueur du football universitaire américain, avec 96,35 % des bulletins, un record.",
+  "file": "heisman-2026-jeremiah-smith-receveur-d-ohio-state-remporte-le-trophee-avec-un-sc",
+  "img": "images/heisman-2026-jeremiah-smith-receveur-d-ohio-state-remporte-le-trophee-avec-un-sc.jpg",
+  "bg": "images/heisman-2026-jeremiah-smith-receveur-d-ohio-state-remporte-le-trophee-avec-un-sc.jpg",
+  "author": null
+ },
+ {
   "t": "Pérou : un glissement de terrain fait au moins 13 morts dans les Andes, en plein El Niño",
   "d": "19 déc. 2026",
   "m": 3,
