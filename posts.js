@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Leicka Paul, la chanteuse haïtienne qui rapporte un trophée de Tanzanie",
+  "d": "19 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Mercredi 9 décembre, à Dar es Salaam, l'artiste haïtienne a été couronnée meilleure artiste caribéenne aux Zikomo Awards. Elle dédie le prix à sa fille et à Haïti.",
+  "file": "leicka-paul-la-chanteuse-haitienne-qui-rapporte-un-trophee-de-tanzanie",
+  "img": "images/leicka-paul-la-chanteuse-haitienne-qui-rapporte-un-trophee-de-tanzanie.jpg",
+  "bg": "images/leicka-paul-la-chanteuse-haitienne-qui-rapporte-un-trophee-de-tanzanie.jpg",
+  "author": null
+ },
+ {
   "t": "Heisman 2026 : Jeremiah Smith, receveur d'Ohio State, remporte le trophée avec un score record",
   "d": "19 déc. 2026",
   "m": 3,
