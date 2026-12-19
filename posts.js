@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Pérou : un glissement de terrain fait au moins 13 morts dans les Andes, en plein El Niño",
+  "d": "19 déc. 2026",
+  "m": 3,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Mercredi soir, le flanc d'une colline s'est effondré sur un quartier d'Ascensión, dans la région de Huancavelica. Les secouristes cherchent encore quatre disparus.",
+  "file": "perou-un-glissement-de-terrain-fait-au-moins-13-morts-dans-les-andes-en-plein-el",
+  "img": "images/perou-un-glissement-de-terrain-fait-au-moins-13-morts-dans-les-andes-en-plein-el.jpg",
+  "bg": "images/perou-un-glissement-de-terrain-fait-au-moins-13-morts-dans-les-andes-en-plein-el.jpg",
+  "author": null
+ },
+ {
   "t": "Solstice d'hiver : lundi 21 décembre à 15 h 50, le Soleil s'arrête, puis remonte",
   "d": "18 déc. 2026",
   "m": 4,
