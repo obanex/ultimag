@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Caraïbes : une nouvelle frappe américaine sur un bateau fait trois morts, l'ONU parle de « meurtres en mer »",
+  "d": "20 déc. 2026",
+  "m": 3,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Jeudi 17 décembre, l'armée américaine a détruit un bateau rapide dans la mer des Caraïbes. Quinze mois après le début de la campagne, plus de 250 personnes sont mortes et un expert de l'ONU réclame que les responsables soient jugés.",
+  "file": "caraibes-une-nouvelle-frappe-americaine-sur-un-bateau-fait-trois-morts-l-onu-par",
+  "img": "images/caraibes-une-nouvelle-frappe-americaine-sur-un-bateau-fait-trois-morts-l-onu-par.jpg",
+  "bg": "images/caraibes-une-nouvelle-frappe-americaine-sur-un-bateau-fait-trois-morts-l-onu-par.jpg",
+  "author": null
+ },
+ {
   "t": "Bassin-Bleu : quatre piscines turquoise cachées dans les collines de Jacmel",
   "d": "20 déc. 2026",
   "m": 3,
