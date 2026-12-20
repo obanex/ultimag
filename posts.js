@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Golden Globes 2027 : « The Odyssey » de Christopher Nolan domine les nominations",
+  "d": "20 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Neuf nominations pour le film de Nolan, sept pour « The Invite » et « La Bola Negra », cinq pour la série « Beef » : la saison des récompenses est lancée, avec une cérémonie le 10 janvier.",
+  "file": "golden-globes-2027-the-odyssey-de-christopher-nolan-domine-les-nominations",
+  "img": "images/golden-globes-2027-the-odyssey-de-christopher-nolan-domine-les-nominations.jpg",
+  "bg": "images/golden-globes-2027-the-odyssey-de-christopher-nolan-domine-les-nominations.jpg",
+  "author": null
+ },
+ {
   "t": "Cooper Flagg claque 48 points pour son dernier match d'adolescent et écrase les Bulls",
   "d": "20 déc. 2026",
   "m": 3,
