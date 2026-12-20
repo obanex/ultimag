@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Game Awards 2026 : « GTA VI » sacré jeu de l'année, avec huit trophées en une soirée",
+  "d": "19 déc. 2026",
+  "m": 3,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Trois semaines après sa sortie, le jeu de Rockstar a raflé huit prix à Los Angeles, dont le plus convoité. Il manque un trophée à GTA VI pour égaler le record de la cérémonie.",
+  "file": "game-awards-2026-gta-vi-sacre-jeu-de-l-annee-avec-huit-trophees-en-une-soiree",
+  "img": "images/game-awards-2026-gta-vi-sacre-jeu-de-l-annee-avec-huit-trophees-en-une-soiree.jpg",
+  "bg": "images/game-awards-2026-gta-vi-sacre-jeu-de-l-annee-avec-huit-trophees-en-une-soiree.jpg",
+  "author": null
+ },
+ {
   "t": "Études au Canada : Ottawa abaisse encore le plafond des permis pour 2027",
   "d": "19 déc. 2026",
   "m": 3,
