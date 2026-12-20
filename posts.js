@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Cooper Flagg claque 48 points pour son dernier match d'adolescent et écrase les Bulls",
+  "d": "20 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Samedi soir à Dallas, l'ailier des Mavericks a planté 48 points, son record de la saison, dans la victoire 128-107 contre Chicago. Il lui a manqué trois points pour égaler son sommet en NBA.",
+  "file": "cooper-flagg-claque-48-points-pour-son-dernier-match-d-adolescent-et-ecrase-les",
+  "img": "images/cooper-flagg-claque-48-points-pour-son-dernier-match-d-adolescent-et-ecrase-les.jpg",
+  "bg": "images/cooper-flagg-claque-48-points-pour-son-dernier-match-d-adolescent-et-ecrase-les.jpg",
+  "author": null
+ },
+ {
   "t": "Caraïbes : une nouvelle frappe américaine sur un bateau fait trois morts, l'ONU parle de « meurtres en mer »",
   "d": "20 déc. 2026",
   "m": 3,
