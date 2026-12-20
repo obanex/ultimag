@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Bassin-Bleu : quatre piscines turquoise cachées dans les collines de Jacmel",
+  "d": "20 déc. 2026",
+  "m": 3,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "À une trentaine de minutes de moto de Jacmel, la Petite-Rivière dévale en cascades vers quatre bassins creusés dans le calcaire, de 2,7 à 22,8 mètres de profondeur. Le dernier ne se rejoint qu'avec une corde.",
+  "file": "bassin-bleu-quatre-piscines-turquoise-cachees-dans-les-collines-de-jacmel",
+  "img": "images/bassin-bleu-quatre-piscines-turquoise-cachees-dans-les-collines-de-jacmel.jpg",
+  "bg": "images/bassin-bleu-quatre-piscines-turquoise-cachees-dans-les-collines-de-jacmel.jpg",
+  "author": null
+ },
+ {
   "t": "Game Awards 2026 : « GTA VI » sacré jeu de l'année, avec huit trophées en une soirée",
   "d": "19 déc. 2026",
   "m": 3,
