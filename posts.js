@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "UEH : un fonds de solidarité pour les étudiants en grande difficulté, dossiers dès le 11 janvier",
+  "d": "20 déc. 2026",
+  "m": 3,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le rectorat de l'Université d'État d'Haïti ouvre un fonds d'aide aux étudiants qui n'arrivent plus à suivre. Les demandes seront reçues à partir du lundi 11 janvier 2027.",
+  "file": "ueh-un-fonds-de-solidarite-pour-les-etudiants-en-grande-difficulte-dossiers-des",
+  "img": "images/ueh-un-fonds-de-solidarite-pour-les-etudiants-en-grande-difficulte-dossiers-des.jpg",
+  "bg": "images/ueh-un-fonds-de-solidarite-pour-les-etudiants-en-grande-difficulte-dossiers-des.jpg",
+  "author": null
+ },
+ {
   "t": "Golden Globes 2027 : « The Odyssey » de Christopher Nolan domine les nominations",
   "d": "20 déc. 2026",
   "m": 3,
