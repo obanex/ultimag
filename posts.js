@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Ferrari : Fred Vasseur démissionne, le patron de la Scuderia part avant 2027",
+  "d": "21 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Quatre ans après son arrivée à Maranello, le Français Fred Vasseur quitte la tête de la Scuderia « pour des raisons personnelles ». Le PDG Benedetto Vigna assure l'intérim, avec un successeur à trouver avant la saison 2027.",
+  "file": "ferrari-fred-vasseur-demissionne-le-patron-de-la-scuderia-part-avant-2027",
+  "img": "images/ferrari-fred-vasseur-demissionne-le-patron-de-la-scuderia-part-avant-2027.jpg",
+  "bg": "images/ferrari-fred-vasseur-demissionne-le-patron-de-la-scuderia-part-avant-2027.jpg",
+  "author": null
+ },
+ {
   "t": "Journalistes tués : 35 en un an, un record à la baisse que RSF juge trompeur",
   "d": "21 déc. 2026",
   "m": 3,
