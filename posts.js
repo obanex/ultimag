@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Journalistes tués : 35 en un an, un record à la baisse que RSF juge trompeur",
+  "d": "21 déc. 2026",
+  "m": 3,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "RSF recense 35 journalistes tués en un an, presque moitié moins qu'avant. L'organisation parle pourtant d'une baisse en trompe-l'œil : Mexique, Amérique latine, otages jusqu'à Port-au-Prince.",
+  "file": "journalistes-tues-35-en-un-an-un-record-a-la-baisse-que-rsf-juge-trompeur",
+  "img": "images/journalistes-tues-35-en-un-an-un-record-a-la-baisse-que-rsf-juge-trompeur.jpg",
+  "bg": "images/journalistes-tues-35-en-un-an-un-record-a-la-baisse-que-rsf-juge-trompeur.jpg",
+  "author": null
+ },
+ {
   "t": "Île-à-Vache : l'île des pirates, de Lincoln et des paysans qui refusent de partir",
   "d": "21 déc. 2026",
   "m": 4,
