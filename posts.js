@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Île-à-Vache : l'île des pirates, de Lincoln et des paysans qui refusent de partir",
+  "d": "21 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "À une demi-heure de bateau des Cayes, une île de 52 km² a vu passer le flibustier Henry Morgan, une colonie américaine désastreuse en 1863 et des projets hôteliers géants. Ses 14 000 habitants sont toujours là.",
+  "file": "ile-a-vache-l-ile-des-pirates-de-lincoln-et-des-paysans-qui-refusent-de-partir",
+  "img": "images/ile-a-vache-l-ile-des-pirates-de-lincoln-et-des-paysans-qui-refusent-de-partir.jpg",
+  "bg": "images/ile-a-vache-l-ile-des-pirates-de-lincoln-et-des-paysans-qui-refusent-de-partir.jpg",
+  "author": null
+ },
+ {
   "t": "Disney s'offre la technologie de Character.AI, qu'elle jugeait dangereuse pour les enfants",
   "d": "21 déc. 2026",
   "m": 4,
