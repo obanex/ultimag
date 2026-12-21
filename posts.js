@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Disney s'offre la technologie de Character.AI, qu'elle jugeait dangereuse pour les enfants",
+  "d": "21 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Un juge américain a validé jeudi la licence à 20 millions de dollars de Disney sur Character.AI, en faillite depuis octobre. Les comptes des mineurs, eux, ne seront pas transférés au repreneur de la plateforme.",
+  "file": "disney-s-offre-la-technologie-de-character-ai-qu-elle-jugeait-dangereuse-pour-le",
+  "img": "images/disney-s-offre-la-technologie-de-character-ai-qu-elle-jugeait-dangereuse-pour-le.jpg",
+  "bg": "images/disney-s-offre-la-technologie-de-character-ai-qu-elle-jugeait-dangereuse-pour-le.jpg",
+  "author": null
+ },
+ {
   "t": "UEH : un fonds de solidarité pour les étudiants en grande difficulté, dossiers dès le 11 janvier",
   "d": "20 déc. 2026",
   "m": 3,
