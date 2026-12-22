@@ -18,6 +18,7 @@
     <section class="wrap front" aria-label="À la une">
       <div class="lead" id="lead"></div>
       <div class="side" id="side"></div>
+      <div class="more" id="more"></div>
     </section>
 
     <section class="wrap row">
@@ -70,11 +71,16 @@
       const $ = (id) => document.getElementById(id);
 
 
-      // Lead + side column
-      const [lead] = take(all, 1);
+      // À la une: every article of the latest day, completed with the previous ones up to four.
+      const today = all.filter((p) => p.d === all[0].d).length;
+      const [lead, ...others] = take(all, Math.max(4, today));
       $('lead').innerHTML = story(lead, { dek: true, h: 'h2', bg: true });
-      // Side column: three stories, the first one with a photo shown large
-      const side = take(all, 3).sort((a, b) => !!b.img - !!a.img);
+      // Side column: three or four stories, the first one with a photo shown large; the rest go below
+      const beside = others.length > 4 ? 3 : 4;
+      const side = others.slice(0, beside).sort((a, b) => !!b.img - !!a.img);
+      const more = others.slice(beside);
+      $('more').innerHTML = more.map((p) => story(p, { img: false })).join('');
+      $('more').hidden = !more.length;
       $('side').innerHTML = side.map((p, i) => story(p, { img: i === 0 })).join('');
       $('lead').querySelector('img')?.setAttribute('loading', 'eager');
 

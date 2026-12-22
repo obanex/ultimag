@@ -5,6 +5,7 @@ Usage:
   python3 tools/social_post.py              post every new article (at most 3 per run)
   python3 tools/social_post.py --dry-run    show what would be posted, post nothing
   python3 tools/social_post.py --check      ask Meta whether the keys work, post nothing
+  python3 tools/social_post.py --queue      post the next article of tools/social-queue.json (older articles)
   python3 tools/social_post.py --slug SLUG  post this article even if it was skipped before
 
 It reads three environment variables (GitHub secrets in .github/workflows/social.yml):
@@ -17,8 +18,10 @@ Only articles from the last two days are posted automatically, the newest ones f
 new_article.py) are live on the site. tools/social-posted.json records what was posted, so
 nothing is posted twice; the workflow commits it after each run.
 """
+import html
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -30,6 +33,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 SITE_URL = 'https://ultimag.franexsolutions.com'
 STATE = SITE / 'tools' / 'social-posted.json'
+QUEUE = SITE / 'tools' / 'social-queue.json'
 GRAPH = 'https://graph.facebook.com/v27.0'
 MAX_PER_RUN = 3
 MAX_AGE_DAYS = 2  # older articles are not posted automatically (e.g. a backlog before the setup)
@@ -84,12 +88,35 @@ def graph(path, token, data=None):
         raise RuntimeError(msg) from None
 
 
+# Cards made from another photo than the first one of the article.
+CARD_PHOTO = {'gessica-geneus-la-cineaste-haitienne-qui-porte-marie-madeleine-de-cannes-aux-sal': 'images/gessica-geneus-la-cineaste-haitienne-qui-porte-marie-madeleine-de-cannes-aux-sal-1.jpg'}
+
+
+def credit(p):
+    """The credit of the photo on the card, from that photo's caption in the article."""
+    page = SITE / 'posts' / f"{p['file']}.html"
+    figures = re.findall(r'<figure[^>]*>.*?<img[^>]+src="\.\./([^"]+)".*?<figcaption>(.*?)</figcaption>',
+                         page.read_text(encoding='utf-8'), re.S) if page.exists() else []
+    other = CARD_PHOTO.get(p['file'])
+    wanted = (other,) if other else (p.get('img'), f"images/{p['file']}-photo.jpg")
+    caption = next((c for src, c in figures if src in wanted), None)
+    if caption is None:
+        return ''  # no photo on the card
+    text = html.unescape(re.sub(r'<[^>]+>', '', caption))
+    return 'Photo : ' + ' '.join(text.rsplit('Photo :', 1)[1].split()) if 'Photo :' in text else ''
+
+
 def captions(p):
     url = f"{SITE_URL}/posts/{p['file']}"
     fb = f"{p['t']}\n\n{p['x']}\n\nLire l'article : {url}?s=fb"  # ?s=fb: shown as Facebook on the dashboard
+    photo = credit(p)
+    if photo:
+        fb += f'\n\n{photo}'
     tag = TAGS.get(p['cat'], '')
-    ig = (f"{p['t']}\n\n{p['x']}\n\nL'article complet est sur ultimag.franexsolutions.com "
-          f"(lien dans la bio).\n\n#UltiMag {tag}").strip()
+    # Links do not work in Instagram captions: say which section of the site's menu holds the article.
+    where = f"rubrique « {p['cat']} »" if tag else 'page « Archives »'
+    ig = (f"{p['t']}\n\n{p['x']}\n\n👉 Pour lire l'article : ouvrez le lien dans la bio, puis la {where} "
+          f"dans le menu.\n\n{photo + chr(10) * 2 if photo else ''}#UltiMag {tag}").strip()
     return fb, ig
 
 
@@ -156,10 +183,18 @@ def main():
 
     state = load_state()
     posts = load_posts()
+    done = lambda s: state.get(s, {}).get('facebook') and (state.get(s, {}).get('instagram') or not ig_user)
     if only:
         todo = [p for p in posts if p['file'] == only]
         if not todo:
             sys.exit(f'social: no article named {only}')
+    elif '--queue' in sys.argv:
+        # One article per run, in the order of the file.
+        queue = json.loads(QUEUE.read_text(encoding='utf-8')) if QUEUE.exists() else []
+        left = [s for s in queue if not done(s) and state.get(s, {}).get('tries', 0) < 3]
+        print(f'social: {len(left)} of {len(queue)} queued articles left')
+        by_name = {p['file']: p for p in posts}
+        todo = [by_name[s] for s in left[:1]]
     else:
         # Newest first (posts.js order), only articles that have a social card and are not done yet.
         todo = [p for p in posts
@@ -167,8 +202,7 @@ def main():
                 and published(p) >= date.today() - timedelta(days=MAX_AGE_DAYS)
                 and not state.get(p['file'], {}).get('skipped')
                 and state.get(p['file'], {}).get('tries', 0) < 3
-                and not (state.get(p['file'], {}).get('facebook')
-                         and (state.get(p['file'], {}).get('instagram') or not ig_user))]
+                and not done(p['file'])]
     failed = False
     # Of those picked, the newest is posted last, so it ends up on top of the page and the profile.
     for p in reversed(todo[:MAX_PER_RUN]):

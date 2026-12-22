@@ -83,7 +83,8 @@ def tracked(draw, xy, text, fnt, fill, tracking):
 
 
 def wrap(draw, text, fnt, width):
-    # French quote marks and « : ; ! ? » stay on the same line as the word they belong to.
+    # French quote marks, « : ; ! ? » and the thousands of a number stay on the same line as their word.
+    text = re.sub(r'(?<=\d)\s+(?=\d{3}\b)', '\0', text)
     text = re.sub(r'«\s+', '«\0', re.sub(r'\s+([»:;!?])', '\0\\1', text))
     lines, line = [], ''
     for word in (w.replace('\0', ' ') for w in text.split()):

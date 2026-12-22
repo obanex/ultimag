@@ -112,6 +112,11 @@ a.kicker:hover { background: var(--blue); color: #fff; }
 .side .story:first-child .text { padding: 0 6px; }
 .side .story .frame { margin-bottom: 16px; border-radius: 12px; }
 .side .story .hl { font-size: 21px; margin: 12px 0 8px; }
+.more { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.more[hidden] { display: none; }
+.more .story { background: var(--bg-2); border-radius: var(--radius); padding: 18px; transition: .25s; }
+.more .story:hover { background: var(--blue-soft); }
+.more .story .hl { font-size: 19px; margin: 12px 0 8px; }
 
 .row { padding: 0 0 88px; }
 .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }

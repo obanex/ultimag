@@ -2,7 +2,7 @@
 
 Every new article is posted automatically to the UltiMag Facebook page and Instagram account, a few
 minutes after it goes live on the site. The post uses the article's social card (a 4:5 image made by
-`tools/new_article.py`), its title and excerpt, and the link (on Instagram: "lien dans la bio").
+`tools/new_article.py`), its title and excerpt, and the link (on Instagram: "lien dans la bio" and the section of the menu to open). The photo is credited.
 It is free: it uses Meta's own publishing API from GitHub Actions (`.github/workflows/social.yml`,
 `tools/social_post.py`). Nothing is posted until the setup below is done.
 
@@ -69,7 +69,9 @@ UltiMag page. The script turns the token into a page token that does not expire 
 or written to disk.
 
 From then on, posting is automatic: after each new article, up to three posts go out, the newest
-articles first. Articles more than two days old are skipped. To post a particular article by hand, or to see what would be
+articles first. Articles more than two days old are skipped, unless they
+are listed in `tools/social-queue.json`: `--queue` posts the next one of that list (its schedule is in
+`.github/workflows/social.yml`). To post a particular article by hand, or to see what would be
 posted: GitHub → **Actions → Post to Facebook and Instagram → Run workflow**.
 
 ## If something goes wrong
