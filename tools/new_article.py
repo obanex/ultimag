@@ -155,14 +155,30 @@ def fetch_photo(url, dest, min_width=600):
 
 def share_image(src, dest, crop):
     """Light image for link previews (og:image). WhatsApp often drops the preview when the image is
-    heavy, so this stays under 250 KB. Photos are cropped to 1200x630; posters keep their shape,
-    since cropping would cut the title. Returns (width, height)."""
-    from PIL import ImageOps
-    im = Image.open(src).convert('RGB')
-    if crop:
-        im = ImageOps.fit(im, (1200, 630), Image.LANCZOS, centering=(0.5, 0.4))
-    else:
+    heavy, so this stays under 250 KB. Landscape photos are cropped to 1200x630; square and portrait
+    ones are placed whole on a blurred copy of themselves; posters (crop=False) keep their shape,
+    since cropping would cut the title. Small photos get a 600x315 image. Returns (width, height)."""
+    from PIL import ImageEnhance, ImageFilter, ImageOps
+    im = Image.open(src)
+    if im.mode in ('RGBA', 'LA', 'P'):
+        im = im.convert('RGBA')
+        im = Image.alpha_composite(Image.new('RGBA', im.size, 'white'), im)
+    im = im.convert('RGB')
+    size = (1200, 630) if im.width >= 700 else (600, 315)
+    if not crop:
         im.thumbnail((1200, 1200), Image.LANCZOS)
+    elif crop != 'whole' and im.width / im.height >= 1.4:
+        im = ImageOps.fit(im, size, Image.LANCZOS, centering=(0.5, 0.4))
+    else:
+        corners = [im.getpixel((x, y)) for x in (0, im.width - 1) for y in (0, im.height - 1)]
+        if min(min(c) for c in corners) > 240:  # logos and drawings on white stay on white
+            back = Image.new('RGB', size, 'white')
+        else:
+            back = ImageOps.fit(im, size, Image.LANCZOS).filter(ImageFilter.GaussianBlur(size[0] / 40))
+            back = ImageEnhance.Brightness(back).enhance(0.7)
+        whole = ImageOps.contain(im, size, Image.LANCZOS)
+        back.paste(whole, ((size[0] - whole.width) // 2, (size[1] - whole.height) // 2))
+        im = back
     for quality in (82, 74, 66, 58, 50):
         im.save(dest, 'JPEG', quality=quality, optimize=True, progressive=False)
         if Path(dest).stat().st_size < 250_000:
