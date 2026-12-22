@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Add one article to the UltiMag site from a JSON file.
 
-Usage:  python3 tools/new_article.py article.json [--dry-run]
+Usage:  python3 tools/new_article.py article.json [--dry-run] [--allow-repeat]
+
+An article that tells a story already published is refused (tools/repeats.py); --allow-repeat skips
+that check, only when UltiMag's owner asks for a second article on the same subject.
 
 The JSON file holds:
   title    (str)  headline, 10-120 characters
@@ -41,11 +44,12 @@ except ImportError:  # the cloud sandbox may not have Pillow yet
     sys.path.insert(0, site.getusersitepackages())
     from PIL import Image
 import poster
+import repeats
 import social_card
+from repeats import MONTHS, load_posts
 
 SITE_URL = 'https://ultimag.franexsolutions.com'
 SECTIONS = ['Société', 'Sport', 'Culture', 'Éducation', 'Tech', 'À la découverte']
-MONTHS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
 AI_NOTE = ('Cet article a été préparé par la rédaction d’UltiMag avec l’aide d’une intelligence artificielle, '
            'à partir des sources citées ci-dessus.')
 # Recap or "why it matters to you" sections that make articles read like AI.
@@ -235,11 +239,6 @@ def byline(author, meta):
             f'<div><b>Par {html.escape(author, quote=False)}</b><br>{meta}</div>')
 
 
-def load_posts():
-    src = (SITE / 'posts.js').read_text(encoding='utf-8')
-    return json.loads(src[src.index('['):src.rindex(']') + 1])
-
-
 def save_posts(posts):
     with open(SITE / 'posts.js', 'w', encoding='utf-8') as f:
         f.write('// Article list for UltiMag (generated). Bodies live in posts/*.html.\n')
@@ -290,6 +289,12 @@ def main():
     norm = lambda s: re.sub(r'\W+', '', s.lower())
     if any(norm(p['t']) == norm(title) for p in posts):
         fail('an article with this title already exists')
+    if '--allow-repeat' not in sys.argv:
+        old = repeats.check(title, section, excerpt, re.sub(r'\]\([^)]*\)|\[\[image \d+\]\]', ' ', body_md), posts)
+        if old:
+            fail(f'UltiMag already told this story on {old["d"]}: "{old["t"]}" (posts/{old["file"]}.html). '
+                 f'Pick another subject. Only if something important has happened since then, rewrite the '
+                 f'article around the new facts and keep the background to a sentence or two.')
     og_size = (1200, 630)
     slug = slugify(title)
     base, n = slug, 2

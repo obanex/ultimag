@@ -35,7 +35,20 @@ most of the recent ones are about Haiti, pick an international subject, and the 
 - **À la découverte**: an evergreen profile or discovery: a person (Haitian figures and world
   figures), a place, a scientific phenomenon, a historical event.
 
-Do not repeat a subject already covered: check the titles in `posts.js`, especially today's.
+**Never tell the same story twice.** First list every subject of the last 30 days, all sections
+included, then search for the subject you have in mind (names, places, event):
+
+```bash
+python3 tools/repeats.py
+python3 tools/repeats.py Golden Globes nominations
+```
+
+If UltiMag has already published it, pick another subject, even if the earlier article is in another
+section, has another title or uses other sources. The same announcement, match, ceremony, exam,
+report or figure is the same story. Come back to a subject only when something important has happened
+since: then the new fact is the title and the opening, and the background takes a sentence or two.
+The script in section 6 compares your article with the published ones and refuses a repeat; when it
+does, change the subject, not the wording. Never use its `--allow-repeat` option.
 
 ## 3. Research: rules that must not be broken
 
