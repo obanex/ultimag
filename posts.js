@@ -3,16 +3,16 @@ const POSTS = [
  {
   "t": "QPS : à Caracol, seize écoles se disputent le titre du collège des Gonaïves",
   "d": "22 déc. 2026",
-  "m": 5,
+  "m": 4,
   "cat": "Éducation",
   "likes": 0,
   "views": 0,
   "c": 0,
-  "x": "Remontada de 23 points, champion en titre invaincu, record historique en jeu : le point après trois journées de QPS26, le concours de culture générale de MhatriX NG.",
+  "x": "Né en 2018 avec six écoles de Ouanaminthe, le concours de culture générale de MhatriX NG en réunit seize à Caracol. Retour sur huit ans d'histoire, et sur une septième édition déjà animée.",
   "file": "qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives",
   "img": "images/qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives.jpg",
   "bg": "images/qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives.jpg",
-  "author": null
+  "author": "Obanex François"
  },
  {
   "t": "Skydive : ChatGPT pilote désormais votre ordinateur à la voix, dix fois plus vite",
