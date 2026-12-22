@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Carrefour : 297 morts en neuf jours dans l'offensive contre les gangs",
+  "d": "22 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Policiers haïtiens et soldats salvadoriens reprennent des quartiers aux gangs. Mais le bilan des civils, les évacuations par bateau et la mort de trois militaires salvadoriens nourrissent de graves questions.",
+  "file": "carrefour-297-morts-en-neuf-jours-dans-l-offensive-contre-les-gangs",
+  "img": "images/carrefour-297-morts-en-neuf-jours-dans-l-offensive-contre-les-gangs.jpg",
+  "bg": "images/carrefour-297-morts-en-neuf-jours-dans-l-offensive-contre-les-gangs.jpg",
+  "author": null
+ },
+ {
   "t": "Avec QPS, MhatriX NG élargit son empire et conquiert de nouveaux territoires",
   "d": "22 déc. 2026",
   "m": 4,
