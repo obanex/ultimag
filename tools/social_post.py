@@ -4,6 +4,7 @@
 Usage:
   python3 tools/social_post.py              post every new article (at most 3 per run)
   python3 tools/social_post.py --dry-run    show what would be posted, post nothing
+  python3 tools/social_post.py --check      ask Meta whether the keys work, post nothing
   python3 tools/social_post.py --slug SLUG  post this article even if it was skipped before
 
 It reads three environment variables (GitHub secrets in .github/workflows/social.yml):
@@ -111,12 +112,44 @@ def post_instagram(p, card, token, ig_user):
     return graph(f'{ig_user}/media_publish', token, {'creation_id': container})['id']
 
 
+NEEDED = {'pages_read_engagement', 'pages_manage_posts'}
+NEEDED_IG = {'instagram_basic', 'instagram_content_publish'}
+
+
+def check(token, page, ig_user):
+    """Read-only: which accounts the keys reach, what they allow and when they expire."""
+    if not (token and page):
+        sys.exit('check: META_PAGE_TOKEN and FB_PAGE_ID are not set')
+    ok = True
+    try:
+        info = graph(f'debug_token?input_token={urllib.parse.quote(token)}', token)['data']
+        until = info.get('expires_at', 0)
+        print('check: token', 'valid' if info.get('is_valid') else 'NOT valid', '-',
+              f'expires {datetime.fromtimestamp(until, timezone.utc):%Y-%m-%d %H:%M} UTC' if until else 'does not expire')
+        missing = (NEEDED | (NEEDED_IG if ig_user else set())) - set(info.get('scopes', []))
+        print('check: permissions', f'MISSING {", ".join(sorted(missing))}' if missing else 'all present')
+        ok = bool(info.get('is_valid')) and not missing
+        print('check: Facebook page', graph(f'{page}?fields=name', token)['name'])
+        if ig_user:
+            print('check: Instagram @' + graph(f'{ig_user}?fields=username', token)['username'])
+            quota = graph(f'{ig_user}/content_publishing_limit?fields=quota_usage,config', token)['data'][0]
+            print(f"check: Instagram posts used today {quota.get('quota_usage')} of {quota.get('config', {}).get('quota_total')}")
+        else:
+            print('check: Instagram is not set up')
+    except RuntimeError as e:
+        sys.exit(f'check: Meta refused: {e}')
+    if not ok:
+        sys.exit(1)
+
+
 def main():
     dry = '--dry-run' in sys.argv
     only = sys.argv[sys.argv.index('--slug') + 1] if '--slug' in sys.argv else None
     token = os.environ.get('META_PAGE_TOKEN', '').strip()
     page = os.environ.get('FB_PAGE_ID', '').strip()
     ig_user = os.environ.get('IG_USER_ID', '').strip()
+    if '--check' in sys.argv:
+        return check(token, page, ig_user)
     if not dry and not (token and page):
         print('social: META_PAGE_TOKEN and FB_PAGE_ID are not set, nothing to do')
         return

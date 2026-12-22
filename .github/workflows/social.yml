@@ -15,6 +15,10 @@ on:
         description: "Only show what would be posted"
         type: boolean
         default: false
+      check:
+        description: "Only check that Meta accepts the keys"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,10 +42,12 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           SLUG: ${{ inputs.slug }}
           DRY_RUN: ${{ inputs.dry_run }}
+          CHECK: ${{ inputs.check }}
         run: |
           args=()
           if [ -n "$SLUG" ]; then args+=(--slug "$SLUG"); fi
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [ "$CHECK" = "true" ]; then args+=(--check); fi
           python3 tools/social_post.py "${args[@]}"
       - name: Save what was posted
         if: always()
