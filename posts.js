@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Skydive : ChatGPT pilote désormais votre ordinateur à la voix, dix fois plus vite",
+  "d": "22 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "OpenAI a lancé Skydive, un mode qui regarde votre écran en direct, clique et tape à votre place. Rapide, mais réservé aux abonnés les plus chers, avec des garde-fous que les tests internes n'ont pas tous réussi à verrouiller.",
+  "file": "skydive-chatgpt-pilote-desormais-votre-ordinateur-a-la-voix-dix-fois-plus-vite",
+  "img": "images/skydive-chatgpt-pilote-desormais-votre-ordinateur-a-la-voix-dix-fois-plus-vite.jpg",
+  "bg": "images/skydive-chatgpt-pilote-desormais-votre-ordinateur-a-la-voix-dix-fois-plus-vite.jpg",
+  "author": null
+ },
+ {
   "t": "À Cance, 23 élèves ont passé le tout premier bac technologique d'Haïti",
   "d": "22 déc. 2026",
   "m": 3,
