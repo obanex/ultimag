@@ -1,14 +1,14 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
-  "t": "QPS : à Caracol, seize écoles se disputent le titre du collège des Gonaïves",
+  "t": "Comment des jeunes de Ouanaminthe ont bâti un concours national de culture générale",
   "d": "22 déc. 2026",
-  "m": 4,
+  "m": 3,
   "cat": "Éducation",
   "likes": 0,
   "views": 0,
   "c": 0,
-  "x": "Né en 2018 avec six écoles de Ouanaminthe, le concours de culture générale de MhatriX NG en réunit seize à Caracol. Retour sur huit ans d'histoire, et sur une septième édition déjà animée.",
+  "x": "En 2018, six écoles d'une même ville se disputaient le premier trophée de QPS. Elles sont seize cette semaine à Caracol, et le champion vient des Gonaïves.",
   "file": "qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives",
   "img": "images/qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives.jpg",
   "bg": "images/qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives.jpg",
