@@ -15,7 +15,7 @@ import shutil
 import subprocess
 import sys
 
-GRAPH = 'https://graph.facebook.com/v21.0'
+GRAPH = 'https://graph.facebook.com/v27.0'
 REPO = 'obanex/ultimag'
 NEEDED = {'pages_show_list', 'pages_read_engagement', 'pages_manage_posts',
           'instagram_basic', 'instagram_content_publish'}
@@ -84,6 +84,7 @@ def main():
     print(f"\nDone. New articles will be posted to the page « {page['name']} »"
           + (f" and to Instagram @{ig['username']}." if ig.get('id') else
              '. No Instagram account is linked to this page: link it, then run this again.'))
+    print('Check that the Meta app is published (SOCIAL.md, step 3): until it is, only you see the posts.')
 
 
 if __name__ == '__main__':

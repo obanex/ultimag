@@ -29,7 +29,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 SITE_URL = 'https://ultimag.franexsolutions.com'
 STATE = SITE / 'tools' / 'social-posted.json'
-GRAPH = 'https://graph.facebook.com/v21.0'
+GRAPH = 'https://graph.facebook.com/v27.0'
 MAX_PER_RUN = 3
 MAX_AGE_DAYS = 2  # older articles are not posted automatically (e.g. a backlog before the setup)
 MONTHS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']
@@ -85,7 +85,7 @@ def graph(path, token, data=None):
 
 def captions(p):
     url = f"{SITE_URL}/posts/{p['file']}"
-    fb = f"{p['t']}\n\n{p['x']}\n\nLire l'article : {url}"
+    fb = f"{p['t']}\n\n{p['x']}\n\nLire l'article : {url}?s=fb"  # ?s=fb: shown as Facebook on the dashboard
     tag = TAGS.get(p['cat'], '')
     ig = (f"{p['t']}\n\n{p['x']}\n\nL'article complet est sur ultimag.franexsolutions.com "
           f"(lien dans la bio).\n\n#UltiMag {tag}").strip()

@@ -107,7 +107,7 @@ function footer() {
         <li><a href="https://twitter.com/ultimaght/" target="_blank" rel="noopener">X (Twitter)</a></li>
       </ul></div>
     </div>
-    <div class="legal"><span>© 2019–${new Date().getFullYear()} UltiMag. Tous droits réservés.</span><span>Haïti · Magazine en ligne</span></div>
+    <div class="legal"><span>© 2019–${new Date().getFullYear()} UltiMag. Tous droits réservés.</span><span><a href="${root()}confidentialite.html">Confidentialité</a> · Haïti · Magazine en ligne</span></div>
   </div></footer>`;
 }
 

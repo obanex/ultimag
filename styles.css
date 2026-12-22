@@ -242,6 +242,11 @@ footer .legal { display: flex; justify-content: space-between; gap: 16px; paddin
 .prose { font-size: 18px; line-height: 1.75; color: var(--ink-2); }
 .prose p { margin: 16px 0 0; }
 .prose .btn { margin-top: 28px; }
+.policy { max-width: 720px; padding-bottom: 72px; }
+.policy h2 { font-family: var(--display); font-size: 26px; line-height: 1.2; letter-spacing: -.02em; color: var(--ink); margin: 44px 0 0; scroll-margin-top: 90px; }
+.policy ul { margin: 14px 0 0; padding-left: 22px; }
+.policy li { margin: 6px 0; }
+.policy a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 0 0 72px; }
 .fact { padding: 28px; border-radius: var(--radius); background: var(--bg-2); }
 .fact b { display: block; font: 800 48px/1 var(--display); letter-spacing: -.04em; color: var(--blue); margin-bottom: 10px; }
