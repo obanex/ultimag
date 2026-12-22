@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Noël en NBA : LeBron James retourne à Los Angeles, cette fois en maillot des Sixers",
+  "d": "22 déc. 2026",
+  "m": 4,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Cinq matchs le 25 décembre, dont le plus attendu : LeBron James face aux Lakers, six mois après avoir quitté la franchise. Giannis Antetokounmpo, lui, débute à Miami contre Boston.",
+  "file": "noel-en-nba-lebron-james-retourne-a-los-angeles-cette-fois-en-maillot-des-sixers",
+  "img": "images/noel-en-nba-lebron-james-retourne-a-los-angeles-cette-fois-en-maillot-des-sixers.jpg",
+  "bg": "images/noel-en-nba-lebron-james-retourne-a-los-angeles-cette-fois-en-maillot-des-sixers.jpg",
+  "author": null
+ },
+ {
   "t": "Carrefour : 297 morts en neuf jours dans l'offensive contre les gangs",
   "d": "22 déc. 2026",
   "m": 4,
