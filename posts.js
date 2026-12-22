@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "QPS : à Caracol, seize écoles se disputent le titre du collège des Gonaïves",
+  "d": "22 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le concours de culture générale de MhatriX NG quitte Ouanaminthe pour la première fois. Après trois journées, le champion en titre est déjà assuré des quarts de finale.",
+  "file": "qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives",
+  "img": "images/qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives.jpg",
+  "bg": "images/qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives.jpg",
+  "author": null
+ },
+ {
   "t": "Skydive : ChatGPT pilote désormais votre ordinateur à la voix, dix fois plus vite",
   "d": "22 déc. 2026",
   "m": 4,
