@@ -11,6 +11,7 @@ only, and never printed or written to a file.
 """
 import getpass
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -19,6 +20,10 @@ GRAPH = 'https://graph.facebook.com/v27.0'
 REPO = 'obanex/ultimag'
 NEEDED = {'pages_show_list', 'pages_read_engagement', 'pages_manage_posts',
           'instagram_basic', 'instagram_content_publish'}
+
+
+class Refused(Exception):
+    """Meta answered with an error; the message never contains the keys."""
 
 
 def get(path, params):
@@ -33,8 +38,18 @@ def get(path, params):
         sys.exit(f'Could not reach Meta: {r.stderr.strip()}')
     data = json.loads(r.stdout)
     if 'error' in data:
-        sys.exit(f"Meta refused: {data['error'].get('message', data['error'])}")
+        raise Refused(data['error'].get('message', 'unknown error'))
     return data
+
+
+def ask_hidden(label, pattern, hint):
+    """Ask for a key without showing it, until what was pasted looks right."""
+    while True:
+        value = re.sub(r'\s+', '', getpass.getpass(f'{label} (hidden, paste once then Enter): '))
+        if re.fullmatch(pattern, value):
+            print(f'  Received {len(value)} characters.')
+            return value
+        print(f'  That does not look right ({len(value)} characters received). {hint}')
 
 
 def main():
@@ -42,12 +57,23 @@ def main():
         sys.exit('Install the GitHub CLI first (brew install gh), then run: gh auth login')
     print('UltiMag — Facebook and Instagram setup\n')
     app_id = input('Meta app ID: ').strip()
-    app_secret = getpass.getpass('Meta app secret (hidden): ').strip()
-    short = getpass.getpass('User token from the Graph API Explorer (hidden): ').strip()
-
-    long_user = get('oauth/access_token', {
-        'grant_type': 'fb_exchange_token', 'client_id': app_id,
-        'client_secret': app_secret, 'fb_exchange_token': short})['access_token']
+    app_secret = None
+    while True:
+        app_secret = app_secret or ask_hidden(
+            'Meta app secret', r'[0-9a-f]{32}',
+            'The secret is 32 letters and digits: App settings > Basic > App secret > Show.')
+        short = ask_hidden(
+            'User token from the Graph API Explorer', r'EA[A-Za-z0-9_-]{80,}',
+            'The token is long and starts with EA: copy it with the copy button beside "Access Token".')
+        try:
+            long_user = get('oauth/access_token', {
+                'grant_type': 'fb_exchange_token', 'client_id': app_id,
+                'client_secret': app_secret, 'fb_exchange_token': short})['access_token']
+            break
+        except Refused as e:
+            print(f'  Meta refused: {e}\n  Try again, or press Ctrl+C to stop.')
+            if 'secret' in str(e).lower():
+                app_secret = None
 
     granted = {p['permission'] for p in get('me/permissions', {'access_token': long_user})['data']
                if p.get('status') == 'granted'}
@@ -88,4 +114,9 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except Refused as e:
+        sys.exit(f'Meta refused: {e}')
+    except KeyboardInterrupt:
+        sys.exit('\nStopped. Nothing more was saved.')
