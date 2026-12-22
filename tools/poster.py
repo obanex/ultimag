@@ -7,6 +7,7 @@ a section tag, the headline, the author, and on the right a photo in a blue-tint
 
 Usage: python3 tools/poster.py out.jpg "Titre" "Section" ["Auteur"] [photo.jpg]
 """
+import re
 import sys
 from pathlib import Path
 
@@ -82,8 +83,10 @@ def tracked(draw, xy, text, fnt, fill, tracking):
 
 
 def wrap(draw, text, fnt, width):
+    # French quote marks and « : ; ! ? » stay on the same line as the word they belong to.
+    text = re.sub(r'«\s+', '«\0', re.sub(r'\s+([»:;!?])', '\0\\1', text))
     lines, line = [], ''
-    for word in text.split():
+    for word in (w.replace('\0', ' ') for w in text.split()):
         test = f'{line} {word}'.strip()
         if draw.textlength(test, font=fnt) <= width or not line:
             line = test

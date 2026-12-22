@@ -68,7 +68,8 @@ UltiMag page. The script turns the token into a page token that does not expire 
 `META_PAGE_TOKEN`, `FB_PAGE_ID` and `IG_USER_ID` as secrets of the repository. Nothing is printed
 or written to disk.
 
-From then on, posting is automatic. To post a particular article by hand, or to see what would be
+From then on, posting is automatic: after each new article, up to three posts go out, the newest
+articles first. Articles more than two days old are skipped. To post a particular article by hand, or to see what would be
 posted: GitHub → **Actions → Post to Facebook and Instagram → Run workflow**.
 
 ## If something goes wrong

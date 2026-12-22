@@ -13,7 +13,7 @@ It reads three environment variables (GitHub secrets in .github/workflows/social
   IG_USER_ID       the id of the Instagram professional account linked to the page
 Without META_PAGE_TOKEN it does nothing. Without IG_USER_ID it posts to Facebook only.
 
-Only articles from the last two days are posted automatically. An article is posted once its page and its social card (images/<slug>-social.jpg, made by
+Only articles from the last two days are posted automatically, the newest ones first. An article is posted once its page and its social card (images/<slug>-social.jpg, made by
 new_article.py) are live on the site. tools/social-posted.json records what was posted, so
 nothing is posted twice; the workflow commits it after each run.
 """
@@ -161,8 +161,8 @@ def main():
         if not todo:
             sys.exit(f'social: no article named {only}')
     else:
-        # Oldest first, only articles that have a social card and are not done yet.
-        todo = [p for p in reversed(posts)
+        # Newest first (posts.js order), only articles that have a social card and are not done yet.
+        todo = [p for p in posts
                 if (SITE / 'images' / f"{p['file']}-social.jpg").exists()
                 and published(p) >= date.today() - timedelta(days=MAX_AGE_DAYS)
                 and not state.get(p['file'], {}).get('skipped')
@@ -170,7 +170,8 @@ def main():
                 and not (state.get(p['file'], {}).get('facebook')
                          and (state.get(p['file'], {}).get('instagram') or not ig_user))]
     failed = False
-    for p in todo[:MAX_PER_RUN]:
+    # Of those picked, the newest is posted last, so it ends up on top of the page and the profile.
+    for p in reversed(todo[:MAX_PER_RUN]):
         slug = p['file']
         card = f'{SITE_URL}/images/{slug}-social.jpg'
         if not (is_live(card) and is_live(f'{SITE_URL}/posts/{slug}')):
