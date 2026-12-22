@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "À Cance, 23 élèves ont passé le tout premier bac technologique d'Haïti",
+  "d": "22 déc. 2026",
+  "m": 3,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Dans le jardin expérimental d'un lycée agricole de la commune des Cayes, une première promotion de 23 élèves, dont huit filles, a passé en juillet un baccalauréat qui ne ressemble à aucun autre dans le pays.",
+  "file": "a-cance-23-eleves-ont-passe-le-tout-premier-bac-technologique-d-haiti",
+  "img": "images/a-cance-23-eleves-ont-passe-le-tout-premier-bac-technologique-d-haiti.jpg",
+  "bg": "images/a-cance-23-eleves-ont-passe-le-tout-premier-bac-technologique-d-haiti.jpg",
+  "author": null
+ },
+ {
   "t": "Avengers: Doomsday signe le plus gros démarrage de l'histoire du cinéma américain",
   "d": "21 déc. 2026",
   "m": 4,
