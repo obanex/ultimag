@@ -153,6 +153,23 @@ def fetch_photo(url, dest, min_width=600):
     im.save(dest, 'JPEG', quality=85, optimize=True, progressive=True)
 
 
+def share_image(src, dest, crop):
+    """Light image for link previews (og:image). WhatsApp often drops the preview when the image is
+    heavy, so this stays under 250 KB. Photos are cropped to 1200x630; posters keep their shape,
+    since cropping would cut the title. Returns (width, height)."""
+    from PIL import ImageOps
+    im = Image.open(src).convert('RGB')
+    if crop:
+        im = ImageOps.fit(im, (1200, 630), Image.LANCZOS, centering=(0.5, 0.4))
+    else:
+        im.thumbnail((1200, 1200), Image.LANCZOS)
+    for quality in (82, 74, 66, 58, 50):
+        im.save(dest, 'JPEG', quality=quality, optimize=True, progressive=False)
+        if Path(dest).stat().st_size < 250_000:
+            break
+    return im.size
+
+
 def _structure(path, n=16):
     from PIL import ImageOps
     im = ImageOps.grayscale(Image.open(path)).resize((n + 1, n), Image.LANCZOS)
@@ -178,10 +195,15 @@ def same_scene(a, b):
     return colours > 0.6 and structure <= 108
 
 
+def attr(escaped):
+    """Already-escaped text, made safe inside a double-quoted attribute."""
+    return escaped.replace('"', '&quot;')
+
+
 def figure(src, ph):
     cap = html.escape(' '.join(str(ph['caption']).split()), quote=False)
     credit = html.escape(' '.join(str(ph['credit']).split()), quote=False)
-    return (f'<figure><img src="../{src}" alt="{html.escape(cap)}" loading="lazy">'
+    return (f'<figure><img src="../{src}" alt="{attr(cap)}" loading="lazy">'
             f'<figcaption>{cap} · Photo : {credit}</figcaption></figure>')
 
 
@@ -252,6 +274,7 @@ def main():
     norm = lambda s: re.sub(r'\W+', '', s.lower())
     if any(norm(p['t']) == norm(title) for p in posts):
         fail('an article with this title already exists')
+    og_size = (1200, 630)
     slug = slugify(title)
     base, n = slug, 2
     while (SITE / 'posts' / f'{slug}.html').exists() or any(p['file'] == slug for p in posts):
@@ -299,12 +322,13 @@ def main():
                          f'something different. Drop it or pick a different photo.')
         # Portrait card for Instagram and Facebook (tools/social_post.py posts it).
         social_card.make(SITE / f'images/{slug}-social.jpg', title, section, SITE / img if image else None)
+        og_size = share_image(SITE / img, SITE / f'images/{slug}-og.jpg', crop=bool(image))
     elif image:
         bg = img
     if image:
         cap = html.escape(' '.join(str(image['caption']).split()), quote=False)
         credit = html.escape(' '.join(str(image['credit']).split()), quote=False)
-        cover = (f'<figure class="wrap article-cover"><img src="../{img}" alt="{html.escape(cap)}">'
+        cover = (f'<figure class="wrap article-cover"><img src="../{img}" alt="{attr(cap)}">'
                  f'<figcaption>{cap} · Photo : {credit}</figcaption></figure>')
     else:
         cover = f'<figure class="wrap article-cover"><img src="../{img}" alt=""></figure>'
@@ -328,7 +352,8 @@ def main():
             .replace('{{BODY}}', body)
             .replace('{{BYLINE}}', byline(author, meta))
             .replace('{{FILE}}', slug)
-            .replace('{{OGIMAGE}}', f'{SITE_URL}/{img}')
+            .replace('{{OGIMAGE}}', f'{SITE_URL}/images/{slug}-og.jpg')
+            .replace('{{OGW}}', str(og_size[0])).replace('{{OGH}}', str(og_size[1]))
             .replace('{{URL}}', f'{SITE_URL}/posts/{slug}')
             .replace('{{CATURL}}', quote(section))
             .replace('{{CAT}}', section))
