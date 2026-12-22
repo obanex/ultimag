@@ -1,14 +1,14 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
-  "t": "Comment des jeunes de Ouanaminthe ont bâti un concours national de culture générale",
+  "t": "Avec QPS, MhatriX NG élargit son empire et conquiert de nouveaux territoires",
   "d": "22 déc. 2026",
   "m": 4,
   "cat": "Éducation",
   "likes": 0,
   "views": 0,
   "c": 0,
-  "x": "Ils étaient encore à l'école secondaire quand ils ont fondé MhatriX NG. Dix ans plus tard, leur concours réunit seize écoles à Caracol pour les fêtes de fin d'année.",
+  "x": "Parti de six écoles de Ouanaminthe, le concours de culture générale Questions Pour les Surdoués en réunit seize à Caracol. Derrière, des jeunes qui se sont lancés dès l'école secondaire.",
   "file": "qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives",
   "img": "images/qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives.jpg",
   "bg": "images/qps-a-caracol-seize-ecoles-se-disputent-le-titre-du-college-des-gonaives.jpg",
