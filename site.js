@@ -13,6 +13,9 @@ const ICON = {
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
 };
 
+// The server part (worker/index.js) only exists on the main site; the GitHub Pages copy calls it there.
+const API = location.hostname.endsWith('github.io') ? 'https://ultimag.franexsolutions.com' : '';
+
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const postHref = (p) => `${root()}posts/${p.file}.html`;
 const sectionHref = (s) => `${root()}blog.html?rubrique=${encodeURIComponent(s)}`;
@@ -79,6 +82,7 @@ function footer() {
       <form class="subscribe">
         <label class="sr-only" for="nl-email">Adresse e-mail</label>
         <input id="nl-email" type="email" required placeholder="Votre adresse e-mail">
+        <input class="sr-only" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button type="submit">S'abonner</button>
       </form>
       <div class="subscribe-msg" role="status"></div>
@@ -126,17 +130,18 @@ function articleExtras() {
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  const url = encodeURIComponent(location.href);
+  // ?s= tells the admin dashboard which button the readers came from.
+  const link = (s) => `${location.origin}${location.pathname}?s=${s}`;
   const share = document.querySelector('.share');
   if (share) {
     share.innerHTML = `<span>Partager</span>
-      <a href="https://www.facebook.com/sharer/sharer.php?u=${url}" target="_blank" rel="noopener" aria-label="Partager sur Facebook">${ICON.fb}</a>
-      <a href="https://twitter.com/intent/tweet?url=${url}&text=${encodeURIComponent(p.t)}" target="_blank" rel="noopener" aria-label="Partager sur X">${ICON.x}</a>
-      <a href="https://wa.me/?text=${encodeURIComponent(p.t + ' ' + location.href)}" target="_blank" rel="noopener" aria-label="Partager sur WhatsApp">${ICON.wa}</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link('fb'))}" target="_blank" rel="noopener" aria-label="Partager sur Facebook">${ICON.fb}</a>
+      <a href="https://twitter.com/intent/tweet?url=${encodeURIComponent(link('x'))}&text=${encodeURIComponent(p.t)}" target="_blank" rel="noopener" aria-label="Partager sur X">${ICON.x}</a>
+      <a href="https://wa.me/?text=${encodeURIComponent(p.t + ' ' + link('wa'))}" target="_blank" rel="noopener" aria-label="Partager sur WhatsApp">${ICON.wa}</a>
       <button type="button" aria-label="Copier le lien">${ICON.link}</button>`;
     share.querySelector('button').addEventListener('click', async (e) => {
       const b = e.currentTarget;
-      try { await navigator.clipboard.writeText(location.href); b.title = 'Lien copié'; } catch { /* clipboard blocked */ }
+      try { await navigator.clipboard.writeText(link('copy')); b.title = 'Lien copié'; } catch { /* clipboard blocked */ }
     });
   }
 
@@ -146,6 +151,63 @@ function articleExtras() {
     const others = news().filter((q) => q !== p && q.cat !== p.cat);
     rel.innerHTML = [...same, ...others].slice(0, 4).map((q) => story(q, { cls: 'card' })).join('');
   }
+}
+
+// Audience counter for the admin dashboard. The visitor number is random, stays in this browser and is
+// replaced after 13 months; no name, address or IP is stored. Browsers signed in to /admin are skipped.
+function visitorId() {
+  try {
+    const saved = JSON.parse(localStorage.getItem('um_v') || 'null');
+    if (saved && Date.now() - saved.t < 395 * 864e5) return saved.id;
+    const id = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, '0')).join('');
+    localStorage.setItem('um_v', JSON.stringify({ id, t: Date.now() }));
+    return id;
+  } catch { return null; /* storage blocked: this visit is not counted */ }
+}
+
+function countVisit() {
+  const page = document.body.dataset.post || { home: '@home', blog: '@blog', about: '@about' }[document.body.dataset.page];
+  let skip = navigator.webdriver;
+  try { skip = skip || localStorage.getItem('um_skip') === '1'; } catch { /* storage blocked */ }
+  const id = page && !skip && visitorId();
+  if (!id) return;
+
+  const params = new URLSearchParams(location.search);
+  const share = params.get('s') || '';
+  if (share) { // keep the address clean, so a copied link does not carry the wrong origin
+    params.delete('s');
+    history.replaceState(null, '', location.pathname + (params.toString() ? '?' + params : '') + location.hash);
+  }
+  const send = (data) => navigator.sendBeacon(API + '/api/hit', JSON.stringify({ v: id, p: page, ...data }));
+
+  // "Read" means at least 20 seconds on screen and half of the article scrolled.
+  const text = document.querySelector('.article-body');
+  let since = 0, unsent = 0, total = 0, half = false, reported = false;
+  const look = () => {
+    if (!text || half) return;
+    const r = text.getBoundingClientRect();
+    half = innerHeight - r.top >= r.height / 2;
+  };
+  const pause = () => {
+    if (!since) return;
+    const s = Math.min(1800, (Date.now() - since) / 1000);
+    since = 0; unsent += s; total += s;
+    const read = half && total >= 20;
+    if (unsent < 1 && read === reported) return;
+    send({ t: 'time', s: Math.round(unsent), d: read ? 1 : 0 });
+    unsent = 0; reported = read;
+  };
+  const start = () => { since = Date.now(); look(); };
+  let counted = false;
+  const onVisibility = () => {
+    if (document.visibilityState === 'hidden') return pause();
+    if (!counted) { counted = true; send({ t: 'view', r: document.referrer, k: share }); }
+    start();
+  };
+  document.addEventListener('visibilitychange', onVisibility);
+  addEventListener('pagehide', pause);
+  addEventListener('scroll', look, { passive: true });
+  onVisibility();
 }
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -158,12 +220,20 @@ document.addEventListener('DOMContentLoaded', () => {
   onScroll();
   bar.querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
 
-  document.querySelector('.subscribe').addEventListener('submit', (e) => {
+  document.querySelector('.subscribe').addEventListener('submit', async (e) => {
     e.preventDefault();
-    e.target.reset();
-    document.querySelector('.subscribe-msg').textContent = 'Merci ! Vous êtes inscrit·e à la lettre d’UltiMag.';
+    const form = e.target, msg = document.querySelector('.subscribe-msg'), button = form.querySelector('button');
+    button.disabled = true;
+    msg.textContent = '';
+    try {
+      const res = await fetch(API + '/api/subscribe', { method: 'POST', body: JSON.stringify({ email: form.querySelector('[type=email]').value, site: form.elements.site.value }) });
+      if (res.ok) { form.reset(); msg.textContent = 'Merci ! Vous êtes inscrit·e à la lettre d’UltiMag.'; }
+      else msg.textContent = res.status === 400 ? 'Cette adresse e-mail ne semble pas valide.' : 'L’inscription n’a pas fonctionné. Réessayez dans une minute.';
+    } catch { msg.textContent = 'Pas de connexion. Réessayez dans un instant.'; }
+    button.disabled = false;
   });
 
   articleExtras();
+  countVisit();
   document.dispatchEvent(new Event('ultimag:ready'));
 });

@@ -1,13 +1,20 @@
-// Cloudflare Workers deployment for ultimag.franexsolutions.com (static assets only).
+// Cloudflare Workers deployment for ultimag.franexsolutions.com: static pages, plus worker/index.js
+// for /api/* (audience counter, newsletter, admin dashboard). See ADMIN.md.
 // Deploy: npx wrangler deploy
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "ultimag",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": ".",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
   },
+  // The database lives inside this Durable Object. Renaming or deleting the class loses the data.
+  "durable_objects": { "bindings": [{ "name": "STATS", "class_name": "Stats" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Stats"] }],
   // franexsolutions.com is on Cloudflare, so the DNS record and certificate are created on deploy.
   "routes": [{ "pattern": "ultimag.franexsolutions.com", "custom_domain": true }],
   "workers_dev": false,

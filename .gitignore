@@ -1,3 +1,4 @@
 .DS_Store
 .wrangler
 __pycache__/
+.dev.vars
