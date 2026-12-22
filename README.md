@@ -12,7 +12,6 @@ Static site (HTML, CSS, vanilla JS), no build step.
 - `site.js` — shared header, footer and story components
 - `styles.css` — design system
 - `images/` — logo and article photos
-- `admin.html`, `worker/` — private dashboard, audience counter and newsletter (see [ADMIN.md](ADMIN.md))
 
 ## Hosting
 

@@ -25,13 +25,3 @@ jobs:
           accountId: b7f7d81f92aa1064d58612788f08394b
           command: deploy
           wranglerVersion: "4.170.0"
-      # Started by hand by tools/admin_setup.py. The Worker then keeps the password on every deploy.
-      - name: Set the admin password
-        if: github.event_name == 'workflow_dispatch'
-        env:
-          ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: b7f7d81f92aa1064d58612788f08394b
-        run: |
-          if [ -z "$ADMIN_PASSWORD" ]; then echo "No ADMIN_PASSWORD secret, nothing to do."; exit 0; fi
-          printf '%s' "$ADMIN_PASSWORD" | npx --yes wrangler@4.170.0 secret put ADMIN_PASSWORD

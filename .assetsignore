@@ -8,6 +8,3 @@ node_modules
 tools
 .github
 SOCIAL.md
-worker
-ADMIN.md
-.dev.vars
