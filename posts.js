@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Avengers: Doomsday signe le plus gros démarrage de l'histoire du cinéma américain",
+  "d": "21 déc. 2026",
+  "m": 4,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "180 millions de dollars en une seule journée, plus de 360 millions sur le week-end : le film des frères Russo écrase Dune: Part Three et bat le record de Spider-Man, malgré des critiques tièdes et une note du public en baisse.",
+  "file": "avengers-doomsday-signe-le-plus-gros-demarrage-de-l-histoire-du-cinema-americain",
+  "img": "images/avengers-doomsday-signe-le-plus-gros-demarrage-de-l-histoire-du-cinema-americain.jpg",
+  "bg": "images/avengers-doomsday-signe-le-plus-gros-demarrage-de-l-histoire-du-cinema-americain.jpg",
+  "author": null
+ },
+ {
   "t": "Ferrari : Fred Vasseur démissionne, le patron de la Scuderia part avant 2027",
   "d": "21 déc. 2026",
   "m": 3,
