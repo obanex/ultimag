@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Soup joumou : le bol de courge devenu symbole de liberté, du 1er janvier 1804 à l'UNESCO",
+  "d": "23 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Mijotée toute la nuit du 31 décembre et servie à midi le jour de l'indépendance, la soup joumou réunit les familles haïtiennes depuis plus de deux siècles. Son histoire est belle, et elle fait aussi débat.",
+  "file": "soup-joumou-le-bol-de-courge-devenu-symbole-de-liberte-du-1er-janvier-1804-a-l-u",
+  "img": "images/soup-joumou-le-bol-de-courge-devenu-symbole-de-liberte-du-1er-janvier-1804-a-l-u.jpg",
+  "bg": "images/soup-joumou-le-bol-de-courge-devenu-symbole-de-liberte-du-1er-janvier-1804-a-l-u.jpg",
+  "author": null
+ },
+ {
   "t": "Bruxelles inflige 1,91 milliard d'euros à TikTok pour son design addictif",
   "d": "23 déc. 2026",
   "m": 4,
