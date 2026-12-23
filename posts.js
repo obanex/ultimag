@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Expulsés des États-Unis, ils atterrissent à Cap-Haïtien : 1 373 Haïtiens renvoyés par dix-sept vols",
+  "d": "23 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Depuis la fin du TPS, dix-sept vols ont ramené 1 373 personnes au Cap-Haïtien. Human Rights Watch a interrogé 23 d'entre elles : la faim, la peur des gangs et des papiers d'identité introuvables les attendent.",
+  "file": "expulses-des-etats-unis-ils-atterrissent-a-cap-haitien-1-373-haitiens-renvoyes-p",
+  "img": "images/expulses-des-etats-unis-ils-atterrissent-a-cap-haitien-1-373-haitiens-renvoyes-p.jpg",
+  "bg": "images/expulses-des-etats-unis-ils-atterrissent-a-cap-haitien-1-373-haitiens-renvoyes-p.jpg",
+  "author": null
+ },
+ {
   "t": "Soup joumou : le bol de courge devenu symbole de liberté, du 1er janvier 1804 à l'UNESCO",
   "d": "23 déc. 2026",
   "m": 4,
