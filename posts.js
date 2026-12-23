@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Bruxelles inflige 1,91 milliard d'euros à TikTok pour son design addictif",
+  "d": "23 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "C'est la plus lourde amende jamais prononcée au titre du règlement européen sur les services numériques. La Commission reproche à TikTok de laisser ses utilisateurs, mineurs compris, scotchés à l'écran, et exige que l'appli change.",
+  "file": "bruxelles-inflige-1-91-milliard-d-euros-a-tiktok-pour-son-design-addictif",
+  "img": "images/bruxelles-inflige-1-91-milliard-d-euros-a-tiktok-pour-son-design-addictif.jpg",
+  "bg": "images/bruxelles-inflige-1-91-milliard-d-euros-a-tiktok-pour-son-design-addictif.jpg",
+  "author": null
+ },
+ {
   "t": "Oxford suspend son année préparatoire gratuite pour les élèves défavorisés, faute d'argent",
   "d": "23 déc. 2026",
   "m": 3,
