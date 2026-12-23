@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Harry Potter revient en série : HBO lance Poudlard le 25 décembre, à 3 h du matin en Haïti",
+  "d": "22 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Deux épisodes d'un coup, partout dans le monde, au même instant : la série HBO adaptée de « Harry Potter à l'école des sorciers » arrive le jour de Noël, avec un nouveau trio d'enfants et déjà une saison 2 en préparation.",
+  "file": "harry-potter-revient-en-serie-hbo-lance-poudlard-le-25-decembre-a-3-h-du-matin-e",
+  "img": "images/harry-potter-revient-en-serie-hbo-lance-poudlard-le-25-decembre-a-3-h-du-matin-e.jpg",
+  "bg": "images/harry-potter-revient-en-serie-hbo-lance-poudlard-le-25-decembre-a-3-h-du-matin-e.jpg",
+  "author": null
+ },
+ {
   "t": "Noël en NBA : LeBron James retourne à Los Angeles, cette fois en maillot des Sixers",
   "d": "22 déc. 2026",
   "m": 4,
