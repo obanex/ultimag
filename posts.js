@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Oxford suspend son année préparatoire gratuite pour les élèves défavorisés, faute d'argent",
+  "d": "23 déc. 2026",
+  "m": 3,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "L'Astrophoria prenait en charge les frais et la vie quotidienne de jeunes brillants venus d'écoles publiques modestes. Après une dernière promotion en 2027, l'université britannique met le programme en pause.",
+  "file": "oxford-suspend-son-annee-preparatoire-gratuite-pour-les-eleves-defavorises-faute",
+  "img": "images/oxford-suspend-son-annee-preparatoire-gratuite-pour-les-eleves-defavorises-faute.jpg",
+  "bg": "images/oxford-suspend-son-annee-preparatoire-gratuite-pour-les-eleves-defavorises-faute.jpg",
+  "author": null
+ },
+ {
   "t": "Harry Potter revient en série : HBO lance Poudlard le 25 décembre, à 3 h du matin en Haïti",
   "d": "22 déc. 2026",
   "m": 3,
