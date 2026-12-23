@@ -57,6 +57,12 @@ STOCK_HEADING = re.compile(
     r"retenir|en r[ée]sum[ée]|conclusion|pour (les )?jeunes|pour la jeunesse|pour toi|pour vous|"
     r"t['’]apprendre|vous apprendre|te concerne|vous concerne|ce que cela (signifie|change)|"
     r"pourquoi (c['’]est|cela|ça) (compte|important)", re.I)
+# The writer talking about its own research ("nous n'avons pu lire que le début de l'article").
+RESEARCH_TALK = re.compile(
+    r"nous n['’]avons (pas |rien )?(pu|trouvé|lu|recoupé|vérifié)|nous avons (pu )?(consult|recoup|lu\b|vérifi)|"
+    r"(articles?|sources?|pages?|médias?) (que nous avons |qu['’]UltiMag a )?(consultée?s? ne|citée?s? ne|consultés? par)|"
+    r"(le reste|la suite|l['’]article)( de l['’]article)? (étant|est|reste) (payante?|réservée? aux abonnés)|"
+    r"nous ne détaillons", re.I)
 PHONE = re.compile(r'\+?\(?\d{3}\)?[\s.-]?\d{4}[\s.-]?\d{4}')
 
 
@@ -280,6 +286,10 @@ def main():
         fail('remove phone numbers from the article')
     if 'wixsite' in everything:
         fail('remove links to the old Wix site')
+    talk = RESEARCH_TALK.search(re.sub(r'«[^»]*»', ' ', f'{excerpt} {body_md}'))
+    if talk:
+        fail(f'"{talk.group(0)}": do not tell readers about your research or a paywall. Drop the sentence, and use '
+             f'only what you read in the source, or another source (see section 4 of tools/DAILY_ARTICLE.md)')
     for h in re.findall(r'^##\s+(.+)$', body_md, re.M):
         if STOCK_HEADING.search(h):
             fail(f'remove the stock section "{h.strip()}": end on a strong last paragraph instead '

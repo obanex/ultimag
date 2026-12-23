@@ -81,7 +81,9 @@ reader may not know in half a sentence, inside the story.
 **Sources in the text.** Attribute naturally and only where it matters: the key figure, a quote,
 a disputed claim ("a indiqué l'agence Reuters", "selon le ministère"). Do not put "selon X" or
 "d'après Y" in every sentence; the full list of sources is printed at the end of the article.
-Do not write about your own research ("nous n'avons pas pu vérifier", "les articles consultés").
+Do not write about your own research ("nous n'avons pas pu vérifier", "les articles consultés",
+"le reste de l'article est réservé aux abonnés"). If you could read only part of an article, use
+only what you read and look for another source for the rest; the script refuses such sentences.
 If something is not known yet, say it once, plainly ("La date de lancement n'est pas encore
 fixée.").
 
