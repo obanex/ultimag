@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "À l'UNESCO, le vèvè vodou s'invite à Paris : 32 créateurs haïtiens exposent salle Miró",
+  "d": "24 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Du 9 au 17 décembre, un tambour assotor de plus de deux mètres a accueilli les visiteurs de la Maison de l'UNESCO. Sculptures, peintures, bijoux et mode : la délégation d'Haïti a voulu montrer le pays par ses artistes.",
+  "file": "a-l-unesco-le-veve-vodou-s-invite-a-paris-32-createurs-haitiens-exposent-salle-m",
+  "img": "images/a-l-unesco-le-veve-vodou-s-invite-a-paris-32-createurs-haitiens-exposent-salle-m.jpg",
+  "bg": "images/a-l-unesco-le-veve-vodou-s-invite-a-paris-32-createurs-haitiens-exposent-salle-m.jpg",
+  "author": null
+ },
+ {
   "t": "Arsenal sauve sa mise à l'Emirates : Manchester United finit dernier à Noël malgré un doublé de Fernandes",
   "d": "23 déc. 2026",
   "m": 3,
