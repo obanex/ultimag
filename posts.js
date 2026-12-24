@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Nuit de Noël 1492 : le naufrage de la Santa María sur un récif au large du Cap-Haïtien",
+  "d": "24 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Il y a 534 ans, vers minuit, la Santa María de Colomb s'échouait au large du Cap-Haïtien. Avec son bois, les Espagnols ont bâti La Navidad, un fort jamais formellement retrouvé.",
+  "file": "nuit-de-noel-1492-le-naufrage-de-la-santa-maria-sur-un-recif-au-large-du-cap-hai",
+  "img": "images/nuit-de-noel-1492-le-naufrage-de-la-santa-maria-sur-un-recif-au-large-du-cap-hai.jpg",
+  "bg": "images/nuit-de-noel-1492-le-naufrage-de-la-santa-maria-sur-un-recif-au-large-du-cap-hai.jpg",
+  "author": null
+ },
+ {
   "t": "Starship : SpaceX rattrape la fusée entière, le booster puis le vaisseau, à 22 heures d'intervalle",
   "d": "24 déc. 2026",
   "m": 5,
