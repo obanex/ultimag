@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Étudiants étrangers aux États-Unis : un juge de Boston annule la limite de quatre ans voulue par Trump",
+  "d": "24 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 16 novembre, le juge F. Dennis Saylor a effacé la règle qui devait fixer à quatre ans la durée de séjour des étudiants étrangers. Le gouvernement a fait appel : l'affaire est loin d'être close.",
+  "file": "etudiants-etrangers-aux-etats-unis-un-juge-de-boston-annule-la-limite-de-quatre",
+  "img": "images/etudiants-etrangers-aux-etats-unis-un-juge-de-boston-annule-la-limite-de-quatre.jpg",
+  "bg": "images/etudiants-etrangers-aux-etats-unis-un-juge-de-boston-annule-la-limite-de-quatre.jpg",
+  "author": null
+ },
+ {
   "t": "À l'UNESCO, le vèvè vodou s'invite à Paris : 32 créateurs haïtiens exposent salle Miró",
   "d": "24 déc. 2026",
   "m": 3,
