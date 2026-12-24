@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Arsenal sauve sa mise à l'Emirates : Manchester United finit dernier à Noël malgré un doublé de Fernandes",
+  "d": "23 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Mené 3-1, Manchester United est revenu à 3-2 grâce à Bruno Fernandes, sans parvenir à égaliser. Arsenal creuse l'écart en tête de la Premier League ; United passera Noël à la dernière place.",
+  "file": "arsenal-sauve-sa-mise-a-l-emirates-manchester-united-finit-dernier-a-noel-malgre",
+  "img": "images/arsenal-sauve-sa-mise-a-l-emirates-manchester-united-finit-dernier-a-noel-malgre.jpg",
+  "bg": "images/arsenal-sauve-sa-mise-a-l-emirates-manchester-united-finit-dernier-a-noel-malgre.jpg",
+  "author": null
+ },
+ {
   "t": "Expulsés des États-Unis, ils atterrissent à Cap-Haïtien : 1 373 Haïtiens renvoyés par dix-sept vols",
   "d": "23 déc. 2026",
   "m": 4,
