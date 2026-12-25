@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "À Carrefour, 127 000 enfants sans école : neuf établissements sur dix sont fermés",
+  "d": "25 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Depuis le début de l'offensive contre les gangs, presque toutes les écoles de la commune ont cessé de fonctionner. Les programmes de remplacement prévus par l'UNICEF toucheront, pour l'instant, une fraction des élèves.",
+  "file": "a-carrefour-127-000-enfants-sans-ecole-neuf-etablissements-sur-dix-sont-fermes",
+  "img": "images/a-carrefour-127-000-enfants-sans-ecole-neuf-etablissements-sur-dix-sont-fermes.jpg",
+  "bg": "images/a-carrefour-127-000-enfants-sans-ecole-neuf-etablissements-sur-dix-sont-fermes.jpg",
+  "author": null
+ },
+ {
   "t": "Joé Dwèt Filé, Fally Ipupa et Aya Nakamura : le kompa franco-haïtien remplit la Plenitude Arena",
   "d": "25 déc. 2026",
   "m": 3,
