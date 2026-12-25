@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Joé Dwèt Filé, Fally Ipupa et Aya Nakamura : le kompa franco-haïtien remplit la Plenitude Arena",
+  "d": "25 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 5 décembre, le chanteur franco-haïtien a occupé près de trois heures la plus grande salle d'Europe, près de Paris, avec une pluie d'invités surprise. Un cap dans une carrière née du kompa.",
+  "file": "joe-dwet-file-fally-ipupa-et-aya-nakamura-le-kompa-franco-haitien-remplit-la-ple",
+  "img": "images/joe-dwet-file-fally-ipupa-et-aya-nakamura-le-kompa-franco-haitien-remplit-la-ple.jpg",
+  "bg": "images/joe-dwet-file-fally-ipupa-et-aya-nakamura-le-kompa-franco-haitien-remplit-la-ple.jpg",
+  "author": null
+ },
+ {
   "t": "Jake Paul mis K.O. à Dubaï par Cédric Doumbé, le soir de Noël, au sixième round",
   "d": "25 déc. 2026",
   "m": 4,
