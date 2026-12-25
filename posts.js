@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Pays-Bas : un tribunal interdit à Meta de vendre ses lunettes connectées",
+  "d": "25 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le tribunal d'Amsterdam juge que les lunettes Ray-Ban et Oakley de Meta facilitent le filmage à l'insu des gens. Meta fait appel, et l'amende pourrait atteindre 10 millions d'euros.",
+  "file": "pays-bas-un-tribunal-interdit-a-meta-de-vendre-ses-lunettes-connectees",
+  "img": "images/pays-bas-un-tribunal-interdit-a-meta-de-vendre-ses-lunettes-connectees.jpg",
+  "bg": "images/pays-bas-un-tribunal-interdit-a-meta-de-vendre-ses-lunettes-connectees.jpg",
+  "author": null
+ },
+ {
   "t": "À Carrefour, 127 000 enfants sans école : neuf établissements sur dix sont fermés",
   "d": "25 déc. 2026",
   "m": 4,
