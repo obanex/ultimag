@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Jake Paul mis K.O. à Dubaï par Cédric Doumbé, le soir de Noël, au sixième round",
+  "d": "25 déc. 2026",
+  "m": 4,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Pour son retour sur le ring, un an après sa mâchoire brisée par Anthony Joshua, l'influenceur américain a été envoyé au tapis par un crochet du gauche du Franco-Camerounais. La soirée s'est achevée par une bagarre entre les deux camps.",
+  "file": "jake-paul-mis-k-o-a-dubai-par-cedric-doumbe-le-soir-de-noel-au-sixieme-round",
+  "img": "images/jake-paul-mis-k-o-a-dubai-par-cedric-doumbe-le-soir-de-noel-au-sixieme-round.jpg",
+  "bg": "images/jake-paul-mis-k-o-a-dubai-par-cedric-doumbe-le-soir-de-noel-au-sixieme-round.jpg",
+  "author": null
+ },
+ {
   "t": "Liban : 200 000 partisans du Hezbollah dans les rues de Beyrouth, et un premier mort",
   "d": "24 déc. 2026",
   "m": 4,
