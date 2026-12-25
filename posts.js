@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Liban : 200 000 partisans du Hezbollah dans les rues de Beyrouth, et un premier mort",
+  "d": "24 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Depuis le 1er décembre, le Hezbollah bloque routes et quartiers pour exiger que l'État recule. Le 20 décembre, la mobilisation a atteint son sommet, et fait sa première victime.",
+  "file": "liban-200-000-partisans-du-hezbollah-dans-les-rues-de-beyrouth-et-un-premier-mor",
+  "img": "images/liban-200-000-partisans-du-hezbollah-dans-les-rues-de-beyrouth-et-un-premier-mor.jpg",
+  "bg": "images/liban-200-000-partisans-du-hezbollah-dans-les-rues-de-beyrouth-et-un-premier-mor.jpg",
+  "author": null
+ },
+ {
   "t": "Nuit de Noël 1492 : le naufrage de la Santa María sur un récif au large du Cap-Haïtien",
   "d": "24 déc. 2026",
   "m": 4,
