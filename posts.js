@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Noël au Madison Square Garden : Wembanyama arrache la revanche des Finales, 93-91",
+  "d": "26 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Quarante et un points, dix-huit dans le dernier quart-temps et les neuf derniers du match : Victor Wembanyama a puni les Knicks le soir de Noël, malgré une cheville tordue.",
+  "file": "noel-au-madison-square-garden-wembanyama-arrache-la-revanche-des-finales-93-91",
+  "img": "images/noel-au-madison-square-garden-wembanyama-arrache-la-revanche-des-finales-93-91.jpg",
+  "bg": "images/noel-au-madison-square-garden-wembanyama-arrache-la-revanche-des-finales-93-91.jpg",
+  "author": null
+ },
+ {
   "t": "Carrefour : l'ONU réclame 60 millions de dollars pour 184 000 personnes",
   "d": "26 déc. 2026",
   "m": 4,
