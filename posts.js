@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Noël au cinéma : Jumanji bat un record, Werwulf d'Eggers suit, Avengers garde le trône",
+  "d": "26 déc. 2026",
+  "m": 4,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le week-end de Noël rapporte environ 279 millions de dollars en Amérique du Nord. Jumanji signe la meilleure première journée d'un 25 décembre, Werwulf vise un démarrage proche de Nosferatu.",
+  "file": "noel-au-cinema-jumanji-bat-un-record-werwulf-d-eggers-suit-avengers-garde-le-tro",
+  "img": "images/noel-au-cinema-jumanji-bat-un-record-werwulf-d-eggers-suit-avengers-garde-le-tro.jpg",
+  "bg": "images/noel-au-cinema-jumanji-bat-un-record-werwulf-d-eggers-suit-avengers-garde-le-tro.jpg",
+  "author": null
+ },
+ {
   "t": "Noël au Madison Square Garden : Wembanyama arrache la revanche des Finales, 93-91",
   "d": "26 déc. 2026",
   "m": 3,
