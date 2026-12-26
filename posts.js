@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Carrefour : l'ONU réclame 60 millions de dollars pour 184 000 personnes",
+  "d": "26 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Trois semaines après le début de l'offensive contre les gangs, l'ONU lance un plan d'urgence pour Carrefour. 340 000 personnes ont besoin d'une aide immédiate, et l'argent n'est pas encore là.",
+  "file": "carrefour-l-onu-reclame-60-millions-de-dollars-pour-184-000-personnes",
+  "img": "images/carrefour-l-onu-reclame-60-millions-de-dollars-pour-184-000-personnes.jpg",
+  "bg": "images/carrefour-l-onu-reclame-60-millions-de-dollars-pour-184-000-personnes.jpg",
+  "author": null
+ },
+ {
   "t": "26 décembre 2004 : le tsunami qui a obligé le monde à écouter la mer",
   "d": "25 déc. 2026",
   "m": 4,
