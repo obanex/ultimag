@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "26 décembre 2004 : le tsunami qui a obligé le monde à écouter la mer",
+  "d": "25 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Une secousse de magnitude 9,1 au large de Sumatra, des vagues jusqu'à 50 mètres, plus de 220 000 morts dans quinze pays. Depuis, l'océan Indien dispose de 1 400 stations de mesure là où il n'y en avait qu'une.",
+  "file": "26-decembre-2004-le-tsunami-qui-a-oblige-le-monde-a-ecouter-la-mer",
+  "img": "images/26-decembre-2004-le-tsunami-qui-a-oblige-le-monde-a-ecouter-la-mer.jpg",
+  "bg": "images/26-decembre-2004-le-tsunami-qui-a-oblige-le-monde-a-ecouter-la-mer.jpg",
+  "author": null
+ },
+ {
   "t": "Pays-Bas : un tribunal interdit à Meta de vendre ses lunettes connectées",
   "d": "25 déc. 2026",
   "m": 4,
