@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "France : 60 000 places et 100 000 boursiers de plus, mais les lycéens ne désarment pas",
+  "d": "26 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Après trois mois de blocus, le gouvernement français a mis 2 milliards d'euros sur la table et promis de remplacer Parcoursup en 2028. Les organisations de jeunesse jugent que cela ne suffit pas.",
+  "file": "france-60-000-places-et-100-000-boursiers-de-plus-mais-les-lyceens-ne-desarment",
+  "img": "images/france-60-000-places-et-100-000-boursiers-de-plus-mais-les-lyceens-ne-desarment.jpg",
+  "bg": "images/france-60-000-places-et-100-000-boursiers-de-plus-mais-les-lyceens-ne-desarment.jpg",
+  "author": null
+ },
+ {
   "t": "Noël au cinéma : Jumanji bat un record, Werwulf d'Eggers suit, Avengers garde le trône",
   "d": "26 déc. 2026",
   "m": 4,
