@@ -278,5 +278,11 @@
   "at": "2026-12-24T18:09:51Z",
   "facebook": "100511811386235_1768698435056303",
   "instagram": "18033022760923800"
+ },
+ "waymo-termine-2026-avec-7-000-robotaxis-15-villes-et-un-objectif-manque": {
+  "at": "2026-12-27T00:11:01Z",
+  "error": "OAuthException 9007: Media ID is not available",
+  "facebook": "100511811386235_1771182864807860",
+  "tries": 1
  }
 }
