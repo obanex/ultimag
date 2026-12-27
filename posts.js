@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Martissant : police, Task Force et soldats salvadoriens relancent l'assaut sur la route du Sud",
+  "d": "27 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Depuis le 23 décembre, une nouvelle offensive vise Village-de-Dieu, bastion du gang 5 Segonn. L'enjeu : rouvrir la Route nationale 2, fermée par les gangs depuis plus de cinq ans.",
+  "file": "martissant-police-task-force-et-soldats-salvadoriens-relancent-l-assaut-sur-la-r",
+  "img": "images/martissant-police-task-force-et-soldats-salvadoriens-relancent-l-assaut-sur-la-r.jpg",
+  "bg": "images/martissant-police-task-force-et-soldats-salvadoriens-relancent-l-assaut-sur-la-r.jpg",
+  "author": null
+ },
+ {
   "t": "Étang Saumâtre : le plus grand lac d'Haïti avale villages et routes, et personne ne sait pourquoi",
   "d": "27 déc. 2026",
   "m": 4,
