@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Waymo termine 2026 avec 7 000 robotaxis, 15 villes et un objectif manqué",
+  "d": "26 déc. 2026",
+  "m": 3,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "En un an, Waymo est passé de cinq à quinze villes américaines et frôle le million de courses par semaine. La flotte reste pourtant sous les 8 000 voitures visées, et 2027 s'annonce encore plus ambitieux.",
+  "file": "waymo-termine-2026-avec-7-000-robotaxis-15-villes-et-un-objectif-manque",
+  "img": "images/waymo-termine-2026-avec-7-000-robotaxis-15-villes-et-un-objectif-manque.jpg",
+  "bg": "images/waymo-termine-2026-avec-7-000-robotaxis-15-villes-et-un-objectif-manque.jpg",
+  "author": null
+ },
+ {
   "t": "France : 60 000 places et 100 000 boursiers de plus, mais les lycéens ne désarment pas",
   "d": "26 déc. 2026",
   "m": 4,
