@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Étang Saumâtre : le plus grand lac d'Haïti avale villages et routes, et personne ne sait pourquoi",
+  "d": "27 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "À une trentaine de kilomètres de Port-au-Prince, un lac salé sans lien avec la mer gonfle depuis près de vingt ans. Il a noyé des maisons, un hôtel et une partie de la frontière.",
+  "file": "etang-saumatre-le-plus-grand-lac-d-haiti-avale-villages-et-routes-et-personne-ne",
+  "img": "images/etang-saumatre-le-plus-grand-lac-d-haiti-avale-villages-et-routes-et-personne-ne.jpg",
+  "bg": "images/etang-saumatre-le-plus-grand-lac-d-haiti-avale-villages-et-routes-et-personne-ne.jpg",
+  "author": null
+ },
+ {
   "t": "Waymo termine 2026 avec 7 000 robotaxis, 15 villes et un objectif manqué",
   "d": "26 déc. 2026",
   "m": 3,
