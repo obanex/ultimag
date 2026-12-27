@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Toto Nécessité, voix du troubadour haïtien et de la diaspora new-yorkaise, est mort à 81 ans",
+  "d": "27 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le chanteur et guitariste Jean Jules Similien, dit Toto Nécessité, est mort le 10 décembre en Floride. Un tailleur de Port-au-Prince devenu l'une des voix les plus aimées de la musique haïtienne, d'un tube de 1973 jusqu'au gospel.",
+  "file": "toto-necessite-voix-du-troubadour-haitien-et-de-la-diaspora-new-yorkaise-est-mor",
+  "img": "images/toto-necessite-voix-du-troubadour-haitien-et-de-la-diaspora-new-yorkaise-est-mor.jpg",
+  "bg": "images/toto-necessite-voix-du-troubadour-haitien-et-de-la-diaspora-new-yorkaise-est-mor-bg.jpg",
+  "author": null
+ },
+ {
   "t": "NHL : Bolduc offre la victoire au Canadien en prolongation et enfonce Toronto dans la crise",
   "d": "27 déc. 2026",
   "m": 3,
