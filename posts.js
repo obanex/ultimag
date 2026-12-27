@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "NHL : Bolduc offre la victoire au Canadien en prolongation et enfonce Toronto dans la crise",
+  "d": "27 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "À 2 min 44 s de la prolongation, Zachary Bolduc a signé le but de la victoire du Canadien de Montréal sur les Maple Leafs, qui accumulent un septième revers de suite et ferment la marche à l'Est.",
+  "file": "nhl-bolduc-offre-la-victoire-au-canadien-en-prolongation-et-enfonce-toronto-dans",
+  "img": "images/nhl-bolduc-offre-la-victoire-au-canadien-en-prolongation-et-enfonce-toronto-dans.jpg",
+  "bg": "images/nhl-bolduc-offre-la-victoire-au-canadien-en-prolongation-et-enfonce-toronto-dans.jpg",
+  "author": null
+ },
+ {
   "t": "Martissant : police, Task Force et soldats salvadoriens relancent l'assaut sur la route du Sud",
   "d": "27 déc. 2026",
   "m": 4,
