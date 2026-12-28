@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Présidentielle haïtienne : le CEP retient 19 candidats et écarte Martelly, Martine Moïse et Privert",
+  "d": "28 déc. 2026",
+  "m": 3,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le Conseil électoral provisoire a publié dimanche sa liste préliminaire : 19 candidats sur 33 inscrits. Deux anciens présidents et la veuve de Jovenel Moïse n'y figurent pas, et les recours sont déjà annoncés.",
+  "file": "presidentielle-haitienne-le-cep-retient-19-candidats-et-ecarte-martelly-martine",
+  "img": "images/presidentielle-haitienne-le-cep-retient-19-candidats-et-ecarte-martelly-martine.jpg",
+  "bg": "images/presidentielle-haitienne-le-cep-retient-19-candidats-et-ecarte-martelly-martine.jpg",
+  "author": null
+ },
+ {
   "t": "28 décembre 1895 : dix films, un franc l'entrée et la naissance du cinéma payant",
   "d": "28 déc. 2026",
   "m": 4,
