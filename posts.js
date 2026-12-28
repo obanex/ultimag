@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "28 décembre 1895 : dix films, un franc l'entrée et la naissance du cinéma payant",
+  "d": "28 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Dans une salle de billard au sous-sol d'un café parisien, une quarantaine de spectateurs ont payé pour voir des images bouger. Les frères Lumière leur ont montré dix films de moins d'une minute.",
+  "file": "28-decembre-1895-dix-films-un-franc-l-entree-et-la-naissance-du-cinema-payant",
+  "img": "images/28-decembre-1895-dix-films-un-franc-l-entree-et-la-naissance-du-cinema-payant.jpg",
+  "bg": "images/28-decembre-1895-dix-films-un-franc-l-entree-et-la-naissance-du-cinema-payant.jpg",
+  "author": null
+ },
+ {
   "t": "Inde : WhatsApp ne pourra plus ouvrir de compte sans carte SIM, dès le 1er janvier",
   "d": "28 déc. 2026",
   "m": 4,
