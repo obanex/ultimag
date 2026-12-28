@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Arsenal accroché à Selhurst Park : Disasi prive les Gunners d'un break en tête",
+  "d": "28 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Havertz avait mis Arsenal devant à la 71e minute, Axel Disasi a répondu de la tête neuf minutes plus tard. Le leader ne compte plus que quatre points d'avance sur Manchester City.",
+  "file": "arsenal-accroche-a-selhurst-park-disasi-prive-les-gunners-d-un-break-en-tete",
+  "img": "images/arsenal-accroche-a-selhurst-park-disasi-prive-les-gunners-d-un-break-en-tete.jpg",
+  "bg": "images/arsenal-accroche-a-selhurst-park-disasi-prive-les-gunners-d-un-break-en-tete.jpg",
+  "author": null
+ },
+ {
   "t": "Présidentielle haïtienne : le CEP retient 19 candidats et écarte Martelly, Martine Moïse et Privert",
   "d": "28 déc. 2026",
   "m": 3,
