@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "La Gonâve a désormais son centre d'études supérieures : neuf CEST pour rapprocher l'université des jeunes",
+  "d": "27 déc. 2026",
+  "m": 3,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le 18 décembre, Anse-à-Galets a lancé le Centre d'enseignement supérieur technique de La Gonâve, antenne de l'Université publique de l'Ouest et l'un des neuf CEST créés en août pour étudier sans quitter sa région.",
+  "file": "la-gonave-a-desormais-son-centre-d-etudes-superieures-neuf-cest-pour-rapprocher",
+  "img": "images/la-gonave-a-desormais-son-centre-d-etudes-superieures-neuf-cest-pour-rapprocher.jpg",
+  "bg": "images/la-gonave-a-desormais-son-centre-d-etudes-superieures-neuf-cest-pour-rapprocher.jpg",
+  "author": null
+ },
+ {
   "t": "Toto Nécessité, voix du troubadour haïtien et de la diaspora new-yorkaise, est mort à 81 ans",
   "d": "27 déc. 2026",
   "m": 3,
