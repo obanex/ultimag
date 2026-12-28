@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Inde : WhatsApp ne pourra plus ouvrir de compte sans carte SIM, dès le 1er janvier",
+  "d": "28 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Dès le 1er janvier, les messageries devront lier tout nouveau compte à la carte SIM du téléphone. Le gouvernement indien a reculé sur l'exigence la plus dure, mais Meta et les défenseurs des libertés numériques restent opposés.",
+  "file": "inde-whatsapp-ne-pourra-plus-ouvrir-de-compte-sans-carte-sim-des-le-1er-janvier",
+  "img": "images/inde-whatsapp-ne-pourra-plus-ouvrir-de-compte-sans-carte-sim-des-le-1er-janvier.jpg",
+  "bg": "images/inde-whatsapp-ne-pourra-plus-ouvrir-de-compte-sans-carte-sim-des-le-1er-janvier.jpg",
+  "author": null
+ },
+ {
   "t": "La Gonâve a désormais son centre d'études supérieures : neuf CEST pour rapprocher l'université des jeunes",
   "d": "27 déc. 2026",
   "m": 3,
