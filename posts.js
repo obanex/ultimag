@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Frank Ocean réapparaît sur Instagram avec un morceau de Noël, sans album ni film",
+  "d": "28 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Après des semaines de rumeurs d'album et de film pour Noël, Frank Ocean a posté un morceau de six minutes, ouvert par un message vocal de Taylor Russell. Il n'existe que sur Instagram.",
+  "file": "frank-ocean-reapparait-sur-instagram-avec-un-morceau-de-noel-sans-album-ni-film",
+  "img": "images/frank-ocean-reapparait-sur-instagram-avec-un-morceau-de-noel-sans-album-ni-film.jpg",
+  "bg": "images/frank-ocean-reapparait-sur-instagram-avec-un-morceau-de-noel-sans-album-ni-film.jpg",
+  "author": null
+ },
+ {
   "t": "Arsenal accroché à Selhurst Park : Disasi prive les Gunners d'un break en tête",
   "d": "28 déc. 2026",
   "m": 3,
