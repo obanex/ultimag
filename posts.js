@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Téléphones interdits à l'école : 82 % des directeurs américains voient les élèves mieux se concentrer",
+  "d": "29 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Une enquête publiée dans JAMA Network Open auprès de 406 chefs d'établissement américains relie les règles les plus strictes à moins de cyberharcèlement et plus de discussions en face à face. Ce sont des impressions, pas des mesures.",
+  "file": "telephones-interdits-a-l-ecole-82-des-directeurs-americains-voient-les-eleves-mi",
+  "img": "images/telephones-interdits-a-l-ecole-82-des-directeurs-americains-voient-les-eleves-mi.jpg",
+  "bg": "images/telephones-interdits-a-l-ecole-82-des-directeurs-americains-voient-les-eleves-mi.jpg",
+  "author": null
+ },
+ {
   "t": "Frank Ocean réapparaît sur Instagram avec un morceau de Noël, sans album ni film",
   "d": "28 déc. 2026",
   "m": 3,
