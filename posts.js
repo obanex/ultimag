@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Saut-d'Eau, la cascade où la Vierge du Mont-Carmel rencontre Erzulie, privée de ses pèlerins par les gangs",
+  "d": "29 déc. 2026",
+  "m": 5,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Chaque mois de juillet, des milliers d'Haïtiens se déshabillent sous une chute d'eau du Plateau central pour demander une vie meilleure. En 2025, les gangs ont tenu la ville et la fête a dû se déplacer.",
+  "file": "saut-d-eau-la-cascade-ou-la-vierge-du-mont-carmel-rencontre-erzulie-privee-de-se",
+  "img": "images/saut-d-eau-la-cascade-ou-la-vierge-du-mont-carmel-rencontre-erzulie-privee-de-se.jpg",
+  "bg": "images/saut-d-eau-la-cascade-ou-la-vierge-du-mont-carmel-rencontre-erzulie-privee-de-se.jpg",
+  "author": null
+ },
+ {
   "t": "Puces Nvidia : Singapour inculpe Megaspeed pour 576 serveurs revendus, soit 162 millions de dollars",
   "d": "29 déc. 2026",
   "m": 4,
