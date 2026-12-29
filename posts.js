@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Haïti : 750 soldats ivoiriens s'envolent d'Abidjan, premier déploiement de leur armée hors d'Afrique",
+  "d": "29 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Les premiers éléments du contingent de Côte d'Ivoire quittent Abidjan ce mardi pour rejoindre la Force de répression des gangs, après neuf mois de préparation, cours de créole compris.",
+  "file": "haiti-750-soldats-ivoiriens-s-envolent-d-abidjan-premier-deploiement-de-leur-arm",
+  "img": "images/haiti-750-soldats-ivoiriens-s-envolent-d-abidjan-premier-deploiement-de-leur-arm.jpg",
+  "bg": "images/haiti-750-soldats-ivoiriens-s-envolent-d-abidjan-premier-deploiement-de-leur-arm.jpg",
+  "author": null
+ },
+ {
   "t": "Saut-d'Eau, la cascade où la Vierge du Mont-Carmel rencontre Erzulie, privée de ses pèlerins par les gangs",
   "d": "29 déc. 2026",
   "m": 5,
