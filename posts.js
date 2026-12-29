@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Puces Nvidia : Singapour inculpe Megaspeed pour 576 serveurs revendus, soit 162 millions de dollars",
+  "d": "29 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Lundi, la justice singapourienne a inculpé Megaspeed, ancien partenaire d'Nvidia, dans l'affaire des puces d'intelligence artificielle soupçonnées d'avoir fini en Chine. L'audience a duré moins de cinq minutes.",
+  "file": "puces-nvidia-singapour-inculpe-megaspeed-pour-576-serveurs-revendus-soit-162-mil",
+  "img": "images/puces-nvidia-singapour-inculpe-megaspeed-pour-576-serveurs-revendus-soit-162-mil.jpg",
+  "bg": "images/puces-nvidia-singapour-inculpe-megaspeed-pour-576-serveurs-revendus-soit-162-mil.jpg",
+  "author": null
+ },
+ {
   "t": "Téléphones interdits à l'école : 82 % des directeurs américains voient les élèves mieux se concentrer",
   "d": "29 déc. 2026",
   "m": 4,
