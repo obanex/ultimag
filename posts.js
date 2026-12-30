@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Tesla livre son premier Cybercab à un particulier, 29 990 dollars et un pari à gagner avant le 31 décembre",
+  "d": "30 déc. 2026",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Un Cybercab doré s'est garé tout seul devant la maison d'un habitant d'Austin, sans volant ni pédales. Derrière la prouesse, un abonnement obligatoire, une enquête fédérale et un pari lancé par un youtubeur il y a deux ans.",
+  "file": "tesla-livre-son-premier-cybercab-a-un-particulier-29-990-dollars-et-un-pari-a-ga",
+  "img": "images/tesla-livre-son-premier-cybercab-a-un-particulier-29-990-dollars-et-un-pari-a-ga.jpg",
+  "bg": "images/tesla-livre-son-premier-cybercab-a-un-particulier-29-990-dollars-et-un-pari-a-ga.jpg",
+  "author": null
+ },
+ {
   "t": "Royaume-Uni : le régulateur des universités veut le retour des examens sur table, face à l'IA",
   "d": "30 déc. 2026",
   "m": 4,
