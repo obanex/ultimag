@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "La Galerie Nader, soixante ans de peinture haïtienne, reçoit une plaque d'honneur du ministre de la Culture",
+  "d": "30 déc. 2026",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Née sur la mezzanine d'un grand magasin de Port-au-Prince, la galerie fondée par Georges Nader fête ses soixante ans. Le ministre Emmanuel Ménard a remis une plaque à son fils pour sa « contribution exceptionnelle » à la peinture haïtienne.",
+  "file": "la-galerie-nader-soixante-ans-de-peinture-haitienne-recoit-une-plaque-d-honneur",
+  "img": "images/la-galerie-nader-soixante-ans-de-peinture-haitienne-recoit-une-plaque-d-honneur.jpg",
+  "bg": "images/la-galerie-nader-soixante-ans-de-peinture-haitienne-recoit-une-plaque-d-honneur.jpg",
+  "author": null
+ },
+ {
   "t": "Everton 0-0 Manchester City : Rulli remplace Donnarumma et sauve un point à Liverpool",
   "d": "29 déc. 2026",
   "m": 3,
