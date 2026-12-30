@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Everton 0-0 Manchester City : Rulli remplace Donnarumma et sauve un point à Liverpool",
+  "d": "29 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Écarté après une série d'erreurs, Gianluigi Donnarumma a vu Geronimo Rulli signer un match sans but encaissé, mardi. City reste deuxième, mais n'a gagné que trois de ses onze derniers matchs de championnat.",
+  "file": "everton-0-0-manchester-city-rulli-remplace-donnarumma-et-sauve-un-point-a-liverp",
+  "img": "images/everton-0-0-manchester-city-rulli-remplace-donnarumma-et-sauve-un-point-a-liverp.jpg",
+  "bg": "images/everton-0-0-manchester-city-rulli-remplace-donnarumma-et-sauve-un-point-a-liverp.jpg",
+  "author": null
+ },
+ {
   "t": "Haïti : 750 soldats ivoiriens s'envolent d'Abidjan, premier déploiement de leur armée hors d'Afrique",
   "d": "29 déc. 2026",
   "m": 4,
