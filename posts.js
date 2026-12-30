@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Royaume-Uni : le régulateur des universités veut le retour des examens sur table, face à l'IA",
+  "d": "30 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Des étudiants disent boucler un devoir avec l'IA « en quelques minutes » et obtenir la même note. L'Office for Students, qui surveille les universités anglaises, menace de sanctions celles qui ne sécurisent pas leurs évaluations.",
+  "file": "royaume-uni-le-regulateur-des-universites-veut-le-retour-des-examens-sur-table-f",
+  "img": "images/royaume-uni-le-regulateur-des-universites-veut-le-retour-des-examens-sur-table-f.jpg",
+  "bg": "images/royaume-uni-le-regulateur-des-universites-veut-le-retour-des-examens-sur-table-f.jpg",
+  "author": null
+ },
+ {
   "t": "La Galerie Nader, soixante ans de peinture haïtienne, reçoit une plaque d'honneur du ministre de la Culture",
   "d": "30 déc. 2026",
   "m": 3,
