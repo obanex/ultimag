@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "31 décembre 1879 : Edison allume Menlo Park, et le gaz commence à trembler",
+  "d": "30 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Ce soir-là, un hameau du New Jersey s'éclaire de 53 lampes et des trains spéciaux déversent la foule. Récit de la nuit où l'ampoule d'Edison est sortie du laboratoire.",
+  "file": "31-decembre-1879-edison-allume-menlo-park-et-le-gaz-commence-a-trembler",
+  "img": "images/31-decembre-1879-edison-allume-menlo-park-et-le-gaz-commence-a-trembler.jpg",
+  "bg": "images/31-decembre-1879-edison-allume-menlo-park-et-le-gaz-commence-a-trembler.jpg",
+  "author": null
+ },
+ {
   "t": "Tesla livre son premier Cybercab à un particulier, 29 990 dollars et un pari à gagner avant le 31 décembre",
   "d": "30 déc. 2026",
   "m": 4,
