@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "FAFSA 2027-28 : le formulaire d'aide fédérale ouvre plus tôt que jamais, en 15 minutes en moyenne",
+  "d": "31 déc. 2026",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Fin septembre, Washington a ouvert la demande d'aide étudiante pour la rentrée 2027, plus courte et plus tôt que jamais. Certaines aides s'épuisent vite.",
+  "file": "fafsa-2027-28-le-formulaire-d-aide-federale-ouvre-plus-tot-que-jamais-en-15-minu",
+  "img": "images/fafsa-2027-28-le-formulaire-d-aide-federale-ouvre-plus-tot-que-jamais-en-15-minu.jpg",
+  "bg": "images/fafsa-2027-28-le-formulaire-d-aide-federale-ouvre-plus-tot-que-jamais-en-15-minu.jpg",
+  "author": null
+ },
+ {
   "t": "Marlyne Barrett, l'infirmière de « Chicago Med » aux racines haïtiennes, est morte à 48 ans",
   "d": "31 déc. 2026",
   "m": 4,
