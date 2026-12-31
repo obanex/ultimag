@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Marlyne Barrett, l'infirmière de « Chicago Med » aux racines haïtiennes, est morte à 48 ans",
+  "d": "31 déc. 2026",
+  "m": 4,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "L'actrice née à Brooklyn de parents haïtiens, révélée dans « The Wire » puis installée dix saisons dans « Chicago Med », est morte le 5 décembre après une brève maladie.",
+  "file": "marlyne-barrett-l-infirmiere-de-chicago-med-aux-racines-haitiennes-est-morte-a-4",
+  "img": "images/marlyne-barrett-l-infirmiere-de-chicago-med-aux-racines-haitiennes-est-morte-a-4.jpg",
+  "bg": "images/marlyne-barrett-l-infirmiere-de-chicago-med-aux-racines-haitiennes-est-morte-a-4.jpg",
+  "author": null
+ },
+ {
   "t": "Aston Villa 2-5 Liverpool : menés de deux buts, les Reds explosent Villa Park à dix contre onze",
   "d": "31 déc. 2026",
   "m": 3,
