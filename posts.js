@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Carrefour : l'armée haïtienne reprend le Centre sportif, symbole d'une commune livrée aux gangs",
+  "d": "30 déc. 2026",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Mardi 29 décembre, les FAd'H ont repris le Centre sportif et le Centre d'accueil de Carrefour. Un gain annoncé par le Premier ministre, alors que des milliers d'habitants restent déplacés.",
+  "file": "carrefour-l-armee-haitienne-reprend-le-centre-sportif-symbole-d-une-commune-livr",
+  "img": "images/carrefour-l-armee-haitienne-reprend-le-centre-sportif-symbole-d-une-commune-livr.jpg",
+  "bg": "images/carrefour-l-armee-haitienne-reprend-le-centre-sportif-symbole-d-une-commune-livr.jpg",
+  "author": null
+ },
+ {
   "t": "31 décembre 1879 : Edison allume Menlo Park, et le gaz commence à trembler",
   "d": "30 déc. 2026",
   "m": 4,
