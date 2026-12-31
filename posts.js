@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "iPhone : Apple colmate une faille déjà exploitée dans une « attaque extrêmement sophistiquée »",
+  "d": "31 déc. 2026",
+  "m": 3,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Une base de données piégée, traitée pendant une sauvegarde, pouvait exécuter du code sur un iPhone. Apple a corrigé la faille avec iOS 27.3.1.",
+  "file": "iphone-apple-colmate-une-faille-deja-exploitee-dans-une-attaque-extremement-soph",
+  "img": "images/iphone-apple-colmate-une-faille-deja-exploitee-dans-une-attaque-extremement-soph.jpg",
+  "bg": "images/iphone-apple-colmate-une-faille-deja-exploitee-dans-une-attaque-extremement-soph.jpg",
+  "author": null
+ },
+ {
   "t": "FAFSA 2027-28 : le formulaire d'aide fédérale ouvre plus tôt que jamais, en 15 minutes en moyenne",
   "d": "31 déc. 2026",
   "m": 4,
