@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Aston Villa 2-5 Liverpool : menés de deux buts, les Reds explosent Villa Park à dix contre onze",
+  "d": "31 déc. 2026",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Deux buts d'avance à la mi-temps, un carton rouge, et puis cinq buts de Liverpool. Mercredi soir, Villa Park a vu sa série de 13 matchs sans défaite s'effondrer.",
+  "file": "aston-villa-2-5-liverpool-menes-de-deux-buts-les-reds-explosent-villa-park-a-dix",
+  "img": "images/aston-villa-2-5-liverpool-menes-de-deux-buts-les-reds-explosent-villa-park-a-dix.jpg",
+  "bg": "images/aston-villa-2-5-liverpool-menes-de-deux-buts-les-reds-explosent-villa-park-a-dix.jpg",
+  "author": null
+ },
+ {
   "t": "Carrefour : l'armée haïtienne reprend le Centre sportif, symbole d'une commune livrée aux gangs",
   "d": "30 déc. 2026",
   "m": 4,
