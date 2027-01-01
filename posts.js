@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Donovan Mitchell boucle 2026 avec 42 points et punit les Clippers de Garland à Cleveland",
+  "d": "1 janv. 2027",
+  "m": 3,
+  "cat": "Sport",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Meilleur total de sa saison, 26 tirs, 15 points dans le seul troisième quart : Mitchell a porté les Cavaliers à un succès 135-123 la nuit de la Saint-Sylvestre, contre le club qui a récupéré Darius Garland.",
+  "file": "donovan-mitchell-boucle-2026-avec-42-points-et-punit-les-clippers-de-garland-a-c",
+  "img": "images/donovan-mitchell-boucle-2026-avec-42-points-et-punit-les-clippers-de-garland-a-c.jpg",
+  "bg": "images/donovan-mitchell-boucle-2026-avec-42-points-et-punit-les-clippers-de-garland-a-c.jpg",
+  "author": null
+ },
+ {
   "t": "Nouveau Code pénal en Haïti : il doit entrer en vigueur ce 1er janvier, les magistrats disent non",
   "d": "1 janv. 2027",
   "m": 4,
