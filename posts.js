@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Bourses d'études : Sciences Po, Laval et McGill clôturent leurs dossiers entre le 13 et le 21 janvier",
+  "d": "1 janv. 2027",
+  "m": 4,
+  "cat": "Éducation",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Exonération de 9 500 euros à Paris, 20 000 dollars à Québec, concours d'entrée à Montréal : trois offres ouvertes aux étudiants venus d'ailleurs, et trois dates limites avant le 21 janvier.",
+  "file": "bourses-d-etudes-sciences-po-laval-et-mcgill-cloturent-leurs-dossiers-entre-le-1",
+  "img": "images/bourses-d-etudes-sciences-po-laval-et-mcgill-cloturent-leurs-dossiers-entre-le-1.jpg",
+  "bg": "images/bourses-d-etudes-sciences-po-laval-et-mcgill-cloturent-leurs-dossiers-entre-le-1.jpg",
+  "author": null
+ },
+ {
   "t": "« The Twin » : Jamie Dornan joue deux frères jumeaux dans le thriller Netflix du Nouvel An",
   "d": "1 janv. 2027",
   "m": 3,
