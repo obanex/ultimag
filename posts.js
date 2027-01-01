@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "« The Twin » : Jamie Dornan joue deux frères jumeaux dans le thriller Netflix du Nouvel An",
+  "d": "1 janv. 2027",
+  "m": 3,
+  "cat": "Culture",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Six épisodes, un seul acteur pour deux frères et une femme prise entre eux : Netflix lance 2027 avec un thriller tourné en Écosse, adapté d'une série norvégienne.",
+  "file": "the-twin-jamie-dornan-joue-deux-freres-jumeaux-dans-le-thriller-netflix-du-nouve",
+  "img": "images/the-twin-jamie-dornan-joue-deux-freres-jumeaux-dans-le-thriller-netflix-du-nouve.jpg",
+  "bg": "images/the-twin-jamie-dornan-joue-deux-freres-jumeaux-dans-le-thriller-netflix-du-nouve.jpg",
+  "author": null
+ },
+ {
   "t": "Donovan Mitchell boucle 2026 avec 42 points et punit les Clippers de Garland à Cleveland",
   "d": "1 janv. 2027",
   "m": 3,
