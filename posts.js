@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "1er janvier 1863 : Lincoln signe l'émancipation, six mois après avoir reconnu Haïti",
+  "d": "31 déc. 2026",
+  "m": 4,
+  "cat": "À la découverte",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Le jour où Haïti fête sa liberté, un autre texte de janvier a changé l'histoire des Amériques : la Proclamation d'émancipation de Lincoln, précédée d'un geste envers Port-au-Prince.",
+  "file": "1er-janvier-1863-lincoln-signe-l-emancipation-six-mois-apres-avoir-reconnu-haiti",
+  "img": "images/1er-janvier-1863-lincoln-signe-l-emancipation-six-mois-apres-avoir-reconnu-haiti.jpg",
+  "bg": "images/1er-janvier-1863-lincoln-signe-l-emancipation-six-mois-apres-avoir-reconnu-haiti.jpg",
+  "author": null
+ },
+ {
   "t": "iPhone : Apple colmate une faille déjà exploitée dans une « attaque extrêmement sophistiquée »",
   "d": "31 déc. 2026",
   "m": 3,
