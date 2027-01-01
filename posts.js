@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "Nouveau Code pénal en Haïti : il doit entrer en vigueur ce 1er janvier, les magistrats disent non",
+  "d": "1 janv. 2027",
+  "m": 4,
+  "cat": "Société",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Vieux de près de deux siècles, le droit pénal haïtien change de texte. Mais au jour J, les juges réclament un nouveau report, et le gouvernement maintient sa cérémonie du 7 janvier.",
+  "file": "nouveau-code-penal-en-haiti-il-doit-entrer-en-vigueur-ce-1er-janvier-les-magistr",
+  "img": "images/nouveau-code-penal-en-haiti-il-doit-entrer-en-vigueur-ce-1er-janvier-les-magistr.jpg",
+  "bg": "images/nouveau-code-penal-en-haiti-il-doit-entrer-en-vigueur-ce-1er-janvier-les-magistr.jpg",
+  "author": null
+ },
+ {
   "t": "1er janvier 1863 : Lincoln signe l'émancipation, six mois après avoir reconnu Haïti",
   "d": "31 déc. 2026",
   "m": 4,
