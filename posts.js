@@ -1,6 +1,20 @@
 // Article list for UltiMag (generated). Bodies live in posts/*.html.
 const POSTS = [
  {
+  "t": "CES 2027 : Las Vegas ouvre l'année tech avec des robots, Waymo en vedette et une mémoire hors de prix",
+  "d": "1 janv. 2027",
+  "m": 4,
+  "cat": "Tech",
+  "likes": 0,
+  "views": 0,
+  "c": 0,
+  "x": "Du 6 au 9 janvier, le plus grand salon d'électronique du monde accueille un robot LG sur deux jambes, la codirigeante de Waymo en ouverture et de nouvelles puces Intel. Sony, elle, a choisi de rester chez elle.",
+  "file": "ces-2027-las-vegas-ouvre-l-annee-tech-avec-des-robots-waymo-en-vedette-et-une-me",
+  "img": "images/ces-2027-las-vegas-ouvre-l-annee-tech-avec-des-robots-waymo-en-vedette-et-une-me.jpg",
+  "bg": "images/ces-2027-las-vegas-ouvre-l-annee-tech-avec-des-robots-waymo-en-vedette-et-une-me.jpg",
+  "author": null
+ },
+ {
   "t": "Bourses d'études : Sciences Po, Laval et McGill clôturent leurs dossiers entre le 13 et le 21 janvier",
   "d": "1 janv. 2027",
   "m": 4,
